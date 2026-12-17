@@ -267,3 +267,25 @@ FALTA SÓ A PUBLICAÇÃO (decisão do autor): (1) criar o repo GitHub
 greeneyester-maker/desvendando-agentes-de-ia (gh não instalado — criar pelo site do GitHub
 e `git remote add origin` + push); (2) ativar GitHub Pages na branch; (3) card do livro no
 /livros do portfólio greeneyester-maker.github.io/jose-cabral.
+
+---
+
+## REESTRUTURAÇÃO EDITORIAL (17/12/2026, decidida pelo autor)
+
+Mudanças aplicadas em todos os capítulos, com validação em curso:
+
+- **Removidos** os quadros "Na prática" (checklists) e as frases "*Pergunta para você: pela seção...*".
+- **Mantidos** "Como responderia?" (sem o prefixo "Pergunta para você:") e "Da Minha Trajetória".
+- **Novo**: `texto/15-ia-em-acao.md` — "Apêndice — IA em Ação: os exercícios e os prompts" (48 exercícios + 12 limites críticos consolidados dos 12 capítulos, modelos de prompt do autor e prompts OFICIAIS citados da Claude Academy, do Grok Bot e da Muse). Fica entre o Capítulo 11 e a Seção Bônus.
+- **Novo** na Bônus: seção "Como este livro foi feito" — nota honesta sobre o livro escrito com IA, com 3 exemplos reais de erros corrigidos e o registro público de 34 erros.
+- **Checklist consolidado** (24 itens, régua de 24 pontos) continua SÓ na Seção Bônus.
+- Pipeline: `medir_caps.py` e `gerar_bookdata.py` incluem o apêndice (id `ia-em-acao`, kind `capitulo`, number `null`).
+
+## NOVA ESTRUTURA DE PASTAS (17/12/2026 — reorganização do autor)
+
+- Projeto do volume: `Documentos\Projetos\Livros\04-Desvendando os Agentes de IA\` (antes: `Meus Projetos\02-Livros\...`).
+- Cânon do autor: `Documentos\Projetos\Memoria\` (BIO-CANONICA.md, ESTADO-DO-PROJETO.md, MEMORIA-SESSAO.md) — antes `Meus Projetos\03-Canon\`.
+- Volumes anteriores: `Projetos\Livros\Livro 01|02|03`; imagens em `Projetos\Livros\Imagens`.
+- Scripts do pipeline (5) corrigidos para o caminho novo: `auditar_asteriscos.py`, `gerar_bookdata.py`, `gerar_md.py`, `gerar_txt.py`, `medir_caps.py`. O `publicar.py` usa caminho relativo — nenhuma correção necessária.
+- Repo do site: `Projetos\Livros\04-Desvendando os Agentes de IA\site-livro-4` (git íntegro, sincronizado com origin/main).
+
