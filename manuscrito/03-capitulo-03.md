@@ -18,8 +18,6 @@ Conhecer a anatomia é o que transforma a promessa em especificação. Enquanto 
 
 ### Como cada agente lembra — e o que ele promete esquecer?
 
-*Pergunta para você: pela seção, qual a diferença entre a memória da Muse e a memória dos dots — e por que isso importa para você?*
-
 Comecemos pelo que os manuais dizem sobre lembrar, porque aqui surge a primeira surpresa. A Muse guarda suas memórias num arquivo — o MEMORY.md — que você pode ler e editar à mão; quando você pede para ela esquecer um tópico, ela remove "na medida do possível", e a própria documentação admite que, depois de apagado, a Muse "ainda pode lembrar" o que aprendeu com o que foi deletado. É honesto, é falho, e é auditável: você vê o arquivo.
 
 Os dots, da OpenAI, fizeram a escolha oposta. O seu dot recebe memórias do ChatGPT e cria memórias próprias — inclusive a partir dos aplicativos conectados e das notas que ele toma enquanto pesquisa em segundo plano. Só que você não vê nada disso: a documentação diz, explicitamente, que não é possível ver, apagar ou modificar memórias individuais do dot. A única forma de excluí-las é deletar o dot inteiro. Pense no que isso significa no escritório: o funcionário tem um caderno que você não pode ler, e a única forma de exigir a exclusão das memórias dele é encerrar o dot — e ainda assim os arquivos que ele criou sobrevivem.
@@ -34,8 +32,6 @@ E o que os quatro prometem não guardar? As credenciais. A Anthropic diz que o C
 
 ### De onde vem o contexto — e o que ele pode ver de você?
 
-*Pergunta para você: pela seção, de onde vem o contexto de cada agente — e qual detalhe da Muse deveria te deixar alerta?*
-
 O contexto é o campo de visão. Quanto mais conectores, mais o agente vê — e, no limite, o que ele vê é o que ele vai sugerir. O Claude Duet se alimenta dos aplicativos conectados na sua conta Claude: Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign, Calendly — e a Anthropic contava, em 10 de dezembro, mais de 15 mil conectores e plugins no seu marketplace. Os dots ligam-se a mais de 4 mil aplicativos no lançamento, número que passou de 10 mil em dezembro, e incluem e-mail e calendário do Google, da Microsoft e da iCloud. O Grok Bot trabalha com os aplicativos conectados — Slack, Notion, Google Drive, Teams — e aceita qualquer ferramenta sob medida: "qualquer MCP ou API", na frase da documentação, com um detalhe de arquitetura que interessa: as chaves de autorização nunca chegam ao Bot; ele vê apenas o resultado.
 
 A Muse, a opção da Meta, tem o detalhe mais perigoso dos quatro, e ele está na letra miúda. A Muse conecta aplicativos pelos seus conectores, troca apenas os dados necessários e permite configurar cada conexão como somente-leitura — tudo certo. Só que ela também é capaz de criar conectores personalizados, e a documentação avisa, sem diplomacia: "a Meta não revisa conectores personalizados nem como eles usam suas informações, então conceda acesso com cautela". Em português de corredor: a ferramenta que o agente constrói sozinha, para resolver a sua tarefa, ninguém auditou. É o equivalente a deixar o estagiário novato instalar um programa novo no computador da empresa porque ele decidiu que precisava.
@@ -48,8 +44,6 @@ E há um risco que a visão do agente traz de carona, e que os manuais hoje nome
 
 ### Como o agente mexe no mundo real — e o que ele nunca toca?
 
-*Pergunta para você: pela seção, como os quatro agentes tocam o mundo — e qual diferença de arquitetura mais deveria te assustar?*
-
 Nenhum dos quatro agentes vive dentro de uma aba de conversa. Todos têm um computador na nuvem — com navegador, arquivos e, no caso do Grok Bot, terminal — e é nesse computador que eles assinam sites, preenchem formulários e tocam o trabalho. As arquiteturas, porém, são bem diferentes, e a diferença importa.
 
 O Claude Duet dirige o navegador por um conjunto fixo de comandos — "abra esta página, clique aqui, digite isto" — dentro de uma máquina virtual dedicada, separada do LLM (o modelo de linguagem que pensa) — e você pode assumir o navegador a qualquer momento. Os dots têm o seu próprio computador na nuvem e, para comprar, usam o ChatGPT Wallet: em vez de entregar o número do seu cartão, o sistema gera um token de pagamento — um substituto do número do seu cartão, com número, código de segurança e validade próprios — e exige verificação de segurança em cada compra; o cartão real não é compartilhado nem com a loja, nem com o dot. A Muse roda na Muse Secure VM — um computador dedicado, com navegador próprio, protegido por camadas de defesa — e, se a tarefa precisa de uma ferramenta que não existe, a Muse a constrói para você.
@@ -61,8 +55,6 @@ O Grok Bot tem a arquitetura que mais deveria assustar quem acredita em "um agen
 ## A Autonomia: o que o agente decide
 
 ### Onde ficam as travas — e o que o agente se recusa a fazer?
-
-*Pergunta para você: pela seção, quais travas cada fabricante instalou — e qual delas é a mais sólida?*
 
 A quarta peça é a que separa o agente do chatbot: a autonomia. Não é workflow — nele, ninguém escreve os passos antes; os passos nascem do objetivo. (O que não impede que você congele uma rotina: aí sim, os passos repetem.) É aqui que o agente decide os passos — e é aqui que os manuais ficam mais interessantes, porque cada fabricante instalou os freios num lugar diferente.
 
@@ -79,8 +71,6 @@ O Grok Bot combinou o melhor dos dois modelos — aprovação humana e prazo de 
 ## O mapa dos quatro: mesma anatomia, freios diferentes
 
 ### Como escolher pela anatomia em vez do anúncio?
-
-*Pergunta para você: pela seção, o que a comparação das quatro peças revela na hora de escolher?*
 
 Juntando as quatro peças, o retrato é claro. Na memória, a Muse é a mais transparente — arquivo editável, ainda que imperfeito — e os dots são os mais opacos: memória que você não vê e só se apagam quando o agente é encerrado. No contexto, os quatro oferecem conectores generosos, mas só a Meta avisa, no rodapé da documentação, que os conectores personalizados criados pelo agente não passam por revisão. Nas ferramentas, todos têm computador na nuvem; só o Grok Bot divide um computador entre todos os agentes da conta — e ele é o único a advertir que Bots separados não são fronteira de segurança. Na autonomia, o Claude Duet tem a lista mais explícita de proibições; os dots têm o take over nas ações sensíveis — você assume o comando; a Meta tem a autoridade separada e a trilha de auditoria; o Grok Bot tem a aprovação que caduca em trinta minutos.
 
@@ -99,39 +89,16 @@ A mesma coreografia vale para agentes, com uma agravante: o analista de 2017 err
 **Conexão com o capítulo:** as quatro peças do agente são o mapa do seu escopo. Quem sabe o que o agente lembra, vê, toca e decide, dá acesso do tamanho certo.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Mapa das quatro peças:** escolha um agente que você usa e peça ao modelo para preencher, com base na documentação oficial, as quatro linhas — memória, contexto, ferramentas, autonomia. Ele devolve o mapa em minutos; você confere cada linha na fonte.
-- **Tradutor de manual:** cole um trecho da documentação de limites e peça ao modelo para reescrever em linguagem de contrato de trabalho — "o que ele pode fazer sem te perguntar", "o que ele sempre pergunta", "o que ele se recusa a fazer". É o manual traduzido para a sua realidade.
-- **Caçador de injeção:** peça ao modelo para simular, em ambiente seguro, como um e-mail malicioso tentaria sequestrar um agente — e que defesas o documento oficial promete contra cada ataque. É um teste de fogo sem fogo.
-- **Limite crítico:** o modelo descreve freios que não existem com a mesma naturalidade com que descreve os que existem — ele alucina arquitetura. Toda linha do mapa precisa de fonte: manual do fabricante, com data. Máquina propõe; a documentação aprova.
-
 ---
-
-## Na prática — desenhando o escopo do seu agente
-
-**Checklist de ação:**
-
-Escolha um agente que você já usa e escreva as quatro peças dele: memória, contexto, ferramentas, autonomia
-
-Para cada peça, marque o que a documentação oficial promete — e o que ela admite não conseguir fazer
-
-Liste o que o seu agente pode ver hoje (aplicativos conectados) e corte tudo o que a tarefa não exige
-
-Escreva as três ações que você nunca permitiria, nem com aprovação obrigatória — e verifique se o produto tem essa lista
-
-Teste o freio: peça uma ação sensível e confirme se ele pede aprovação, exige que você assuma, ou se recusa
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais são as quatro peças de um agente — e que pergunta cada uma responde? (na seção "A Memória: o que o agente lembra")*
+*Quais são as quatro peças de um agente — e que pergunta cada uma responde? (na seção "A Memória: o que o agente lembra")*
 
-*Pergunta para você: O que é injeção de prompt e por que as proteções não eliminam o risco? (na seção "O Contexto: o que o agente enxerga")*
+*O que é injeção de prompt e por que as proteções não eliminam o risco? (na seção "O Contexto: o que o agente enxerga")*
 
-*Pergunta para você: Como os quatro agentes diferem nas travas de autonomia — proibido, take over (você assume), autoridade separada, aprovação que expira? (na seção "A Autonomia: o que o agente decide")*
+*Como os quatro agentes diferem nas travas de autonomia — proibido, take over (você assume), autoridade separada, aprovação que expira? (na seção "A Autonomia: o que o agente decide")*
 
 ---
 

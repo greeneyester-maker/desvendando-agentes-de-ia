@@ -18,8 +18,6 @@ Este capítulo desmonta as três, com números e fontes — e com uma regra que 
 
 ### A grande massa já usa agentes — então por que nada mudou?
 
-*Pergunta para você: pela seção, qual é a diferença entre a adoção que a liderança enxerga e a adoção que a base pratica?*
-
 A adoção da massa é ampla, paralela e invisível. O relatório do MIT NANDA sobre o estado da IA nos negócios — revisão de mais de 300 iniciativas públicas de IA, entrevistas com 52 organizações e 153 líderes seniores, coberto pela Fortune em agosto de 2025 — trouxe o paradoxo que o mercado insiste em não ver: apenas 40% das empresas pesquisadas compraram assinatura oficial de LLM — o modelo de linguagem grande por trás dos chats, mas em mais de 90% delas os funcionários relataram uso regular de ferramentas pessoais de IA para tarefas de trabalho. Some o dado da Microsoft e do LinkedIn, da Work Trend Index de 2024: 78% dos usuários de IA levam as próprias ferramentas para o trabalho — o Bring Your Own AI. E a pesquisa da UpGuard, de novembro de 2025, com mais de 1.500 profissionais: mais de 80% usam ferramentas não aprovadas, menos de 20% usam apenas as aprovadas, e menos da metade conhece a política de IA da própria empresa.
 
 A Shadow AI — a inteligência artificial que a empresa usa sem saber — não é portanto exceção de rebelde: é a regra da massa. E a massa não é burra nem irresponsável; é pragmática. Ela usa a ferramenta que resolve hoje, no canal que já tem aberto, sem esperar a política que a empresa não escreveu. E usa pelo utilitário, não pela ambição. O sintoma dessa prática está nos números de política: na pesquisa da KPMG, apenas 40% dos funcionários dizem que o local de trabalho tem alguma diretriz sobre IA generativa; a Cloud Security Alliance, em nota de pesquisa de maio de 2026, registra 8 em 10 funcionários usando ferramentas não aprovadas contra apenas 37% das empresas com qualquer política de governança de IA.
@@ -31,8 +29,6 @@ E aí vive a primeira ilusão. Quando a Microsoft publicou, em abril de 2025, qu
 ## A ilusão da supervisão
 
 ### Quem aprova tudo não supervisiona nada?
-
-*Pergunta para você: pela seção, o que o experimento do coin flip prova sobre a supervisão humana — e o que a Anthropic admite sobre os próprios usuários?*
 
 Se a adoção é rasa, a supervisão é mais rasa ainda. O experimento do coin flip — que abriu este capítulo — é a ponta: 86% de adesão à inclinação do agente, 77% de argumentos repetidos sem crédito, 52% de decisão final chamada de "minha". A Anthropic, dona do dado, não parou por aí. Em março de 2026, ao lançar o modo automático do Claude Code, ela registrou que os usuários aceitam 93% dos prompts de permissão — e nomeou o fenômeno: fadiga de aprovação, o estado em que as pessoas param de prestar atenção no que aprovam. O carimbo virou rotina, e a rotina virou risco.
 
@@ -46,8 +42,6 @@ O padrão do sistema frouxo é sempre o mesmo, e você reconhece um pelo telefon
 
 ### Como saber se o agente está te ajudando ou só te movimentando?
 
-*Pergunta para você: pela seção, o que o laboratório do stopwatch prova sobre a percepção de produtividade — e o que a jagged frontier acrescenta?*
-
 A terceira ilusão é a mais difícil de medir, e por isso a mais interessante. O estudo da METR, de 10 de julho de 2025, é o laboratório do stopwatch: 16 desenvolvedores experientes de código aberto, 246 tarefas reais, cronômetro na mão. Resultado: com IA, eles ficaram 19% mais lentos. E o resto da história: eles esperavam acelerar 24% e, mesmo depois de completar as tarefas, acreditavam que tinham acelerado 20%. A percepção e o cronômetro não só discordaram — apontaram para lados opostos. (Honestidade obrigatória: em 24 de fevereiro de 2026, a própria METR publicou que os dados do experimento novo são "evidência muito fraca" e que "é provável que os desenvolvedores estejam mais acelerados com IA agora, no início de 2026, do que nossas estimativas do início de 2025" — 57 desenvolvedores, 143 repositórios, mais de 800 tarefas. O ponto do livro não é o sinal do resultado — é a distância permanente entre o que sentimos e o que medimos.)
 
 O estudo da BCG com o Harvard Business School — 758 consultores, publicado em 2023 — dá o nome do fenômeno: jagged frontier, a fronteira dentada. Dentro da fronteira de capacidade da IA, os consultores foram 12,2% mais produtivos, 25,1% mais rápidos e 40% melhores em qualidade. Fora da fronteira, foram 19 pontos percentuais menos propensos a acertar a solução. A produtividade, portanto, não é um atributo do agente: é um atributo do encaixe entre a tarefa e a ferramenta. E a grande massa não distingue os dois — usa o mesmo agente, com o mesmo entusiasmo, dentro e fora da fronteira.
@@ -60,8 +54,6 @@ Até os fornecedores fazem a conta. O Índice Econômico da Anthropic — análi
 
 ### Por que os "sistemas" caseiros da grande massa quebram tanto?
 
-*Pergunta para você: pela seção, o que une os sistemas frágeis da massa — e o que o caso Klarna ensina em escala corporativa?*
-
 O sistema frágil da massa tem quatro sintomas: não tem dono (ninguém responde pelo resultado), não tem base (os dados vivem em abas, planilhas e memória de aplicativo), não tem permissão desenhada (o acesso é genérico, porque configurar leva tempo) e não tem verificação (a conferência, quando existe, chega depois do erro). Cada sintoma, sozinho, é administrável. Os quatro juntos produzem o padrão que o Capítulo 2 já mostrou em casos corporativos — e que a massa reproduz em escala doméstica, sem holofote.
 
 O caso corporativo que melhor ensina é o Klarna. A empresa anunciou, em 2024, que a IA fazia "o trabalho equivalente de 700 agentes em tempo integral"; em agosto de 2025, a Fortune registrou o caminho de volta: o número de agentes de suporte gerenciados por fornecedores caiu de cerca de 3.000 para 2.300 no lançamento do assistente e para 2.200 em agosto de 2025 — e o fornecedor terceirizado recontratou duas pessoas num piloto que combina atendentes humanos treinados com IA. A lição não é que a IA falhou: é que o corte sem base — sem dado organizado, sem processo, sem métrica de qualidade — cobra a conta com juros. Foi exatamente o que o CEO admitira à Bloomberg meses antes: o custo tinha sido "um fator de avaliação predominante demais".
@@ -73,8 +65,6 @@ E há um sintoma que o mercado insiste em não enxergar: a resistência — gent
 ## O peso do movimento
 
 ### Qual é o preço de uma produtividade que não se mede?
-
-*Pergunta para você: pela seção, o que os dados da Microsoft sobre o dia de trabalho infinito somam ao problema dos agentes?*
 
 A massa já vivia afogada em movimento antes dos agentes. A Microsoft, na Work Trend Index de 2022, batizou o fenômeno de paranoia da produtividade: 87% dos funcionários se declaram produtivos, enquanto apenas 12% dos líderes têm confiança plena na produtividade das suas equipes — horas, reuniões e mensagens aumentavam, e a confiança caía. Em junho de 2025, a mesma série mediu o "dia de trabalho infinito": o funcionário é interrompido a cada dois minutos durante o horário de trabalho — 275 vezes por dia — por reuniões, e-mails e chats; 40% de quem está on-line às seis da manhã já revisa o e-mail do dia. Movimento nunca faltou. Sobra. A S&P Global mediu o tamanho da fila em março de 2025, com mais de mil respondentes: a fatia de empresas abandonando a maioria das iniciativas de IA saltou de 17% em 2024 para 42% em 2025, e a organização média abortou 46% das provas de conceito.
 
@@ -93,39 +83,16 @@ Quando centralizamos as regras em uma fonte única, o barulho caiu e a decisão 
 **Conexão com o capítulo:** movimento não é produtividade, e agente não conserta processo — apenas acelera o que existe, inclusive o barulho.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Log de uma semana:** peça ao modelo para organizar, por sete dias, o que o agente fez de útil, o que só moveu e o que deu errado. Ele devolve o quadro na hora; você só precisa preencher com a verdade.
-- **Avaliador de encaixe:** descreva três tarefas suas e peça ao modelo para classificá-las em "dentro da fronteira" (a IA ajuda muito) e "fora da fronteira" (a IA atrapalha) — o teste da jagged frontier aplicado à sua mesa.
-- **Detector de carimbo:** peça ao modelo para estimar, pela sua descrição, quantas aprovações você concede sem ler — e para desenhar um ritual de verificação de dez minutos que sobreviva à sua rotina.
-- **Limite crítico:** todos os números deste capítulo têm veículo, data e amostra nas Referências — e vários vêm dos próprios fornecedores. O modelo vai te citar estatística sem fonte nenhuma, com a mesma fluência com que alucina a certa — alucinação é o nome: a resposta parece sólida, bem escrita e está errada. Máquina propõe; o número confirma.
-
 ---
-
-## Na prática — medindo o que é movimento
-
-**Checklist de ação:**
-
-Por sete dias, anote o que o seu agente fez de útil, o que só moveu e o que deu errado
-
-Escolha uma tarefa recorrente e meça o tempo antes e depois do agente — com cronômetro, não com sensação
-
-Conte quantas aprovações você concedeu sem ler na última semana e desenhe um ritual de verificação
-
-Liste os seus "sistemas" improvisados e marque quais têm dono, base, permissão e verificação
-
-Elimine um movimento sem resultado desta semana — e reinvista o tempo em uma tarefa dentro da fronteira
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que o experimento do coin flip prova sobre a supervisão humana — e o que a fadiga de aprovação acrescenta? (na seção "A ilusão da supervisão")*
+*O que o experimento do coin flip prova sobre a supervisão humana — e o que a fadiga de aprovação acrescenta? (na seção "A ilusão da supervisão")*
 
-*Pergunta para você: O que o laboratório do stopwatch mostrou sobre a percepção de produtividade — e por que a ressalva temporal da METR fortalece o argumento? (na seção "A ilusão da produtividade")*
+*O que o laboratório do stopwatch mostrou sobre a percepção de produtividade — e por que a ressalva temporal da METR fortalece o argumento? (na seção "A ilusão da produtividade")*
 
-*Pergunta para você: Quais são os quatro sintomas do sistema frágil — e o que o caso Klarna ensina em escala? (na seção "Os sistemas frágeis")*
+*Quais são os quatro sintomas do sistema frágil — e o que o caso Klarna ensina em escala? (na seção "Os sistemas frágeis")*
 
 ---
 

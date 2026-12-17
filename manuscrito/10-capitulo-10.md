@@ -18,8 +18,6 @@ A tese deste capítulo é que os quatro passos não são sobre tecnologia: são 
 
 ### Como escolher um caso que sobrevive ao contato com a realidade?
 
-*Pergunta para você: pela seção, quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum dos três aparece?*
-
 A OpenAI, no guia que publicou em 7 de abril de 2025, dá o critério mais seco do mercado: priorize fluxos que antes resistiram à automação. Três sinais marcam essa resistência — a decisão complexa (aprovar um reembolso, abrir uma exceção), a regra difícil de manter (uma revisão de segurança de fornecedores que muda toda semana) e a dependência de dados não estruturados (ler um sinistro de seguro e decidir). E arremata com a frase que deveria estar estampada em todo comitê: se o caso não atende claramente a esses critérios, "uma solução determinística pode ser suficiente" — aquela que segue regra fixa e não adivinha. A regra de negócio que já funciona no Excel não fica melhor com agente; fica pior, porque ganha risco sem ganhar velocidade.
 
 O segundo critério é a tolerância a erro, e a AWS transformou o critério em tabela. A empresa separa quatro níveis pela taxa de erro que o negócio aceita: totalmente autônomo, quando 1% a 2% de erro é suportável; humano no laço, abaixo de 0,5%; copiloto, perto de zero; e humano liderando com apoio do agente, tolerância zero. Custo e velocidade caem nessa ordem: quanto menor a tolerância, mais caro e mais lento. E a AWS avisa que volume, sozinho, não decide — caso raro e caro pode justificar assistência agêntica; caso frequente e bobo pode continuar no workflow de sempre.
@@ -32,8 +30,6 @@ O terceiro critério é o mais cruel, e vem da academia. O experimento de campo 
 
 ### Por que o agente faz-tudo erra mais que o agente com um cargo?
 
-*Pergunta para você: pela seção, o que o manual da xAI manda fazer na primeira mensagem de um agente — e por que isso é método, não frescura?*
-
 A instrução mais valiosa dos manuais não está numa norma de segurança: está no guia de início da xAI. "Dê a cada Bot um trabalho na primeira mensagem e peça a ele que lembre como você quer que o trabalho seja feito" — porque "um Bot com um trabalho constrói contexto mais útil do que um assistente faz-tudo". O documento descreve uma escada de três degraus: primeiro um assistente que encontra e rascunha; depois um Bot com um trabalho, assumindo uma tarefa que você repete; e só no topo, um time de Bots com um objetivo maior. A escada tem uma régua: os exemplos de redação do manual pedem aprovação antes de agir.
 
 A Microsoft ensina o mesmo: a documentação do Copilot Studio manda começar com um agente e dividir em vários apenas quando a necessidade de modularidade — ou um limite que um agente só não deveria cruzar — ficar clara. A regra existe porque multiagente resolve um problema que a maioria dos casos não tem e cobra um preço que ela não quer pagar: contexto dividido, responsabilidade diluída, depuração difícil. O HumanLayer, no ensaio que o Capítulo 8 citou, fecha o argumento pelo outro lado: os agentes que funcionam em produção são pequenos e focados, com três a dez passos, vinte no máximo.
@@ -45,8 +41,6 @@ Um caso, um trabalho, um dono. O cargo vem antes da ferramenta: a AWS, no seu fr
 ## O contexto enxuto
 
 ### Quanto contexto um agente precisa — e por que menos costuma ser mais?
-
-*Pergunta para você: pela seção, qual é o princípio da Anthropic para montar contexto, e o que a academia mede sobre janela de contexto cheia?*
 
 A Anthropic publicou, em setembro de 2025, o texto que resume a disciplina: boa engenharia de contexto é "encontrar o menor conjunto possível de tokens de alto sinal" que maximize a chance do resultado desejado. Três consequências caem dessa frase. A primeira é a altitude: a instrução precisa ficar na zona Goldilocks — nem regra dura demais, que engessa o caso, nem vaga demais, que deixa o agente adivinhar. A segunda é a ferramenta: o conjunto inchado e sobreposto é a falha mais comum, porque "se um engenheiro humano não consegue dizer com segurança qual ferramenta se aplica, não se pode esperar mais de um agente". A terceira é o exemplo: exemplos canônicos e diversos — a Anthropic recomenda de três a cinco —, em vez de uma lista de exceções que ninguém lê.
 
@@ -62,8 +56,6 @@ Quem desenha o contexto precisa de uma verdade para conferir. A AWS pede, no in�
 
 ### Como dar a chave do tamanho certo sem travar o trabalho?
 
-*Pergunta para você: pela seção, o que o NCSC exige antes de considerar um agente pronto para implantação?*
-
 A regra mais seca da segurança vem do NCSC, o centro de segurança cibernética do Reino Unido: se você não pode entender, monitorar ou conter as ações de um agente, ele não está pronto para implantação. A frase inverte a pergunta que todo comitê faz — não "o que ele consegue fazer?", mas "o que eu consigo conter?". E a ordem das operações é objetiva: privilégio mínimo, escopo limitado, dono nomeado e quem pode pará-lo — definidos antes de conectar dados reais, com implantação incremental a partir de pilotos delimitados.
 
 No dia a dia, a escada de permissão é a dos manuais. A documentação da Muse — cuja escada de aprovações o Capítulo 9 já detalhou — manda começar por tarefas de baixo risco "enquanto você aprende" e revisar as permissões periodicamente, como quem revisa fechadura depois de mudar de inquilino. A xAI manda colocar limites permanentes na descrição de cada Bot e regras estreitas de "perguntar primeiro" para ações como enviar, publicar, excluir, comprar ou tocar produção. A ISACA — a associação de profissionais de auditoria e controle de TI — transforma a escada em arquitetura: todas as ações de ferramenta passam por um ponto único de aplicação de política — o porteiro que aprova ou bloqueia cada ação antes de ela acontecer —, aprovação humana para ações destrutivas, financeiras, legais, reguladas ou irreversíveis, registro com redação, e modos de fallback seguros — somente leitura, apenas recomendação, aprovação manual.
@@ -75,8 +67,6 @@ O detalhe que separa a permissão que funciona da que enfeita é onde ela aconte
 ## Medir para decidir
 
 ### Como saber, no fim de 30 dias, se o caso escala ou morre?
-
-*Pergunta para você: pela seção, quais indicadores mostram que um agente está de fato sendo usado — e o que fazer quando eles dizem que não?*
 
 A medição começa antes do prompt, não depois. A Anthropic trata como pré-requisito do próprio trabalho de instrução uma definição clara dos critérios de sucesso do caso e formas de testar empiricamente contra eles — porque, como avisa o guia, nem toda falha se resolve com engenharia de prompt. A Google Cloud completa com a métrica que mais importa e menos aparece nos relatórios: taxa de retenção do que o agente produz. Se a pessoa mantém 80% do rascunho gerado, o agente funcionou; se apaga e começa de novo, ele falhou. O sinal real, diz o mesmo texto, é a rejeição implícita — o desfazer, o reverter, a correção silenciosa —, não o joinha que quase ninguém clica.
 
@@ -101,39 +91,16 @@ Com agentes, a engenharia é a mesma, com uma diferença de velocidade: o analis
 **Conexão com o capítulo:** escolher bem é a única parte do método que não se conserta depois.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Testador de caso:** descreva três tarefas suas ao modelo e peça a ele quais se encaixam nos três sinais — decisão complexa, regra difícil de manter, dados não estruturados — e qual deve ficar no workflow de sempre.
-- **Redator de cargo:** peça ao modelo para escrever, no formato da AWS, o cargo do seu primeiro agente — propósito, dono, nível de autonomia, critérios de sucesso, tópicos fora de escopo e como escalar quando travar.
-- **Enxugador de contexto:** cole o seu prompt atual e peça ao modelo para cortar o que não é sinal de alta — ferramentas sobrepostas, exceções acumuladas, instruções vagas — mantendo três a cinco exemplos canônicos.
-- **Limite crítico:** o modelo desenha o método no vazio — ele não conhece seus fluxos, seus dados nem sua tolerância a erro. Os quatro passos e o plano de 30 dias estão ancorados em fontes com data, nas Referências; a escolha final é sua.
-
 ---
-
-## Na prática — o plano de 30 dias
-
-**Checklist de ação:**
-
-Semana 1: escolha um caso pelos três sinais (analista: a rotina que você já mede; gestor: o fluxo travado em aprovação; dono: atendimento ou orçamento), escreva o cargo do agente e os critérios de sucesso — e decida o que ele não pode fazer
-
-Semana 2: monte o contexto enxuto (três a cinco exemplos, sem ferramenta sobrando), escreva as três listas de permissão e ligue o modo somente-leitura
-
-Semana 3: monte o conjunto de ground truth com dez a vinte interações esperadas e meça retenção, desfazer e tempo — não logins
-
-Semana 4: o portão — reúna o dono, os números e a decisão: escalar para escrita, manter em leitura ou arquivar o caso
-
-Antes de tudo: confirme que você consegue entender, monitorar e conter o agente — se não consegue, ele não está pronto
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum aparece? (na seção "Escolher o caso: o que merece um agente")*
+*Quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum aparece? (na seção "Escolher o caso: o que merece um agente")*
 
-*Pergunta para você: O que o manual da xAI manda fazer na primeira mensagem — e por que isso é método, não frescura? (na seção "Um caso, um trabalho")*
+*O que o manual da xAI manda fazer na primeira mensagem — e por que isso é método, não frescura? (na seção "Um caso, um trabalho")*
 
-*Pergunta para você: Quais indicadores mostram que um agente está de fato sendo usado, e qual é o portão de decisão no fim dos 30 dias? (na seção "Medir para decidir")*
+*Quais indicadores mostram que um agente está de fato sendo usado, e qual é o portão de decisão no fim dos 30 dias? (na seção "Medir para decidir")*
 
 ---
 

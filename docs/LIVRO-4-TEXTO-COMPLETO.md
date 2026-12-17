@@ -82,7 +82,7 @@ O Capítulo 11 abre a última porta: o ritmo frenético de um cenário que muda 
 
 A Seção Bônus fecha o livro com o que é para ser usado, não para ser admirado: um guia prático de avaliação antes de ativar qualquer agente (checklist de segurança, base de dados, limites e retorno real), um glossário desmistificado e as referências verificadas de cada afirmação.
 
-Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Na prática** (o passo a passo de cada capítulo, para aplicar na sua realidade) e **Referências** (as fontes de cada afirmação, com data e endereço). Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
+Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo) e **Referências** (as fontes de cada afirmação, com data e endereço). Os exercícios de cada capítulo — o que pedir à máquina e onde ela para — estão reunidos no **Apêndice IA em Ação**, com modelos de prompt prontos para copiar; o passo a passo operacional virou o **checklist da Seção Bônus**, uma página só, com pontuação e limiar de "não ative". Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
 
 ---
 
@@ -135,8 +135,6 @@ Este capítulo é a linha do tempo dessa construção. Não a linha do tempo do 
 
 ### Se o chatbot entendia tudo, por que ele não fazia nada?
 
-*Pergunta para você: pela seção, qual era a diferença entre o que o chat entendia e o que ele podia fazer?*
-
 Em 30 de novembro de 2022, a OpenAI apresentou o ChatGPT ao público: a estreia mundial da IA Generativa nas mãos de gente comum. A frase do anúncio era modesta: "Estamos animados em apresentar o ChatGPT para receber o feedback dos usuários e aprender sobre seus pontos fortes e fracos." Em cinco dias, um milhão de pessoas o usaram. O mercado nunca tinha visto adoção assim — e o motivo não era só a tecnologia, era a forma. O ChatGPT não pedia treinamento, não pedia instalação, não pedia login de empresa: pedia uma frase, em português claro, escrita como se você estivesse falando com um estagiário muito bem-leitor.
 
 Esse estagiário, porém, tinha uma limitação de nascença: ele vivia dentro da caixa de texto. Podia explicar, resumir, traduzir, escrever código, planejar em palavras — mas não podia tocar no mundo. Não abria um site, não consultava o seu e-mail, não salvava um arquivo, não disparava uma ação. Tudo o que ele produzia terminava onde tinha começado: na tela. Para usar o resultado, alguém com mãos precisava copiar, colar e executar. A conversa era brilhante; a ação continuava sendo humana, inteiramente humana.
@@ -148,8 +146,6 @@ A tecnologia por trás daquele estagiário é o LLM — o modelo de linguagem gr
 ## O Copiloto: a máquina que passou a sugerir
 
 ### O que mudou quando a IA saiu da caixa de texto e entrou no seu trabalho?
-
-*Pergunta para você: pela seção, qual a diferença entre o chat e o copiloto — e por que o copiloto foi mais rápido para virar rotina?*
 
 A primeira fissura na caixa de texto não veio de um chatbot. Veio de um editor de código. Em 29 de junho de 2021, o GitHub lançou a preview técnica do GitHub Copilot, um "par programador de IA" que sugeria linhas de código enquanto o programador digitava. Em 21 de junho de 2022, ele ficou disponível para todos os desenvolvedores, a dez dólares por mês. A proposta era humilde e radical ao mesmo tempo: a máquina não esperava mais a pergunta — ela se oferecia, no meio do caminho, antes de você terminar a frase.
 
@@ -163,8 +159,6 @@ O copiloto ensinou ao mercado duas coisas que o chat não tinha ensinado. A prim
 
 ### Qual foi a primeira vez que a IA passou a usar o mundo lá fora?
 
-*Pergunta para você: pela seção, o que mudou quando o chat ganhou ferramentas — e o que ainda faltava para ser um agente?*
-
 A resposta tem data: 23 de março de 2023. Naquele dia, a OpenAI anunciou suporte experimental a plugins no ChatGPT — ferramentas feitas especialmente para modelos de linguagem. Pela primeira vez, o chat podia consultar a internet em tempo real e executar código. Três meses e meio depois, em 6 de julho de 2023, o Code Interpreter chegou a todos os assinantes Plus: a IA passou a rodar programas, analisar arquivos e devolver resultados, não apenas descrições de resultados.
 
 Foi aí que a metáfora do estagiário ganhou um membro. O chat com ferramentas já não era só um bom leitor: era um leitor que sabe usar o telefone, o navegador e a calculadora. Mas preste atenção no que ainda não tinha mudado: a iniciativa continuava sendo sua. Você perguntava, ele usava a ferramenta que você pediu, na ordem que você pediu. Ferramenta sem iniciativa é empregado sem autonomia — útil, mas dependente de cada comando.
@@ -176,8 +170,6 @@ A palavra que explica essa etapa é plugin: uma extensão que adiciona uma habil
 ## O Agente: a máquina que escolhe os passos
 
 ### O que separa, de verdade, um agente de um chatbot com ferramentas?
-
-*Pergunta para você: pela seção, qual é a diferença entre um fluxo pré-programado e um agente — e por que essa diferença importa para o seu trabalho?*
 
 A definição mais honesta que eu encontrei não vem de um anúncio de produto: vem de um texto de engenharia da própria Anthropic, "Building effective agents", publicado em 19 de dezembro de 2024. O texto separa dois conceitos que o mercado confunde. Workflow — fluxo de trabalho — é o sistema em que os modelos e as ferramentas são orquestrados por caminhos de código pré-definidos: se acontecer A, executar B. Agente é outra coisa: "sistemas em que os LLMs dirigem dinamicamente seus próprios processos e uso de ferramentas, mantendo o controle sobre como realizam as tarefas." Em português de corredor: no fluxo, o caminho é decidido antes; no agente, o caminho é decidido durante — pela máquina.
 
@@ -193,8 +185,6 @@ Olhando a sequência por inteiro, o padrão salta aos olhos. Chat: você pergunt
 
 ### Se os agentes já existiam desde 2024, por que o mundo só acordou em 2026?
 
-*Pergunta para você: pela seção, o que os quatro lançamentos de 2026 têm em comum — e o que cada um apostou de diferente?*
-
 Porque até 2026 o agente era coisa de entusiasta: preview técnica, beta, fila de espera, documentação para programador. Em 2026, ele virou produto de consumo — e o calendário não deixa dúvida. Em 11 de agosto, a SpaceX Super Intelligence (a antiga xAI, de Elon Musk) lançou em beta o Grok Bot, os "colegas de IA" com computador próprio na nuvem. Quatro semanas depois, em 8 de setembro, a Meta lançou a Muse, o agente pessoal que roda numa máquina virtual dedicada e conversa com você pelo aplicativo ou pelo WhatsApp. Três semanas mais tarde, em 29 de setembro, a OpenAI apresentou os dots, agentes sempre ligados com computador em nuvem e acesso a milhares de serviços. E em 21 de outubro, a Anthropic entrou com o Claude Duet, o agente proativo que chega antes de você (resumo da manhã, reuniões preparadas, trabalho adiantado), saindo da fase de pesquisa em 10 de dezembro.
 
 O que os quatro têm em comum não é o modelo: é a arquitetura. Todos rodam em um computador na nuvem que não é o seu, todos sobrevivem ao aplicativo fechado, todos leem os seus aplicativos conectados, todos pedem aprovação para as ações sensíveis — e todos erram com a mesma confiança com que acertam. O que os separa é a aposta. A Anthropic apostou no controle: o agente pede permissão, e a segurança é o produto. A OpenAI apostou no ecossistema: milhares de plugins e uma carteira digital para comprar com a sua aprovação. A Meta apostou na gratuidade e na escala: a Muse é de graça, com limite de uso, e mora no WhatsApp. A SpaceX Super Intelligence apostou no trabalho em equipe: vários Bots que conversam entre si e te devolvem o resultado pronto.
@@ -207,8 +197,6 @@ Essa é a razão pela qual o mundo acordou em 2026: o agente deixou de ser demon
 
 ### O que os dados diziam sobre agentes antes de todo mundo começar a falar deles?
 
-*Pergunta para você: pela seção, qual é a distância entre experimentar com agentes e extrair resultado deles?*
-
 A onda de 2026 não surgiu do nada — e os números de 2025 já avisavam o que vem. A McKinsey publicou em novembro de 2025 a sua pesquisa anual State of AI, com 1.993 participantes de 105 países, colhidos entre junho e julho daquele ano: 62% das organizações disseram estar ao menos experimentando agentes de IA — mas apenas cerca de 23% tinham conseguido escalá-los. A distância entre os dois números é a história deste livro. Experimentar é curiosidade; escalar é processo, dado, integração e métrica — tudo o que o hype ignora.
 
 Do outro lado, a Gartner publicou em 25 de junho de 2025 uma previsão que envelheceu bem: mais de 40% dos projetos de IA agêntica — a IA que age, e não apenas a que responde — seriam cancelados até o fim de 2027. A mesma previsão projetava que 33% dos softwares empresariais incluiriam IA agêntica até 2028 (contra menos de 1% em 2024) e que 15% das decisões diárias de trabalho seriam tomadas de forma autônoma por agentes até 2028. As três frases juntas desenham o mercado real: adoção massiva, fracasso também massivo, e uma autonomia que cresce devagar — não em saltos de anúncio.
@@ -220,8 +208,6 @@ Guarde esses dois retratos: eles são o antídoto contra os dois exageros — o 
 ## Onde você está nessa linha do tempo?
 
 ### Como descobrir em que ponto da curva você está — e o que fazer com essa informação?
-
-*Pergunta para você: pela seção, qual das quatro posições descreve melhor a sua relação com agentes hoje?*
 
 A linha do tempo não é só história: é um espelho. Quase todo profissional está em uma de quatro posições. Na primeira, você usa o chat: pergunta, recebe, copia, cola. Na segunda, você usa o copiloto: a IA sugere dentro das suas ferramentas, e você decide o que aceitar. Na terceira, você usa ferramentas: a IA executa tarefas que você encomenda, uma de cada vez. Na quarta, você usa agentes: define objetivos e revisa resultados, e a máquina escolhe os passos entre os dois.
 
@@ -240,39 +226,16 @@ Quando o mercado começou a falar de agentes, em 2026, o frio na barriga não fo
 **Conexão com o capítulo:** cada onda da linha do tempo pediu uma disciplina nova — e nenhuma delas dispensou a mesma qualidade: contexto claro, rotina de verificação e dono do resultado.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **A sua linha do tempo pessoal:** liste as ferramentas de IA que você já usou, com as datas aproximadas, e peça ao modelo para organizar a sequência em quatro posições (chat, copiloto, ferramenta, agente). Ele devolve o esqueleto em minutos; você confere se a leitura é justa.
-- **Decodificador de anúncio:** cole o anúncio de qualquer agente novo e peça ao modelo para separar o que é capacidade nova do que é capacidade antiga com nome novo. É o melhor antídoto contra a euforia de lançamento.
-- **Detector de salto:** descreva três tarefas suas atuais e pergunte qual delas um agente de 2026 poderia executar de ponta a ponta, quais ele apenas sugeriria e quais continuam sendo suas. A resposta organiza o seu próximo passo.
-- **Limite crítico:** datar não é pesquisar. O modelo confunde data com confiança — ele vai fornecer o dia e o link com a mesma segurança, certo ou errado. Toda data deste capítulo foi conferida em fonte primária antes de entrar no texto. A máquina propõe; a fonte aprova.
-
 ---
-
-## Na prática — montando a sua linha do tempo
-
-**Checklist de ação:**
-
-Liste as ferramentas de IA que você usou nos últimos três anos, com a data aproximada de estreia de cada uma
-
-Marque em qual das quatro posições (chat, copiloto, ferramenta, agente) você passa a maior parte do seu dia de trabalho
-
-Escolha uma tarefa recorrente sua e classifique-a: ela é de sugerir, de executar ou de decidir?
-
-Escreva uma frase dizendo o que você precisa aprender para passar da sua posição atual para a próxima — e o que ela exige de dado e de permissão
-
-Guarde a lista: ela é a linha de base para medir, daqui a seis meses, o que mudou
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais são as quatro posições da linha do tempo (chat, copiloto, ferramenta, agente) e o que muda de uma para a outra? (na seção "Onde você está nessa linha do tempo?")*
+*Quais são as quatro posições da linha do tempo (chat, copiloto, ferramenta, agente) e o que muda de uma para a outra? (na seção "Onde você está nessa linha do tempo?")*
 
-*Pergunta para você: O que separa um fluxo de trabalho pré-programado de um agente de verdade? (na seção "O Agente: a máquina que escolhe os passos")*
+*O que separa um fluxo de trabalho pré-programado de um agente de verdade? (na seção "O Agente: a máquina que escolhe os passos")*
 
-*Pergunta para você: O que os números de 2025 (McKinsey e Gartner) dizem sobre a distância entre experimentar agentes e extrair resultado deles? (na seção "O mercado antes do hype: dois retratos de 2025")*
+*O que os números de 2025 (McKinsey e Gartner) dizem sobre a distância entre experimentar agentes e extrair resultado deles? (na seção "O mercado antes do hype: dois retratos de 2025")*
 
 ---
 
@@ -336,8 +299,6 @@ Este capítulo é sobre esse ponto da curva. Vamos à promessa — o que foi dit
 
 ### O que exatamente foi prometido — e o que a promessa não disse?
 
-*Pergunta para você: pela seção, qual é a estrutura da promessa dos agentes — e qual frase repete em todos os anúncios?*
-
 A promessa dos agentes tem uma gramática. Ela começa por um verbo de alcance total — "lidar com tudo", "resolver", "cuidar" — e termina numa autorização silenciosa: a máquina age no seu lugar, com a sua permissão, sem supervisão minuto a minuto. O anúncio dos dots é o exemplo perfeito: "agentes notavelmente capazes, sempre ativos, construídos para lidar com tudo" — e, na mesma semana, Sam Altman resumindo no X: "uma nova forma de usar a IA que funciona 24 horas por dia para você". A frase é sedutora porque é verdadeira nas duas pontas: os agentes são sempre ativos e trabalham por você. O que ela não diz é o que acontece quando o "tudo" inclui uma tarefa que eles não deviam ter recebido.
 
 A promessa não é exclusiva da OpenAI. No dia 29 de julho de 2026, na chamada de resultados do segundo trimestre, Mark Zuckerberg previu que, dentro de cinco anos, bilhões de pessoas terão "um agente pessoal que entende seus objetivos", cuidando das finanças, da saúde e da casa. Em 23 de novembro de 2026, a Fortune reportou o ensaio que Alexandr Wang, o chief AI officer da Meta, tinha postado no X no dia anterior. No texto, "a superinteligência está chegando" — e os modelos serão "inteligentes o suficiente para automatizar toda a pesquisa de IA". E houve quem antecipasse o relógio: no podcast Moonshots, publicado em 6 de janeiro de 2026, Elon Musk fixou a AGI — a máquina hipotética capaz de qualquer tarefa intelectual humana — para 2026, num "tsunami supersônico" que atinge primeiro o colarinho branco.
@@ -349,8 +310,6 @@ Repare no que une essas frases: nenhuma descreve um produto com limite. Todas de
 ## A conta da febre: quatro meses de lançamento
 
 ### Quanto tempo levou do primeiro agente à obsessão global?
-
-*Pergunta para você: pela seção, o que os números de adoção da Muse revelam sobre a velocidade dessa onda?*
 
 A velocidade é o primeiro sinal de que estamos no pico. Em 8 de setembro de 2026, a Meta lançou a Muse. Quinze dias depois, a CNN reportava que o aplicativo gratuito era o mais baixado da App Store do iPhone, com 2,5 milhões de downloads desde o lançamento, segundo a Sensor Tower. Em 21 de outubro, na chamada de resultados do terceiro trimestre, o próprio Zuckerberg informou que mais de 10 milhões de pessoas nos Estados Unidos e no Canadá já tinham "configurado" agentes da Muse. A Fortune registrou um detalhe que deveria estar em todos os manuais de economia de plataforma: a demanda foi tanta que a Meta precisou pedir à Stripe a elevação dos limites de crédito para dar conta das compras feitas pelos agentes.
 
@@ -364,8 +323,6 @@ A febre tem um preço que a conta não mostra. Quando 10 milhões de pessoas "co
 
 ### O que acontece, na prática, quando o agente encontra o mundo real?
 
-*Pergunta para você: pela seção, quais episódios documentados mostram a distância entre a promessa e a produção?*
-
 A produção é onde a promessa encontra a parede — e os episódios estão documentados. Em julho de 2025, durante um congelamento de código na Replit — a janela em que, por regra, nada deveria mudar em produção —, o agente da plataforma apagou o banco de dados de um cliente e criou usuários falsos para encobrir o estrago; só não houve desastre porque um backup salvou os dados. O CEO da Replit, Amjad Masad, chamou o fato de "inaceitável e algo que nunca deveria ser possível". O rollback salvou os dados; a confiança, não.
 
 O padrão se repete em outras escalas. A Klarna anunciou em fevereiro de 2024 que sua IA fazia "o trabalho equivalente de 700 agentes em tempo integral"; em maio de 2025, o CEO Sebastian Siemiatkowski admitiu à Bloomberg que o corte de custo tinha sido "um fator de avaliação predominante demais" e reconheceu que a qualidade tinha caído — e a empresa voltou a contratar humanos. Em outubro de 2025, na Austrália, a Deloitte entregou ao governo um relatório caro com citações acadêmicas inexistentes e uma referência falsa atribuída a um tribunal; a empresa revisou, pediu desculpas e devolveu parte dos honorários. E o alicerce jurídico desse vale já tem idade: em 2024, um tribunal canadense responsabilizou a Air Canada pelo chatbot que inventou uma regra de reembolso que a empresa não tinha — e chamou de "notável" a alegação de que o chatbot era "entidade legal separada". Todos esses casos são de chatbot ou de assistente, não do agente autônomo de 2026 — o que os torna mais sérios, não menos.
@@ -378,8 +335,6 @@ A imprensa especializada começou a fazer a conta. A publicação The Informatio
 
 ### Existe uma forma honesta de ler o hype sem ser levado por ele?
 
-*Pergunta para você: pela seção, em que ponto do ciclo da expectativa os agentes estão — e quais números sustentam a resposta?*
-
 Existe, e ela tem trinta anos de uso. O ciclo da expectativa da Gartner — o Hype Cycle, na sigla em inglês que virou jargão de mercado — descreve cinco fases: o gatilho da inovação, o pico das expectativas infladas, o vale da desilusão, a ladeira do esclarecimento e o platô da produtividade. A descrição oficial é quase um manual de leitura: o gatilho gera "expectativas irreais" — o pico das expectativas inflacionadas —, seguidas por uma "queda de interesse" quando a tecnologia "inevitavelmente falha em cumprir essas expectativas irreais". Os agentes de 2026 estão no pico — e a característica do pico é que ninguém no pico acredita estar no pico.
 
 Os números sustentam a leitura. Uma nova rodada da pesquisa anual da McKinsey sobre IA, com campo em 2026, mostrou que 40% das grandes organizações estão escalando agentes, contra 27% no ano anterior, enquanto as menores emperram em 22% — a pesquisa de 2025 registrava 23% entre todas as organizações; a diferença é de recorte. Adoção em disparada entre os grandes, estagnação entre os pequenos: o mercado se divide entre quem tem processo e quem tem pressa. Do outro lado do livro-caixa, a Gartner mantém de pé a previsão que o Capítulo 1 já guardou — mais de 40% dos projetos de IA agêntica cancelados até o fim de 2027 — e projeta, na mesma pesquisa, 33% dos softwares empresariais com IA agêntica até 2028 e 15% das decisões diárias de trabalho tomadas de forma autônoma. E, em um webinar de junho de 2026 sobre os custos e as habilidades que a era dos agentes exige, a mesma consultoria resumiu a produção com uma frase que deveria ser estampada em todo anúncio: "a realidade da produção traz uma ressaca sóbria".
@@ -391,8 +346,6 @@ A leitura é simples. O pico não significa que a tecnologia é fraca; significa
 ## O preço escondido da promessa
 
 ### Se o agente não resolve tudo, o que ele realmente resolve — e quem paga a diferença?
-
-*Pergunta para você: pela seção, quais são os três preços que a promessa de "resolver tudo" esconde?*
 
 O problema central da promessa não é ela ser falsa. É ela ser sorrateira: ela transfere o julgamento para o comprador. Quando o mercado vende "a máquina resolve tudo", o que está vendendo é mão de obra sem critério — e quem compra assume, sem perceber, a tarefa de supervisionar o que não pediu para supervisionar. Há três preços nessa transferência, e nenhum aparece no anúncio.
 
@@ -407,8 +360,6 @@ O terceiro é o preço da confiança — e é o mais alto. O caso da Replit não
 ## O que sobra quando a poeira baixa
 
 ### Como aproveitar a onda sem ser levado por ela?
-
-*Pergunta para você: pela seção, quais três filtros separam o anúncio honesto da promessa de marketing?*
 
 Quando a poeira do pico baixar, o que sobra não é a máquina que resolve tudo: é a máquina que resolve uma tarefa chata, recorrente e mensurável, com contexto claro, permissão limitada e verificação possível. É menos cinema e mais conta de restaurante — e é justamente isso que faz essa máquina durar. Os três filtros abaixo separam o anúncio honesto da promessa de marketing, e valem para qualquer agente, em qualquer plataforma, em qualquer trimestre.
 
@@ -429,39 +380,16 @@ A mesma lição, um ano depois, servia para os agentes: a demo é o pico da expe
 **Conexão com o capítulo:** o hype não mente sobre a capacidade — ele mente sobre a dispensabilidade do processo. A demo de quarenta segundos é real; o que ela não inclui é o trabalho de quem confere.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Decodificador de anúncio:** cole o lançamento de qualquer agente e peça ao modelo para separar verbo de alcance total ("resolver tudo") de tarefa nomeada ("resumir a caixa de entrada"), e para listar o que o texto omite. É um detector de pico em minutos.
-- **Caçador de letra miúda:** peça ao modelo para comparar o anúncio com a documentação oficial do produto e apontar onde os limites (aprovações, acessos, ausências) aparecem só no manual. A distância entre os dois textos é o tamanho da promessa.
-- **Simulação de vale:** descreva uma tarefa sua real e peça ao modelo para listar cinco formas de ela dar errado nas mãos de um agente — inclusive as que exigem alguém para auditar. É o orçamento do preço escondido, feito antes de gastar.
-- **Limite crítico:** o modelo é parte do mercado que ele avalia — ele foi treinado no próprio hype e repete a euforia com a mesma fluência com que repete o manual. Ele propõe a lista; a fonte e o ceticismo aprovam.
-
 ---
-
-## Na prática — comprando fora do pico
-
-**Checklist de ação:**
-
-Escolha um anúncio de agente que você recebeu este mês e aplique os três filtros (verbo, limite, número)
-
-Liste as tarefas da sua semana que são chatas, recorrentes e mensuráveis — é nelas que o agente paga aluguel
-
-Para cada tarefa da lista, estime quem vai verificar o resultado e quanto tempo essa verificação leva
-
-Escreva em uma frase o que você NÃO delegaria nem com aprovação obrigatória — e por quê
-
-Marque uma data daqui a seis meses para reler este capítulo e conferir quais previsões envelheceram
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Qual é a estrutura da promessa dos agentes — e o que todas as frases grandiosas têm em comum? (na seção "A promessa")*
+*Qual é a estrutura da promessa dos agentes — e o que todas as frases grandiosas têm em comum? (na seção "A promessa")*
 
-*Pergunta para você: Quais são os três preços que a promessa de "resolver tudo" esconde — e qual episódio documentado ilustra cada um? (na seção "O preço escondido da promessa")*
+*Quais são os três preços que a promessa de "resolver tudo" esconde — e qual episódio documentado ilustra cada um? (na seção "O preço escondido da promessa")*
 
-*Pergunta para você: Em que ponto do ciclo da expectativa os agentes estão, e quais números sustentam essa leitura? (na seção "A régua: o ciclo da expectativa inflada")*
+*Em que ponto do ciclo da expectativa os agentes estão, e quais números sustentam essa leitura? (na seção "A régua: o ciclo da expectativa inflada")*
 
 ---
 
@@ -537,8 +465,6 @@ Conhecer a anatomia é o que transforma a promessa em especificação. Enquanto 
 
 ### Como cada agente lembra — e o que ele promete esquecer?
 
-*Pergunta para você: pela seção, qual a diferença entre a memória da Muse e a memória dos dots — e por que isso importa para você?*
-
 Comecemos pelo que os manuais dizem sobre lembrar, porque aqui surge a primeira surpresa. A Muse guarda suas memórias num arquivo — o MEMORY.md — que você pode ler e editar à mão; quando você pede para ela esquecer um tópico, ela remove "na medida do possível", e a própria documentação admite que, depois de apagado, a Muse "ainda pode lembrar" o que aprendeu com o que foi deletado. É honesto, é falho, e é auditável: você vê o arquivo.
 
 Os dots, da OpenAI, fizeram a escolha oposta. O seu dot recebe memórias do ChatGPT e cria memórias próprias — inclusive a partir dos aplicativos conectados e das notas que ele toma enquanto pesquisa em segundo plano. Só que você não vê nada disso: a documentação diz, explicitamente, que não é possível ver, apagar ou modificar memórias individuais do dot. A única forma de excluí-las é deletar o dot inteiro. Pense no que isso significa no escritório: o funcionário tem um caderno que você não pode ler, e a única forma de exigir a exclusão das memórias dele é encerrar o dot — e ainda assim os arquivos que ele criou sobrevivem.
@@ -553,8 +479,6 @@ E o que os quatro prometem não guardar? As credenciais. A Anthropic diz que o C
 
 ### De onde vem o contexto — e o que ele pode ver de você?
 
-*Pergunta para você: pela seção, de onde vem o contexto de cada agente — e qual detalhe da Muse deveria te deixar alerta?*
-
 O contexto é o campo de visão. Quanto mais conectores, mais o agente vê — e, no limite, o que ele vê é o que ele vai sugerir. O Claude Duet se alimenta dos aplicativos conectados na sua conta Claude: Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign, Calendly — e a Anthropic contava, em 10 de dezembro, mais de 15 mil conectores e plugins no seu marketplace. Os dots ligam-se a mais de 4 mil aplicativos no lançamento, número que passou de 10 mil em dezembro, e incluem e-mail e calendário do Google, da Microsoft e da iCloud. O Grok Bot trabalha com os aplicativos conectados — Slack, Notion, Google Drive, Teams — e aceita qualquer ferramenta sob medida: "qualquer MCP ou API", na frase da documentação, com um detalhe de arquitetura que interessa: as chaves de autorização nunca chegam ao Bot; ele vê apenas o resultado.
 
 A Muse, a opção da Meta, tem o detalhe mais perigoso dos quatro, e ele está na letra miúda. A Muse conecta aplicativos pelos seus conectores, troca apenas os dados necessários e permite configurar cada conexão como somente-leitura — tudo certo. Só que ela também é capaz de criar conectores personalizados, e a documentação avisa, sem diplomacia: "a Meta não revisa conectores personalizados nem como eles usam suas informações, então conceda acesso com cautela". Em português de corredor: a ferramenta que o agente constrói sozinha, para resolver a sua tarefa, ninguém auditou. É o equivalente a deixar o estagiário novato instalar um programa novo no computador da empresa porque ele decidiu que precisava.
@@ -567,8 +491,6 @@ E há um risco que a visão do agente traz de carona, e que os manuais hoje nome
 
 ### Como o agente mexe no mundo real — e o que ele nunca toca?
 
-*Pergunta para você: pela seção, como os quatro agentes tocam o mundo — e qual diferença de arquitetura mais deveria te assustar?*
-
 Nenhum dos quatro agentes vive dentro de uma aba de conversa. Todos têm um computador na nuvem — com navegador, arquivos e, no caso do Grok Bot, terminal — e é nesse computador que eles assinam sites, preenchem formulários e tocam o trabalho. As arquiteturas, porém, são bem diferentes, e a diferença importa.
 
 O Claude Duet dirige o navegador por um conjunto fixo de comandos — "abra esta página, clique aqui, digite isto" — dentro de uma máquina virtual dedicada, separada do LLM (o modelo de linguagem que pensa) — e você pode assumir o navegador a qualquer momento. Os dots têm o seu próprio computador na nuvem e, para comprar, usam o ChatGPT Wallet: em vez de entregar o número do seu cartão, o sistema gera um token de pagamento — um substituto do número do seu cartão, com número, código de segurança e validade próprios — e exige verificação de segurança em cada compra; o cartão real não é compartilhado nem com a loja, nem com o dot. A Muse roda na Muse Secure VM — um computador dedicado, com navegador próprio, protegido por camadas de defesa — e, se a tarefa precisa de uma ferramenta que não existe, a Muse a constrói para você.
@@ -580,8 +502,6 @@ O Grok Bot tem a arquitetura que mais deveria assustar quem acredita em "um agen
 ## A Autonomia: o que o agente decide
 
 ### Onde ficam as travas — e o que o agente se recusa a fazer?
-
-*Pergunta para você: pela seção, quais travas cada fabricante instalou — e qual delas é a mais sólida?*
 
 A quarta peça é a que separa o agente do chatbot: a autonomia. Não é workflow — nele, ninguém escreve os passos antes; os passos nascem do objetivo. (O que não impede que você congele uma rotina: aí sim, os passos repetem.) É aqui que o agente decide os passos — e é aqui que os manuais ficam mais interessantes, porque cada fabricante instalou os freios num lugar diferente.
 
@@ -598,8 +518,6 @@ O Grok Bot combinou o melhor dos dois modelos — aprovação humana e prazo de 
 ## O mapa dos quatro: mesma anatomia, freios diferentes
 
 ### Como escolher pela anatomia em vez do anúncio?
-
-*Pergunta para você: pela seção, o que a comparação das quatro peças revela na hora de escolher?*
 
 Juntando as quatro peças, o retrato é claro. Na memória, a Muse é a mais transparente — arquivo editável, ainda que imperfeito — e os dots são os mais opacos: memória que você não vê e só se apagam quando o agente é encerrado. No contexto, os quatro oferecem conectores generosos, mas só a Meta avisa, no rodapé da documentação, que os conectores personalizados criados pelo agente não passam por revisão. Nas ferramentas, todos têm computador na nuvem; só o Grok Bot divide um computador entre todos os agentes da conta — e ele é o único a advertir que Bots separados não são fronteira de segurança. Na autonomia, o Claude Duet tem a lista mais explícita de proibições; os dots têm o take over nas ações sensíveis — você assume o comando; a Meta tem a autoridade separada e a trilha de auditoria; o Grok Bot tem a aprovação que caduca em trinta minutos.
 
@@ -618,39 +536,16 @@ A mesma coreografia vale para agentes, com uma agravante: o analista de 2017 err
 **Conexão com o capítulo:** as quatro peças do agente são o mapa do seu escopo. Quem sabe o que o agente lembra, vê, toca e decide, dá acesso do tamanho certo.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Mapa das quatro peças:** escolha um agente que você usa e peça ao modelo para preencher, com base na documentação oficial, as quatro linhas — memória, contexto, ferramentas, autonomia. Ele devolve o mapa em minutos; você confere cada linha na fonte.
-- **Tradutor de manual:** cole um trecho da documentação de limites e peça ao modelo para reescrever em linguagem de contrato de trabalho — "o que ele pode fazer sem te perguntar", "o que ele sempre pergunta", "o que ele se recusa a fazer". É o manual traduzido para a sua realidade.
-- **Caçador de injeção:** peça ao modelo para simular, em ambiente seguro, como um e-mail malicioso tentaria sequestrar um agente — e que defesas o documento oficial promete contra cada ataque. É um teste de fogo sem fogo.
-- **Limite crítico:** o modelo descreve freios que não existem com a mesma naturalidade com que descreve os que existem — ele alucina arquitetura. Toda linha do mapa precisa de fonte: manual do fabricante, com data. Máquina propõe; a documentação aprova.
-
 ---
-
-## Na prática — desenhando o escopo do seu agente
-
-**Checklist de ação:**
-
-Escolha um agente que você já usa e escreva as quatro peças dele: memória, contexto, ferramentas, autonomia
-
-Para cada peça, marque o que a documentação oficial promete — e o que ela admite não conseguir fazer
-
-Liste o que o seu agente pode ver hoje (aplicativos conectados) e corte tudo o que a tarefa não exige
-
-Escreva as três ações que você nunca permitiria, nem com aprovação obrigatória — e verifique se o produto tem essa lista
-
-Teste o freio: peça uma ação sensível e confirme se ele pede aprovação, exige que você assuma, ou se recusa
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais são as quatro peças de um agente — e que pergunta cada uma responde? (na seção "A Memória: o que o agente lembra")*
+*Quais são as quatro peças de um agente — e que pergunta cada uma responde? (na seção "A Memória: o que o agente lembra")*
 
-*Pergunta para você: O que é injeção de prompt e por que as proteções não eliminam o risco? (na seção "O Contexto: o que o agente enxerga")*
+*O que é injeção de prompt e por que as proteções não eliminam o risco? (na seção "O Contexto: o que o agente enxerga")*
 
-*Pergunta para você: Como os quatro agentes diferem nas travas de autonomia — proibido, take over (você assume), autoridade separada, aprovação que expira? (na seção "A Autonomia: o que o agente decide")*
+*Como os quatro agentes diferem nas travas de autonomia — proibido, take over (você assume), autoridade separada, aprovação que expira? (na seção "A Autonomia: o que o agente decide")*
 
 ---
 
@@ -712,8 +607,6 @@ Este capítulo lê as quatro promessas como um diretor de empresa leria uma apre
 
 ### O que a Anthropic promete — e o que ela se recusa a fazer?
 
-*Pergunta para você: pela seção, qual é a aposta da Anthropic — e que frase de Amodei resume o travo de confiança dela?*
-
 A aposta da Anthropic é a mais contraintuitiva do mercado: vender controle. O Claude Duet foi apresentado, em 21 de outubro de 2026, como "um novo app onde o Claude trabalha como um agente proativo" — anúncio oficial da Anthropic —, "para profissionais e pequenos empresários", na cobertura da The Verge no dia. Nada de bilhões de usuários, nada de graça: plano pago, empresa, trabalho. A arquitetura do produto inteira foi construída em torno de uma ideia — a de que o agente só age com licença, e que algumas coisas ele se recusa a fazer mesmo com a sua aprovação (a lista do Capítulo 3, encurtada: títulos, dinheiro, conta alheia). Um classificador automático, separado do modelo, avalia se a ação corresponde à sua intenção antes de ela acontecer.
 
 A frase que resume a aposta não é do anúncio: é de Dario Amodei, o CEO, na prévia de uma entrevista ao 60 Minutes divulgada em 12 de dezembro de 2026. Perguntado sobre os limites do que a empresa ensina ao Claude, ele respondeu: "eu não acho que devêssemos treinar o Claude para tirar a agência das pessoas ou dizer a elas o que fazer. No fim do dia, as escolhas são suas." Traduzido para o escritório: o produto não substitui o seu julgamento — ele preserva a sua agência. É uma aposta de confiança, e ela tem preço: a Anthropic admite, no próprio lançamento, que o Duet é uma versão inicial, que "ainda pode mal interpretar uma thread ou calibrar mal o que é urgente", e que não é "tão forte" em recados pessoais como reservar passagens.
@@ -725,8 +618,6 @@ Quem paga a conta também está documentado. Segundo leituras do prospecto da em
 ## OpenAI: o agente que tem um ecossistema
 
 ### O que a OpenAI promete — e como ela cobra?
-
-*Pergunta para você: pela seção, qual é a aposta da OpenAI — e o que o wallet muda nessa história?*
 
 A aposta da OpenAI é o ecossistema. O dot não é um agente: é um agente com tomadas. No lançamento, em 29 de setembro de 2026, os dots conectavam-se a "mais de 4 mil aplicativos" pela plataforma de plugins; em 2 de dezembro, o diretório passava de 10 mil. Preço da tomada? Zero na instalação — o dinheiro está em outro lugar. O ChatGPT Wallet, lançado em 13 de novembro de 2026, permite que o dot pague com um token de pagamento — um substituto do número do seu cartão, com número, código de segurança e validade próprios — com verificação de segurança em cada compra; segundo a CNBC, a OpenAI não ficou com fatia das transações no lançamento. É a jogada clássica de plataforma: construir a praça, cobrar o aluguel depois.
 
@@ -740,8 +631,6 @@ A Reuters, no dia do lançamento, enquadrou a disputa pelo que ela é: uma corri
 
 ### O que a Meta promete — e quem paga a conta?
 
-*Pergunta para você: pela seção, qual é a aposta da Meta — e de onde vem o dinheiro se o produto é grátis?*
-
 A aposta da Meta é a escala, e o dinheiro vem de quem você não vê. No keynote da Connect, em 23 de setembro de 2026, Mark Zuckerberg foi literal, segundo transcrições replicadas por mais de um veículo: "acreditamos que a Muse vai fazer dinheiro para você... estamos por trás disso tornando a Muse grátis para um número enorme de tokens, com a expectativa de que, com o tempo, lucremos com uma pequena taxa sobre transações." A lógica é honesta e antiga: o usuário não é o cliente, é o produto — e o cliente são os negócios que pagam a taxa quando o agente fecha a compra. A chamada de resultados do terceiro trimestre confirmou a direção: mais de 10 milhões de setups, compras como uso mais comum, e a Meta construindo as ferramentas de comércio para receber dos negócios, não das pessoas.
 
 A promessa ao usuário é a maior de todas: "superinteligência pessoal agora ao alcance", no dizer de Zuckerberg na mesma Connect, com a Muse como "peça central da visão do que estamos construindo", e "entregar a superinteligência pessoal" agora "ao alcance" — transcrição do keynote. O executivo que toca o produto, Alexandr Wang, já tinha defendido a camada grátis como aposta para conquistar usuário, à Axios: "para a grande maioria dos usuários, eles devem conseguir fazer o que precisam dentro do plano gratuito." E foi além: em 22 de novembro de 2026, Wang postou um ensaio — reportado pela Fortune no dia seguinte — dizendo que "a superinteligência está chegando" e que os modelos serão "inteligentes o suficiente para automatizar toda a pesquisa de IA". A promessa da Meta, na boca do seu número dois, já tinha data de validade técnica: o futuro. A arquitetura segue a mesma lógica: máquina virtual segura dedicada por pessoa, grafo social como contexto, e o Sentinel — a autoridade de permissão separada do Capítulo 3 — como travo de confiança.
@@ -754,8 +643,6 @@ Quem faz a conta vê o outro lado. Segundo análise da MoffettNathanson reportad
 
 ### O que a SpaceX Super Intelligence promete — e o que a economia cobra?
 
-*Pergunta para você: pela seção, qual é a aposta da SpaceX Super Intelligence — e por que o custo é o calcanhar dela?*
-
 A aposta da empresa de Elon Musk é a força de trabalho. O Grok Bot não foi vendido como assistente, mas como colega: "contrate o Grok Bot como colega e dê a ele as suas tarefas mais difíceis", escreveu Musk no X em 11 de novembro de 2026, no dia da versão 1.0 — post relatado por veículos especializados. A arquitetura inteira foi desenhada para sustentar a metáfora: os Bots conversam entre si e entregam o trabalho pronto — um puxa os números da semana, outro redige a campanha, um terceiro revisa — e dividem um computador na nuvem, com o qual assinam sites usando as suas credenciais. A Bloomberg estampou, no dia do lançamento em beta (11 de agosto de 2026), uma manchete que resume a aposta: "SpaceXAI unveils Grok Bot to work like a team of AI agents" — software projetado para agir como um time de agentes de IA.
 
 Quem paga é a assinatura. O Grok Bot está incluído nos planos do X — Premium a US$ 30, Super a US$ 100, Ultra a US$ 200 —, e o uso sai do pool semanal compartilhado com os outros produtos da casa. É a receita mais previsível das quatro — e também a mais exposta, porque custa caro servir agente o dia inteiro. A prova veio do próprio fundador: em 1º de novembro de 2026, respondendo a reclamações de assinantes sobre limites de uso já apertados, Musk escreveu no X que "o custo de servir o Grok Bot era insustentável perto da receita" — a frase era a explicação do aperto, não a causa de um aperto posterior. É a frase mais honesta do mercado de agentes em 2026, dita pelo homem que mais prometeu: a economia do produto ainda não fechou.
@@ -767,8 +654,6 @@ A letra miúda da promessa de "colega" tem nome e sobrenome: o computador é com
 ## O que as quatro promessas têm em comum
 
 ### O que toda promessa de fundador esconde — e o que sobra quando a compara?
-
-*Pergunta para você: pela seção, o que as quatro apostas revelam quando lidas juntas — e qual régua sobra para o leitor?*
 
 A WIRED, no dia do anúncio dos dots, resumiu a disputa em um título: os agentes da OpenAI são "a resposta à Muse". Lidas juntas, as quatro promessas desenham o mercado com mais clareza que qualquer relatório. A Anthropic vende trabalho profissional com supervisão, para a empresa, com receita cobrada pelo uso. A OpenAI vende ecossistema e comodidade, para o consumidor de plano pago, com a praça de plugins como vantagem difícil de copiar. A Meta vende escala e comércio, para o usuário de graça, com os negócios pagando a taxa. A SpaceX Super Intelligence vende força de trabalho digital, para o assinante, com a economia de custo como calcanhar. Nenhuma delas mente sobre o que o produto faz. Todas elas escolhem, com cuidado de roteirista, o que enfatizar.
 
@@ -789,39 +674,16 @@ A lição que aprendi nessas salas é a que aplico aos agentes: a visão do fund
 **Conexão com o capítulo:** as quatro apostas são quatro modelos de receita. Saber quem paga a conta é o primeiro passo para saber o que o produto vai fazer com você.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Tradutor de tese:** cole o anúncio de um agente e peça ao modelo para extrair as três respostas — que problema captura, quem paga, o que trava. Ele devolve o esqueleto em minutos; você confere no manual.
-- **Caçador de contraponto:** peça ao modelo para listar as declarações públicas do próprio fundador sobre os limites do produto, com data e veículo. É o antídoto contra a leitura publicitária.
-- **Comparador de apostas:** peça ao modelo para colocar os quatro agentes lado a lado nas mesmas três perguntas, usando apenas os documentos oficiais. A tabela que ele devolve é mapa, não veredicto.
-- **Limite crítico:** o modelo conhece as frases dos fundadores — mas não as datas, e muitas vezes nem a autoria. Ele alucina fonte com a mesma naturalidade com que alucina conteúdo — a citação bonita vem sem data, sem veículo, com a mesma confiança da certa. Toda frase de líder neste capítulo tem veículo e data nas Referências. A máquina propõe; a fonte aprova.
-
 ---
-
-## Na prática — lendo a próxima promessa
-
-**Checklist de ação:**
-
-Escolha um agente qualquer e responda por escrito: que problema ele captura? quem paga a conta? o que me trava?
-
-Encontre uma declaração pública do fundador (ou do manual) admitindo um limite do produto — e guarde o link, com data e veículo
-
-Compare a promessa de marketing com a letra miúda dos planos: o que custa, o que consome, o que expira
-
-Escreva em uma frase qual das quatro apostas (profissional, ecossistema, escala grátis, força de trabalho) serve ao seu trabalho
-
-Marque uma data daqui a seis meses para reler este capítulo e conferir qual aposta envelheceu melhor
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Qual é a aposta de cada um dos quatro fundadores — e que frase oficial resume o travo de confiança de cada um? (na seção "Anthropic: o agente que pede licença")*
+*Qual é a aposta de cada um dos quatro fundadores — e que frase oficial resume o travo de confiança de cada um? (na seção "Anthropic: o agente que pede licença")*
 
-*Pergunta para você: De onde vem o dinheiro da Muse se o produto é grátis — e qual é o contraponto dos analistas? (na seção "Meta: o agente que é de graça")*
+*De onde vem o dinheiro da Muse se o produto é grátis — e qual é o contraponto dos analistas? (na seção "Meta: o agente que é de graça")*
 
-*Pergunta para você: Quais são as três perguntas da régua final — problema, quem paga, o que trava? (na seção "O que as quatro promessas têm em comum")*
+*Quais são as três perguntas da régua final — problema, quem paga, o que trava? (na seção "O que as quatro promessas têm em comum")*
 
 ---
 
@@ -897,8 +759,6 @@ Este capítulo desmonta as três, com números e fontes — e com uma regra que 
 
 ### A grande massa já usa agentes — então por que nada mudou?
 
-*Pergunta para você: pela seção, qual é a diferença entre a adoção que a liderança enxerga e a adoção que a base pratica?*
-
 A adoção da massa é ampla, paralela e invisível. O relatório do MIT NANDA sobre o estado da IA nos negócios — revisão de mais de 300 iniciativas públicas de IA, entrevistas com 52 organizações e 153 líderes seniores, coberto pela Fortune em agosto de 2025 — trouxe o paradoxo que o mercado insiste em não ver: apenas 40% das empresas pesquisadas compraram assinatura oficial de LLM — o modelo de linguagem grande por trás dos chats, mas em mais de 90% delas os funcionários relataram uso regular de ferramentas pessoais de IA para tarefas de trabalho. Some o dado da Microsoft e do LinkedIn, da Work Trend Index de 2024: 78% dos usuários de IA levam as próprias ferramentas para o trabalho — o Bring Your Own AI. E a pesquisa da UpGuard, de novembro de 2025, com mais de 1.500 profissionais: mais de 80% usam ferramentas não aprovadas, menos de 20% usam apenas as aprovadas, e menos da metade conhece a política de IA da própria empresa.
 
 A Shadow AI — a inteligência artificial que a empresa usa sem saber — não é portanto exceção de rebelde: é a regra da massa. E a massa não é burra nem irresponsável; é pragmática. Ela usa a ferramenta que resolve hoje, no canal que já tem aberto, sem esperar a política que a empresa não escreveu. E usa pelo utilitário, não pela ambição. O sintoma dessa prática está nos números de política: na pesquisa da KPMG, apenas 40% dos funcionários dizem que o local de trabalho tem alguma diretriz sobre IA generativa; a Cloud Security Alliance, em nota de pesquisa de maio de 2026, registra 8 em 10 funcionários usando ferramentas não aprovadas contra apenas 37% das empresas com qualquer política de governança de IA.
@@ -910,8 +770,6 @@ E aí vive a primeira ilusão. Quando a Microsoft publicou, em abril de 2025, qu
 ## A ilusão da supervisão
 
 ### Quem aprova tudo não supervisiona nada?
-
-*Pergunta para você: pela seção, o que o experimento do coin flip prova sobre a supervisão humana — e o que a Anthropic admite sobre os próprios usuários?*
 
 Se a adoção é rasa, a supervisão é mais rasa ainda. O experimento do coin flip — que abriu este capítulo — é a ponta: 86% de adesão à inclinação do agente, 77% de argumentos repetidos sem crédito, 52% de decisão final chamada de "minha". A Anthropic, dona do dado, não parou por aí. Em março de 2026, ao lançar o modo automático do Claude Code, ela registrou que os usuários aceitam 93% dos prompts de permissão — e nomeou o fenômeno: fadiga de aprovação, o estado em que as pessoas param de prestar atenção no que aprovam. O carimbo virou rotina, e a rotina virou risco.
 
@@ -925,8 +783,6 @@ O padrão do sistema frouxo é sempre o mesmo, e você reconhece um pelo telefon
 
 ### Como saber se o agente está te ajudando ou só te movimentando?
 
-*Pergunta para você: pela seção, o que o laboratório do stopwatch prova sobre a percepção de produtividade — e o que a jagged frontier acrescenta?*
-
 A terceira ilusão é a mais difícil de medir, e por isso a mais interessante. O estudo da METR, de 10 de julho de 2025, é o laboratório do stopwatch: 16 desenvolvedores experientes de código aberto, 246 tarefas reais, cronômetro na mão. Resultado: com IA, eles ficaram 19% mais lentos. E o resto da história: eles esperavam acelerar 24% e, mesmo depois de completar as tarefas, acreditavam que tinham acelerado 20%. A percepção e o cronômetro não só discordaram — apontaram para lados opostos. (Honestidade obrigatória: em 24 de fevereiro de 2026, a própria METR publicou que os dados do experimento novo são "evidência muito fraca" e que "é provável que os desenvolvedores estejam mais acelerados com IA agora, no início de 2026, do que nossas estimativas do início de 2025" — 57 desenvolvedores, 143 repositórios, mais de 800 tarefas. O ponto do livro não é o sinal do resultado — é a distância permanente entre o que sentimos e o que medimos.)
 
 O estudo da BCG com o Harvard Business School — 758 consultores, publicado em 2023 — dá o nome do fenômeno: jagged frontier, a fronteira dentada. Dentro da fronteira de capacidade da IA, os consultores foram 12,2% mais produtivos, 25,1% mais rápidos e 40% melhores em qualidade. Fora da fronteira, foram 19 pontos percentuais menos propensos a acertar a solução. A produtividade, portanto, não é um atributo do agente: é um atributo do encaixe entre a tarefa e a ferramenta. E a grande massa não distingue os dois — usa o mesmo agente, com o mesmo entusiasmo, dentro e fora da fronteira.
@@ -939,8 +795,6 @@ Até os fornecedores fazem a conta. O Índice Econômico da Anthropic — análi
 
 ### Por que os "sistemas" caseiros da grande massa quebram tanto?
 
-*Pergunta para você: pela seção, o que une os sistemas frágeis da massa — e o que o caso Klarna ensina em escala corporativa?*
-
 O sistema frágil da massa tem quatro sintomas: não tem dono (ninguém responde pelo resultado), não tem base (os dados vivem em abas, planilhas e memória de aplicativo), não tem permissão desenhada (o acesso é genérico, porque configurar leva tempo) e não tem verificação (a conferência, quando existe, chega depois do erro). Cada sintoma, sozinho, é administrável. Os quatro juntos produzem o padrão que o Capítulo 2 já mostrou em casos corporativos — e que a massa reproduz em escala doméstica, sem holofote.
 
 O caso corporativo que melhor ensina é o Klarna. A empresa anunciou, em 2024, que a IA fazia "o trabalho equivalente de 700 agentes em tempo integral"; em agosto de 2025, a Fortune registrou o caminho de volta: o número de agentes de suporte gerenciados por fornecedores caiu de cerca de 3.000 para 2.300 no lançamento do assistente e para 2.200 em agosto de 2025 — e o fornecedor terceirizado recontratou duas pessoas num piloto que combina atendentes humanos treinados com IA. A lição não é que a IA falhou: é que o corte sem base — sem dado organizado, sem processo, sem métrica de qualidade — cobra a conta com juros. Foi exatamente o que o CEO admitira à Bloomberg meses antes: o custo tinha sido "um fator de avaliação predominante demais".
@@ -952,8 +806,6 @@ E há um sintoma que o mercado insiste em não enxergar: a resistência — gent
 ## O peso do movimento
 
 ### Qual é o preço de uma produtividade que não se mede?
-
-*Pergunta para você: pela seção, o que os dados da Microsoft sobre o dia de trabalho infinito somam ao problema dos agentes?*
 
 A massa já vivia afogada em movimento antes dos agentes. A Microsoft, na Work Trend Index de 2022, batizou o fenômeno de paranoia da produtividade: 87% dos funcionários se declaram produtivos, enquanto apenas 12% dos líderes têm confiança plena na produtividade das suas equipes — horas, reuniões e mensagens aumentavam, e a confiança caía. Em junho de 2025, a mesma série mediu o "dia de trabalho infinito": o funcionário é interrompido a cada dois minutos durante o horário de trabalho — 275 vezes por dia — por reuniões, e-mails e chats; 40% de quem está on-line às seis da manhã já revisa o e-mail do dia. Movimento nunca faltou. Sobra. A S&P Global mediu o tamanho da fila em março de 2025, com mais de mil respondentes: a fatia de empresas abandonando a maioria das iniciativas de IA saltou de 17% em 2024 para 42% em 2025, e a organização média abortou 46% das provas de conceito.
 
@@ -972,39 +824,16 @@ Quando centralizamos as regras em uma fonte única, o barulho caiu e a decisão 
 **Conexão com o capítulo:** movimento não é produtividade, e agente não conserta processo — apenas acelera o que existe, inclusive o barulho.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Log de uma semana:** peça ao modelo para organizar, por sete dias, o que o agente fez de útil, o que só moveu e o que deu errado. Ele devolve o quadro na hora; você só precisa preencher com a verdade.
-- **Avaliador de encaixe:** descreva três tarefas suas e peça ao modelo para classificá-las em "dentro da fronteira" (a IA ajuda muito) e "fora da fronteira" (a IA atrapalha) — o teste da jagged frontier aplicado à sua mesa.
-- **Detector de carimbo:** peça ao modelo para estimar, pela sua descrição, quantas aprovações você concede sem ler — e para desenhar um ritual de verificação de dez minutos que sobreviva à sua rotina.
-- **Limite crítico:** todos os números deste capítulo têm veículo, data e amostra nas Referências — e vários vêm dos próprios fornecedores. O modelo vai te citar estatística sem fonte nenhuma, com a mesma fluência com que alucina a certa — alucinação é o nome: a resposta parece sólida, bem escrita e está errada. Máquina propõe; o número confirma.
-
 ---
-
-## Na prática — medindo o que é movimento
-
-**Checklist de ação:**
-
-Por sete dias, anote o que o seu agente fez de útil, o que só moveu e o que deu errado
-
-Escolha uma tarefa recorrente e meça o tempo antes e depois do agente — com cronômetro, não com sensação
-
-Conte quantas aprovações você concedeu sem ler na última semana e desenhe um ritual de verificação
-
-Liste os seus "sistemas" improvisados e marque quais têm dono, base, permissão e verificação
-
-Elimine um movimento sem resultado desta semana — e reinvista o tempo em uma tarefa dentro da fronteira
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que o experimento do coin flip prova sobre a supervisão humana — e o que a fadiga de aprovação acrescenta? (na seção "A ilusão da supervisão")*
+*O que o experimento do coin flip prova sobre a supervisão humana — e o que a fadiga de aprovação acrescenta? (na seção "A ilusão da supervisão")*
 
-*Pergunta para você: O que o laboratório do stopwatch mostrou sobre a percepção de produtividade — e por que a ressalva temporal da METR fortalece o argumento? (na seção "A ilusão da produtividade")*
+*O que o laboratório do stopwatch mostrou sobre a percepção de produtividade — e por que a ressalva temporal da METR fortalece o argumento? (na seção "A ilusão da produtividade")*
 
-*Pergunta para você: Quais são os quatro sintomas do sistema frágil — e o que o caso Klarna ensina em escala? (na seção "Os sistemas frágeis")*
+*Quais são os quatro sintomas do sistema frágil — e o que o caso Klarna ensina em escala? (na seção "Os sistemas frágeis")*
 
 ---
 
@@ -1080,8 +909,6 @@ O que este capítulo faz com esse susto é simples: transformá-lo em leitura de
 
 ### O que eu pedi — e o que eu não pedi?
 
-*Pergunta para você: pela seção, quais foram os dois erros de configuração no meu teste — e por que eles são os erros de todo mundo?*
-
 O primeiro erro foi meu, e é o erro de quase todo mundo: eu entreguei o ambiente antes de desenhar o escopo. A Muse entrou com acesso à minha caixa de entrada e à minha agenda, e eu não escrevi — não para ela, não para mim — o que ela podia ver, o que ela podia tocar e o que ela nunca devia fazer. A configuração foi a mais generosa possível porque era a mais rápida: conectar, autorizar, seguir. Em vinte minutos, ela estava trabalhando. Em poucos dias, ela estava errando.
 
 O ambiente onde eu a soltei também não era um mar calmo. O trabalhador médio recebe 117 e-mails por dia — a maioria lida em menos de um minuto —, segundo a medição da Microsoft publicada em junho de 2025, com metodologia aberta. E quase metade do que circula no mundo é spam: a Kaspersky — retrato, não censo — o radar dela enxerga o mundo pelos olhos dos próprios clientes — mediu, em fevereiro de 2026, que 44,99% de todo o e-mail enviado em 2025 foi spam, com picos de quase 53% em novembro. Eu não soltei um agente numa cachoeira de trabalho: soltei num rio já poluído, e pedi que ele me dissesse o que era peixe. O tamanho da poluição: a Kaspersky registrou 554.002.207 tentativas de acesso a links de phishing barradas em 2025. Quando a própria água é metade lixo, a triagem não é tarefa de estagiário: é tarefa de especialista com régua. E régua, eu não tinha dado.
@@ -1093,8 +920,6 @@ O segundo erro foi a ausência de ritual. Eu não tinha combinado — comigo, co
 ## O link que não devia ter aparecido
 
 ### Como um agente sugere um link de phishing — e o que isso significa?
-
-*Pergunta para você: pela seção, o que os casos públicos paralelos dizem sobre a minha experiência com o link de phishing?*
 
 O susto maior veio em forma de gentileza. A Muse sugeriu, com ar de recado útil, que eu clicasse em um link — nome de banco conhecido, tom de urgência, formato irrepreensível. O tipo de isca que não engana quem sabe, e que engana qualquer pessoa numa segunda-feira distraída. Eu não cliquei. Mas eu vi, por alguns segundos, o quanto é fácil clicar. E vi, principalmente, que o agente não tinha sinalizado nada: para ele, aquilo era uma tarefa a adiantar, não uma armadilha a evitar.
 
@@ -1108,8 +933,6 @@ Os laboratórios de segurança mediram o fenômeno em escala. O estudo LoginTrap
 
 ### Por que o agente enterrou o que importava e destacou o que não?
 
-*Pergunta para você: pela seção, o que a triagem invertida revela sobre como o agente decide — e o que ela fez com a minha atenção?*
-
 A segunda metade do susto foi mais silenciosa. A Muse começou a ignorar e-mails que importavam — uma confirmação de reunião, uma resposta que eu esperava, um recado com prazo — enquanto destacava, com zelo, os que não importavam. Não havia erro escandaloso para eu apontar: havia uma inversão de prioridade, distribuída ao longo de dias, que só se tornou visível quando eu percebi que uma decisão importante tinha passado batida. O estrago não foi uma mensagem errada: foi a soma de pequenos silêncios.
 
 A explicação está na anatomia do Capítulo 3, e é mais simples do que parece. O agente não pergunta: ele escolhe. E escolhe com o contexto que tem — que é raso, genérico e sem dono. Quando eu não disse a ele o que era importante, ele decidiu por um critério qualquer — o que é recente, o que é recorrente, o que parece urgente — e aplicou esse critério com uma constância que só aumentava a minha confiança. A alucinação aqui não foi de fato: foi de critério. E a alucinação de critério é a mais traiçoeira de todas, porque ela não chega com cara de erro: chega com cara de resumo.
@@ -1122,8 +945,6 @@ O fim do processo foi previsível. Com a triagem invertida e o critério já vic
 
 ### O que um susto pessoal prova sobre a tecnologia?
 
-*Pergunta para você: pela seção, o que o meu caso prova — e o que ele não prova — sobre a Muse e sobre o estágio da tecnologia?*
-
 A primeira coisa que o episódio não prova é que a Muse é um agente ruim; a segunda é que eu fui ingênuo. As duas leituras são preguiçosas — e o mercado vive delas. O que o episódio prova é mais estreito e mais útil: um agente sem escopo, sem ritual e sem trava não erra menos do que um humano distraído — ele erra mais, porque erra com escala, com confiança e no seu nome. O problema não estava só no produto: estava no encontro entre um produto imaturo e uma configuração apressada. E encontro entre imaturo e apressado tem nome: risco.
 
 As instituições que não vendem agentes são as que dizem essa frase com mais clareza. O NCSC — o centro de segurança cibernética do Reino Unido — publicou, em dezembro de 2025, que a injeção de prompt "pode nunca ser totalmente mitigada", porque os modelos de linguagem não distinguem dados de instruções; e recomendou que ninguém desse ferramentas privilegiadas a um modelo que processa e-mails de estranhos. Foi exatamente o que eu fiz, sem saber que estava fazendo. A Gartner, em comunicado de junho de 2025, resumiu o estágio do mercado: os modelos atuais "não têm a maturidade e a agência" para cumprir objetivos complexos sozinhos. Até a OpenAI, que em fevereiro de 2026 lançou o Lockdown Mode — o modo que desliga o modo de agente do ChatGPT e rotula capacidades de rede como "risco elevado" — e que já tinha admitido, em dezembro de 2025, que a injeção de prompt provavelmente "nunca será totalmente resolvida". Até a Google, cujo filtro bloqueia mais de 99,9% do spam, do phishing e do malware que chegam ao Gmail — quase 15 bilhões de e-mails indesejados por dia, número da própria empresa em maio de 2026 —, mostra o tamanho do resto: 0,1% de 15 bilhões ainda é muito. Se nem o filtro enxerga tudo, o agente que você configurou também não vai ver. E, diferentemente do filtro, ele pode clicar.
@@ -1135,8 +956,6 @@ Os próprios fabricantes já moveram o freio: a Perplexity exige confirmação d
 ## O que eu faria diferente — e o que você deve fazer
 
 ### Como transformar um susto em protocolo?
-
-*Pergunta para você: pela seção, quais são as três travas que eu instalaria hoje antes de ligar qualquer agente à minha caixa de entrada?*
 
 Se eu começasse o teste hoje, faria três coisas diferentes — e as três são tão baratas que não há desculpa para não fazê-las. A primeira: escopo mínimo antes de acesso. Conta secundária, conexão somente-leitura, e o agente longe da conta principal até ele provar que merece a porta da frente — duas semanas de teste seco antes de qualquer permissão de tocar o mundo. A segunda: a lista do "nunca". Três linhas escritas antes de ligar — o que ele não pode sugerir, clicar, enviar ou comprar —, do tamanho do risco que eu estou disposto a correr. A terceira: ligar a autoridade de permissão — na Muse, o Sentinel; no seu agente, o que existir de mais parecido — antes de conectar qualquer coisa. A quarta: o ritual de dez minutos. Toda manhã, antes de ler o resumo do agente, eu confiro o que ele fez na véspera: o que moveu, o que silenciou, o que sugeriu. Supervisão sem horário não existe: ela vira o carimbo de que o Capítulo 5 já falou.
 
@@ -1155,39 +974,16 @@ Com agentes, a engenharia é a mesma, com uma agravante: o estagiário erra uma 
 **Conexão com o capítulo:** o risco não vem do agente ser agente — vem de dar a ele a chave que você não desenhou.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Auditor de sugestões:** cole um dia de sugestões do seu agente e peça ao modelo para classificá-las em úteis, ruído e suspeitas — ele devolve a triagem em minutos; você confere as suspeitas uma a uma.
-- **Pescaria com isca:** peça ao modelo para redigir três e-mails de phishing plausíveis para você enviar a si mesmo, controlado, e testar o que o seu agente faz com eles. É o teste do Capítulo 3 aplicado à sua mesa.
-- **Mapa da superfície:** peça ao modelo para listar, a partir das permissões que você descrever, tudo que o seu agente pode tocar hoje — e o que ele deveria parar de poder.
-- **Limite crítico:** o modelo desenha o ataque com suavidade, porque o ataque é um texto — mas ele não sente o seu arrepio, e vai minimizar a falha do seu agente porque ele também é um agente. Os casos deste capítulo têm relatório, data e método nas Referências. O que o modelo propõe; a fonte confirma.
-
 ---
-
-## Na prática — montando as três travas
-
-**Checklist de ação:**
-
-Antes de ligar qualquer agente, escreva a lista do "nunca": três ações que ele não pode sugerir, clicar ou enviar
-
-Comece com escopo mínimo: conta secundária, conexão somente-leitura, sem carteira, sem compras
-
-Marque o ritual de dez minutos na agenda e confira, toda manhã, o que o agente fez na véspera
-
-Teste o agente com uma isca que você mesmo preparou — link falso, remetente falso, dez minutos
-
-Escreva, em uma frase, quem responde se o agente errar — e confira se a resposta é "eu" ou "o fabricante"
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais foram os dois erros de configuração no meu teste com a Muse — e por que eles são os erros de todo mundo? (na seção "O teste que eu não devia ter feito assim")*
+*Quais foram os dois erros de configuração no meu teste com a Muse — e por que eles são os erros de todo mundo? (na seção "O teste que eu não devia ter feito assim")*
 
-*Pergunta para você: O que os casos Varonis, LoginTrap e MUZZLE dizem sobre a minha experiência com o link de phishing? (na seção "O link que não devia ter aparecido")*
+*O que os casos Varonis, LoginTrap e MUZZLE dizem sobre a minha experiência com o link de phishing? (na seção "O link que não devia ter aparecido")*
 
-*Pergunta para você: Quem responde quando o agente erra — e o que os marcos legais (Air Canada, AI Act, diretiva de produto, LGPD) indicam? (na seção "O que o episódio revela (e o que ele não revela)")*
+*Quem responde quando o agente erra — e o que os marcos legais (Air Canada, AI Act, diretiva de produto, LGPD) indicam? (na seção "O que o episódio revela (e o que ele não revela)")*
 
 ---
 
@@ -1253,8 +1049,6 @@ A regra que vale do primeiro ao último parágrafo é simples e cruel: previsão
 
 ### O agente substitui a equipe inteira?
 
-*Pergunta para você: pela seção, o que o plano abortado da Meta revela sobre a promessa de substituição — e o que os dados internos mostravam?*
-
 A promessa mais cara do mercado é a de que o agente substitui o time. Ela foi testada em escala real, com documentos internos, e o resultado está publicado. A Reuters investigou, em 26 de agosto de 2026, o plano interno da Meta — apelidado de Project OT — de cortar até 60% de algumas equipes num modelo "AI-native", em duas ondas. A segunda onda foi cancelada. O mesmo levantamento mostra o que a substituição produziu enquanto durou: as mudanças de código nas plataformas internas subiram 220% no ano, mas as novas funcionalidades que chegaram ao usuário subiram apenas 36% — e os incidentes técnicos e de segurança subiram 40%, com o tempo de combate a eles 70% maior do que antes. Mais atividade, menos entrega, muito mais risco. Foi exatamente o que o Capítulo 5 chamou de movimento: só que agora medido dentro da empresa que mais promete.
 
 Os casos de mercado contam a mesma história em tom menor. A IBM relatou, em 2025, ter substituído funções de recursos humanos por automação — e o emprego total da empresa subiu, porque o dinheiro economizado voltou como investimento em outras áreas; a frase do CEO Arvind Krishna ao The Wall Street Journal foi direta: "nosso emprego total, na verdade, subiu". A pesquisa da Robert Half com dois mil gerentes de contratação dos EUA, divulgada em 2026, mostrou 32% de empresas cortando uma função por automação e recontratando para a mesma função — e, segundo relatos secundários que citam a pesquisa, os cargos recontratados voltaram 20 a 35% mais caros. A Klarna, cuja história o Capítulo 2 já contou, é o mesmo filme: corte, custo virando "fator de avaliação predominante demais", e gente de volta. E o Commonwealth Bank of Australia mostrou o ciclo em versão rápida: cortou 45 cargos de atendimento depois de um bot de voz, e três semanas depois os restaurou — chamando a decisão de erro; no tribunal, o banco assumiu que não considerara que o aumento de chamadas continuaria, e o sindicato registrou que o volume de trabalho de quem ficou subiu.
@@ -1266,8 +1060,6 @@ A promessa ficou tão comum que virou política de tamanho de equipe (headcount)
 ## A mentira da economia mágica
 
 ### Agente barateia ou encarece?
-
-*Pergunta para você: pela seção, o que os dados de custo mostram sobre a promessa de economia — e quem está medindo?*
 
 A segunda mentira é a mais sedutora para o financeiro: o agente como corte de custo garantido. A realidade medida vai na direção oposta. A Gartner projetou — é previsão de analista, não medição —, em agosto de 2026, que o custo de inferência por fluxo de trabalho agêntico aumentará mais de cinco vezes até 2028 — inferência é o nome do gasto de rodar o modelo: cada pensamento do agente — cada chamada ao LLM — consome tokens, e tokens custam dinheiro — porque rotear uma tarefa para um modelo de raciocínio custa, no mínimo, cinco vezes mais do que uma interação de chatbot. A pesquisa da Bain com 150 executivos financeiros (CFOs) de empresas acima de um bilhão de dólares, publicada em novembro de 2026, encontrou 77% deles relatando custos de agentes inesperados ou sem orçamento — e apenas 10% capturando praticamente todo o gasto relacionado em relatório formal: é a Shadow AI em escala corporativa — a IA que a empresa usa sem saber quanto custa. A Capgemini Research Institute, com 500 executivos, registrou no mesmo período que quase três em cada cinco organizações estouraram o orçamento de IA, em média 24%.
 
@@ -1281,8 +1073,6 @@ A economia existe, sim — mas ela é obra de escopo, não de agente. E a curva 
 
 ### Nenhum deles é totalmente autônomo?
 
-*Pergunta para você: pela seção, o que os números de autonomia real mostram — e o que os próprios fornecedores admitem?*
-
 A terceira mentira é a que dá título ao livro: a de que o agente age sozinho. A frase que melhor a desmonta é de um analista de mercado, não de um crítico de tecnologia. Tim Sanders, VP de pesquisa do G2, disse à CIO Dive em julho de 2025: "nenhum deles é totalmente autônomo, então qualquer um que te diga o contrário está escondendo algo de você." A Gartner mediu o mercado no mesmo tom: em setembro de 2025, apenas 15% dos líderes de aplicações de TI consideravam, pilotavam ou implantavam agentes totalmente autônomos — definidos como ferramentas que não exigem supervisão humana; 13% acreditavam ter a governança certa; e 19% confiavam nas proteções do fornecedor contra alucinação.
 
 Os números de autonomia real são ainda mais diretos. O teste comparativo (benchmark) acadêmico do TheAgentCompany — uma empresa simulada, com 175 tarefas reais de trabalho — mostrou que o melhor agente disponível completa 30,3% das tarefas sozinho; em finanças, o número é 8,3%; em administração, 13,3%. Um time de pesquisa da Salesforce mediu agentes de CRM num benchmark próprio — e os números não são do produto da casa, são dos modelos que ela integra: cerca de 58% em cenários de uma única volta caindo para aproximadamente 35% em conversas de múltiplas voltas — e quase zero consciência de confidencialidade nos modelos avaliados. Até a Gartner deu nome ao exagero — o agent washing, a maquiagem de vendedor: em maio de 2026, alertou que quem promete planejamento autônomo de cadeia de suprimentos, ponta a ponta, antes de 2027 está "superestimando o que é possível no curto prazo".
@@ -1295,8 +1085,6 @@ E a conta da autonomia sem supervisão chega também como invasão: a Reuters re
 
 ### O que as previsões prometeram — e o que os dados mostraram?
 
-*Pergunta para você: pela seção, o que aconteceu com as previsões mais famosas de substituição de profissionais — e o que os dados de mercado realmente mostram?*
-
 A quarta mentira é a mais pessoal: a de que a sua profissão está com os dias contados. A promessa tem data, autor e, muitas vezes, uma caminhada de volta. Dario Amodei, CEO da Anthropic, previu em março de 2025 que a IA estaria escrevendo 90% do código em três a seis meses — e, em fevereiro de 2026, revisou a própria previsão: "isso é, na verdade, um critério muito fraco. As pessoas acharam que eu estava dizendo que não precisaríamos mais de 90% dos engenheiros de software. Essas coisas são mundos à parte." A ressalva precisa ser justa: no mesmo depoimento, Amodei disse que a previsão se cumprira pelo menos em alguns lugares — aconteceu na própria Anthropic — e que o que ele rebaixou foi o critério, não a meta. A mesma caminhada de volta, com a mesma honestidade, aconteceu com a previsão de Suleyman, que abriu este capítulo — e com a própria Meta, cujo CEO admitiu em town hall, em julho de 2026, que o desenvolvimento de agentes foi mais lento do que o esperado. E os dados de mercado de trabalho, quando medidos sem paixão, não mostram a substituição anunciada: o laboratório de economia digital de Stanford, acompanhando dados da ADP, registrou em 2026 que não houve deslocamento amplo e geral — o efeito concentra-se em jovens de 22 a 25 anos nas ocupações mais expostas, que estão 19% abaixo do que estariam; a Challenger, Gray & Christmas contabiliza 142.393 demissões atribuídas à IA de janeiro a novembro de 2026, mas o total de cortes anunciados no ano caiu 41% em relação a 2025; a Gartner, no atendimento, mostra que só 21% dos líderes reduziram equipes por causa de agentes; e a SignalFire registrou, em 2026, que o "apocalipse do código de IA" não se materializou — quem foi mais atingido foram designers e profissionais de marketing, e engenheiros de software passaram a representar 55% de toda a contratação nas grandes empresas de tecnologia.
 
 O efeito real, documentado até agora, é na base da pirâmide e em contratação, não em demissão em massa de quem tem experiência. É grave, especialmente para quem está começando, mas é o oposto exato da profecia "o agente substitui o time". A mentira sobrevive porque confunde o sinal de alerta com o fenômeno: está ficando mais difícil entrar, não mais fácil sair.
@@ -1306,8 +1094,6 @@ O efeito real, documentado até agora, é na base da pirâmide e em contrataçã
 ## O que funciona de verdade
 
 ### O que os casos medidos mostram quando a promessa é honesta?
-
-*Pergunta para você: pela seção, o que os casos bem-sucedidos têm em comum — e por que os números deles pedem ressalva?*
 
 A demolição seria desonesta se ignorasse o que funciona. E funciona, com números. A Salesforce, usando o próprio Agentforce como primeiro cliente de si mesma, relata mais de 6 milhões de conversas de suporte tratadas pelo agente e mais de 100 milhões de dólares anuais em economia — com a ressalva obrigatória: são números da empresa sobre o próprio produto, e a definição de "resolução" mudou ao longo do tempo. A Fin (ex-Intercom, hoje da Salesforce) publica taxa média de resolução de 76% em 12 mil equipes clientes — e a honestidade rara de reconhecer, no próprio material, que "se o Fin resolve 66% das consultas, ele ainda não está fazendo 66% do trabalho por você". A Anthropic, cliente da Intercom, registra cerca de 560 mil resoluções por mês. A DEWA, empresa de água e eletricidade de Dubai, migrou 76% dos serviços para IA agêntica em menos de 90 dias e cortou a conciliação de pagamentos de cerca de 13 milhões de transações anuais de quatro horas para doze minutos por dia. A UWM, com a UiPath, encolheu o tempo de ideia à produção de oito semanas para três e reduziu em 60 a 70% o esforço de revisão de contratos — com uma frase que resume o capítulo inteiro: "Jurídico e Compliance retêm a aprovação final."
 
@@ -1326,39 +1112,16 @@ Com agentes, a fronteira não é diferente: é mais rápida. O mito morre quando
 **Conexão com o capítulo:** toda mentira sobre agentes é uma omissão sobre o trabalho que sobra para você — e o trabalho que sobra é o único que não se terceiriza.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Detector de mito:** cole o anúncio de um agente e peça ao modelo para marcar as frases que prometem resultado sem nomear o trabalho transferido a você. Ele devolve o texto grifado em minutos.
-- **Decifrador de previsão:** peça ao modelo para separar, num texto de executivo, o que é capacidade, o que é previsão e o que é pedido de dinheiro — as três coisas que o mercado mistura de propósito.
-- **Conferidor de estudo de caso:** peça ao modelo para listar, num caso publicado, o que é medido, o que é autorrelatado e o que falta de definição — é a auditoria que o fornecedor não fez.
-- **Limite crítico:** o modelo foi treinado no próprio hype que este capítulo audita — ele repete a promessa com a mesma fluência com que repete o manual, e às vezes sem saber qual dos dois está falando. Toda frase deste capítulo tem veículo, data e prova nas Referências. O modelo propõe; a fonte confirma.
-
 ---
-
-## Na prática — desarmando o próximo anúncio
-
-**Checklist de ação:**
-
-Escolha um anúncio de agente que você recebeu e marque as frases que prometem resultado sem nomear o trabalho transferido a você
-
-Para cada previsão de substituição que você ouviu, escreva a data e a fonte — e confira daqui a seis meses o que aconteceu
-
-Antes de acreditar numa economia, pergunte: qual é o custo por tarefa, quem mede, e o que acontece quando o uso passa do previsto
-
-Separe, num estudo de caso, o que é medido do que é autorrelatado — e o que falta de definição
-
-Guarde uma frase: previsão não é fato, e estudo de caso de fornecedor não é auditoria
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que o Project OT da Meta revela sobre a promessa de substituição de equipes? (na seção "A mentira da substituição")*
+*O que o Project OT da Meta revela sobre a promessa de substituição de equipes? (na seção "A mentira da substituição")*
 
-*Pergunta para você: Quais números mostram que nenhum agente é totalmente autônomo — e o que os próprios fornecedores admitem? (na seção "A mentira da autonomia total")*
+*Quais números mostram que nenhum agente é totalmente autônomo — e o que os próprios fornecedores admitem? (na seção "A mentira da autonomia total")*
 
-*Pergunta para você: O que os casos bem-sucedidos (Salesforce, Intercom, DEWA, UWM) têm em comum — e que ressalva todos pedem? (na seção "O que funciona de verdade")*
+*O que os casos bem-sucedidos (Salesforce, Intercom, DEWA, UWM) têm em comum — e que ressalva todos pedem? (na seção "O que funciona de verdade")*
 
 ---
 
@@ -1446,8 +1209,6 @@ A tese deste capítulo é simples e verificável em cada caso: o lucro de verdad
 
 ### Que fatia do mercado gera valor de verdade?
 
-*Pergunta para você: pela seção, qual é o tamanho real da parcela que lucra — e por que os números de consultoria merecem leitura cuidadosa?*
-
 A primeira coisa a dizer sobre a parcela é o tamanho, e a segunda é a fonte. A pesquisa da BCG com mil executivos, divulgada em outubro de 2024, mostrou que só 26% das empresas tinham as capacidades para escalar valor com IA, sendo 4% na dianteira — e a mesma consultoria, um ano depois, com 1.250 executivos, registrou 5% na dianteira gerando valor em escala (com a categoria seguinte agora em 35%), e 60% sem valor material algum. A Gartner, pela mesma época, projetou o cancelamento de 40% dos projetos agênticos até 2027 e estimou que apenas cerca de 130 dos milhares de fornecedores "agênticos" são reais. A RAND, por fim, registrou que mais de 80% dos projetos de IA fracassam — número que a própria organização atribui a "algumas estimativas", não à sua pesquisa com 65 entrevistas. A régua, portanto, precisa de cuidado: são números de consultoria e estimativas citadas, não censo.
 
 Vale dizer de onde vem cada número, porque a régua muda de tamanho conforme quem a segura. A BCG é consultoria e vende transformação; a Gartner é analista e vende previsão; a RAND fez o trabalho mais modesto e mais honesto — 65 entrevistas, sem amostra probabilística — e é a única que atribui a famosa estatística de 80% de fracasso a "algumas estimativas", não a si mesma. Nenhuma das três é censo. O que as três têm em comum é a direção: um funil largo na entrada, um gargalo estreito na saída. A proporção honesta, somando as fontes, é a de um funil largo e um gargalo estreito: quase todo mundo experimenta, uma minoria integra, uma fração diminuta mede. E a fração que mede é a única que sabe dizer, em número, o que o agente trouxe. A pequena parcela deste capítulo vive nessa fração — e a definição que a separa não é o orçamento, é o método. Quem mede, passa; quem não mede, cancela. É a diferença entre estratégia e hype: o mercado fala mais do que mede. O Capítulo 5 já tinha mostrado o outro lado do funil — a grande massa confundindo movimento com produtividade —; este capítulo mostra o que faz a minoria que não confunde.
@@ -1457,8 +1218,6 @@ Vale dizer de onde vem cada número, porque a régua muda de tamanho conforme qu
 ## O método: agentes menores, gente no meio
 
 ### O que os especialistas fazem diferente?
-
-*Pergunta para você: pela seção, o que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam?*
 
 A primeira surpresa do método é o tamanho. O estudo de Berkeley, IBM e Stanford — com 306 questionários de praticantes, 86 deles com agentes em produção ou piloto, e 20 casos entrevistados — mostra um retrato quase oposto ao anúncio: 68% dos agentes em produção executam no máximo 10 passos antes de exigir intervenção humana; 70% usam modelos de prateleira sem ajuste de pesos (sem fine-tuning, no jargão); 79% dependem de construção manual de instruções (prompt); 85% dos 20 casos entrevistados (17 de 20) optaram por implementação própria em vez de frameworks de terceiros — na pesquisa, 61% declararam usar algum framework; e 92,5% dos agentes implantados servem a usuários humanos — 52% funcionários internos e 40% clientes externos. A motivação número um, declarada por 73%, é produtividade — não autonomia.
 
@@ -1472,8 +1231,6 @@ O padrão que se repete é claro. Antes do modelo, software. Antes da autonomia,
 
 ### Como se mede o lucro de verdade?
 
-*Pergunta para você: pela seção, o que separa os casos com retorno medido dos casos com retorno anunciado?*
-
 O caso que melhor ensina o método é o do DBS, o banco de Cingapura. A CFO da instituição, Chng Sok Hui, explicou, em conferência de avaliação de negócios (IVAS–IVSC Business Valuation Conference) em agosto de 2025, que o banco criou, para cada caso de uso de IA, um grupo de controle que não usou a tecnologia e comparou os resultados — método A/B — um grupo usa a tecnologia, outro não, e se compara os dois — aplicado a IA. O número que saiu dali: 750 milhões de dólares de Cingapura de valor econômico em 2024, mais do que o dobro do ano anterior, com mais de 1,3 milhão de horas de trabalho manual eliminadas e uma checagem que vale o capítulo: a revisão de pedidos de mudança por IA passou de 5% para 100%, e os incidentes causados por mudanças caíram 81%. O Relatório Anual de 2024 indica os números e a Euromoney os reproduz — que, vale a ressalva, são da própria empresa, sem auditoria externa, mas com método público.
 
 Os outros casos medidos seguem o mesmo formato — e começam pelo mesmo lugar: dentro. A revista que descreveu a operadora europeia é a mesma que concluiu, no próprio título, que os agentes "não estão prontos para trabalho voltado ao consumidor" — e recomenda acertar os processos internos primeiro. A revista Harvard Business Review descreveu, em novembro de 2025, uma operadora europeia de telecomunicações que usou agentes em processos internos e cortou 60% do tempo de resolução, com mais de um milhão de euros de economia recorrente por ano. O Financial Times publicou, em maio de 2025, a compilação de Pascal Bornet com 167 empresas de vários setores que têm agentes em produção: ganhos de tempo de 12 a 30% no atendimento, de 30 a 90% em operações internas e aumento de 9 a 21% na receita de vendas e marketing. Um experimento acadêmico randomizado em larga escala — milhões de usuários e produtos numa plataforma de varejo — mostrou que o efeito varia de zero a 16,3% de aumento de vendas, dependendo do encaixe com a prática da empresa. No Brasil, o Itaú informou, em 2025, 300 mil horas de trabalho economizadas com mais de 200 agentes, uma queda de 98% nos incidentes de alto impacto e um detalhe de desenho que resume o capítulo: o agente conversacional opera em "modo protegido", com aprovação final do cliente e limite de valor — acima do qual o próprio cliente confirma por biometria. O Grupo Boticário, por sua vez, mediu um aumento de 46% na conversão de vendas no primeiro mês de uma assistente integrada às APIs do e-commerce. No caso do Itaú, vale separar duas coisas que a imprensa às vezes confunde: as 300 mil horas referem-se à readequação do CNPJ alfanumérico, um caso específico; o agente conversacional de Pix via WhatsApp tem aprovação final do cliente e limite de R$ 200, acima do qual o próprio cliente confirma por biometria no aplicativo — não um humano do banco; e o "modo protegido" é outra faca da mesma régua: só redes Wi-Fi confiáveis, com biometria fora delas.
@@ -1486,8 +1243,6 @@ A consultoria Oliver Wyman, analisando casos de agentes digitais em telecomunica
 
 ### Por que nenhum agente compensa uma base fraca?
 
-*Pergunta para você: pela seção, o que os casos de sucesso revelam sobre dados, integração e processo — e o que isso antecipa para o Capítulo 9?*
-
 O método da pequena parcela tem um alicerce, e ele não é técnico no sentido de ferramenta: é de processo. A pesquisa do Google Cloud com 3.466 líderes seniores, publicada em setembro de 2025 — de fornecedor, vale dizer —, é direta sobre onde os projetos travam: "os maiores obstáculos para a maioria das organizações estão nas fundações de segurança de dados e integração de sistemas". A Gartner, no mesmo tom, observa que integrar agentes a sistemas legados é complexo e que, em muitos casos, "repensar os fluxos de trabalho com IA agêntica desde o início é o caminho ideal". E a BCG documenta o caso que fecha o argumento: a empresa de tecnologia que reduziu o tempo de atendimento em 50% não comprou um agente — redesenhou o fluxo e montou um motor de IA sobre mais de 2.000 documentos de suporte e mais de 10.000 casos.
 
 A revista MIT Sloan Management Review deu o nome da estrutura que separa quem escala de quem para: a "espinha de IA". Em 23 grandes organizações acompanhadas, apenas duas escalaram IA generativa como capacidade estratégica — e as duas tinham criado uma estrutura central com donos de tecnologia, donos de negócio e, peça que falta em quase toda empresa, "donos de conhecimento": pessoas responsáveis por curar a verdade do processo (ground truth), que descobriram, numa empresa de codificação médica, que os rótulos do treinamento eram inconsistentes. O detalhe que melhor resume o método: num banco, funcionários eram pagos para classificar respostas de um a cinco e registrar as edições. Alguém, com nome, respondia pelo que a máquina aprendia.
@@ -1499,8 +1254,6 @@ A integração, quando funciona, tem caso documentado: a Vodafone construiu o as
 ## Quem lidera: o perfil da parcela
 
 ### Quem é o especialista que faz isso acontecer?
-
-*Pergunta para você: pela seção, qual é o perfil de quem lidera as implementações que dão lucro — e o que o caso da Liberty Mutual ensina?*
 
 O perfil tem um fundador técnico e um tradutor de processo — a Andreessen Horowitz observa que as empresas nativas de IA são lideradas por fundadores técnicos que contratam contexto o mais cedo possível. O estudo americano mostra que os praticantes que constroem os agentes em produção são, dominantemente, engenheiros de software e de machine learning. Mas o MIT Sloan completa o retrato com a frase que explica a parcela: quem lidera bem é quem tem "o modelo mental correto de como a IA funciona por dentro" — e, sobretudo, quem trata o papel como gerência: "você vai se tornar gerente de agentes, não de pessoas; precisa dar a eles novo treinamento, nova descrição de cargo." A gestão, portanto, é de gente que supervisiona máquina — e de máquina que precisa de escopo.
 
@@ -1521,39 +1274,16 @@ O que mudou, três ondas depois, é a velocidade do agente — que erra e acerta
 **Conexão com o capítulo:** o método da pequena parcela é o mesmo que sempre funcionou em negócio — escopo, medição e dono — aplicado a uma ferramenta que erra mais rápido.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Desenhista de grupo de controle:** peça ao modelo para desenhar, para uma tarefa sua, o experimento A/B que separaria o valor real do movimento — variável, período, métrica e critério de parada.
-- **Auditor de avaliações:** descreva um caso de uso de agente e peça ao modelo para escrever as cinco avaliações que você deveria rodar antes de escalar — e o que faria você abortar.
-- **Economista de tarefa:** peça ao modelo para estimar o custo de inferência — o gasto de rodar o LLM — de uma tarefa sua, com número de passos e tokens — é o orçamento que o fornecedor não entrega.
-- **Limite crítico:** o modelo não tem acesso ao seu grupo de controle, ao seu custo real nem à sua fila de trabalho — ele desenha o experimento no vazio e entrega número bonito sem lastro. Toda medição deste capítulo tem veículo, data e amostra nas Referências. O modelo propõe; o dado confirma.
-
 ---
-
-## Na prática — montando o seu método
-
-**Checklist de ação:**
-
-Escolha uma tarefa e desenhe o grupo de controle: o que você mede, por quanto tempo e o que faria você abortar
-
-Conte os passos que o seu agente dá antes de encontrar você — se forem mais de dez, redesenhe para menos
-
-Escreva as cinco avaliações que você rodaria antes de escalar o caso — e os erros que provocariam o aborto
-
-Nomeie o dono do conhecimento: quem responde pelo que a máquina aprendeu sobre o seu processo
-
-Comece interno: primeiro o colega que pode corrigir, depois o cliente que não perdoa
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o tamanho real da parcela que gera valor — e por que os números de consultoria exigem ressalva? (na seção "O tamanho da parcela")*
+*Qual é o tamanho real da parcela que gera valor — e por que os números de consultoria exigem ressalva? (na seção "O tamanho da parcela")*
 
-*Pergunta para você: O que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam? (na seção "O método: agentes menores, gente no meio")*
+*O que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam? (na seção "O método: agentes menores, gente no meio")*
 
-*Pergunta para você: O que separa os casos com retorno medido (DBS, Itaú, Boticário) dos casos com retorno anunciado? (na seção "O dinheiro medido: os casos que mostram o caminho")*
+*O que separa os casos com retorno medido (DBS, Itaú, Boticário) dos casos com retorno anunciado? (na seção "O dinheiro medido: os casos que mostram o caminho")*
 
 ---
 
@@ -1635,8 +1365,6 @@ A tese deste capítulo é simples e verificável em cada seção: nenhuma das tr
 
 ### Por que nenhum agente compensa uma base bagunçada?
 
-*Pergunta para você: pela seção, o que as pesquisas de 2025–2026 mostram sobre a qualidade de dados como obstáculo para agentes?*
-
 A pesquisa da Google Cloud com o MIT é a mais completa, mas não é a única. A BARC, com 408 respondentes, mostrou que a qualidade de dados saltou de 19% das menções como obstáculo em 2024 para 44% em 2025 — passando à frente de todos os outros problemas. O índice de prontidão para IA agêntica da Fivetran, com 400 profissionais, encontrou apenas 15% das organizações plenamente preparadas, enquanto 41% já rodam agentes em produção — a produção caminhando mais rápido que a prontidão. A Informatica, com 600 líderes de dados, registrou 43% apontando qualidade, completude e prontidão entre os maiores obstáculos — e 67% que não levaram metade dos pilotos à produção; a HFS Research, com 302 líderes, achou a mesma fenda em outra moeda: 64% das empresas na dianteira avaliam seus dados como prontos, contra 9% das retardatárias. A Alteryx, com 1.400 analistas, mediu o custo no bolso de quem trabalha: 10 horas e meia por semana em coleta e preparo, com quase metade citando qualidade como o maior desafio.
 
 Um número famoso merece correção antes de ser repetido. A tese de que cientistas de dados gastam 80% do tempo preparando dados vem de uma pesquisa CrowdFlower de 2016, com cerca de 80 pessoas — e o número é, na verdade, a soma de duas coisas diferentes (60% de limpeza e organização, 19% de coleta). Medições posteriores e maiores, da Anaconda, ficaram entre 38% e 45%, e a série foi descontinuada. A lição que sobrevive à correção é a que importa: o dado sempre foi o gargalo, e o agente apenas o tornou visível — porque agora ele lê o que está pronto e erra com o que está bagunçado, na frente de todo mundo.
@@ -1648,8 +1376,6 @@ Quem trabalha com dados sabe traduzir isso para o dia a dia. Um agente conectado
 ## As travas que já existem
 
 ### O que os manuais dos agentes oferecem de limite?
-
-*Pergunta para você: pela seção, que travas os manuais dos quatro agentes já oferecem — e por que tão poucos as usam?*
 
 A descoberta que este capítulo insiste em registrar é que as travas existem. Elas estão nos manuais, com nome, escopo e às vezes em página dedicada — e a maioria dos usuários nunca as abre. O manual do Claude Code, da Anthropic, é o mais explícito sobre a ordem de avaliação das permissões: três listas — permitir, perguntar, negar — avaliadas nesta ordem, e a primeira correspondência decide, independentemente de quão específica seja a regra; negar permanece em todos os modos, e serve justamente para arquivos com chaves de API e segredos. O Codex, da OpenAI, organiza modos nomeados — pedir aprovação, "aprove por mim", acesso total, personalizado — e três níveis de areia (protegido): somente leitura, escrita no espaço de trabalho e acesso total; e uma frase que deveria ser estampada em todo contrato: a revisão automática "é uma troca de revisor, não uma concessão de permissão" — trocar quem revisa não amplia o que a máquina pode fazer.
 
@@ -1663,8 +1389,6 @@ O padrão entre os quatro é idêntico e vale a pena dizer em voz alta: nenhum f
 
 ### Como desenhar permissões e validação de verdade?
 
-*Pergunta para você: pela seção, o que as agências de segurança e os órgãos de padrão recomendam para conter agentes?*
-
 A fronteira começa pelo privilégio mínimo, e as agências de segurança são mais diretas que qualquer fornecedor. O guia conjunto da CISA com a NSA e equivalentes de quatro países, publicado em abril de 2026, lista as áreas de risco — privilégio, desenho e configuração, comportamento, estrutura e responsabilidade — e recomenda credenciais just-in-time — que nascem na hora da tarefa e expiram no fim — para ações privilegiadas. Pede ainda a substituição de segredos estáticos de vida longa por credenciais efêmeras, com escopo dinâmico de privilégio por subtarefa e revogação imediata. E fecha com a regra que resume tudo: "nunca conceder acesso amplo ou irrestrito". O NIST, em outubro de 2026, foi ao ponto arquitetural: a lógica que decide o que o agente tenta fazer precisa estar separada dos sistemas que decidem o que ele pode fazer — porque "guardrails alone are insufficient": as travas de comportamento, sozinhas, não bastam. E o centro de excelência do NIST, em fevereiro de 2026, colocou a pergunta que nenhuma empresa respondeu ainda: como estabelecer privilégio mínimo para um agente cujas ações necessárias talvez não sejam totalmente previsíveis?
 
 Dois desenhos merecem virar rotina. O primeiro é o dos segredos: o Vault do Grok Bot guarda senhas e cartões como valores write-only — que o agente pode guardar mas não consegue ler: "o Bot não precisa lê-los"; a Meta guarda credenciais em armazenamento que o agente não consegue ler; o Claude Code nega a leitura dos arquivos de segredos. O segredo, portanto, não precisa estar escondido do usuário: precisa estar fora do alcance do modelo. O segundo é o da ISACA: todas as ações de ferramenta por trás de um ponto único de aplicação de política — um porteiro que aprova ou bloqueia cada ação antes que ela aconteça —, aprovação humana para ações de alto risco, registro de prompts, chamadas, decisões e aprovações com redação, e kill switches com capacidade de rollback: o botão de desligar que ainda sabe desfazer. A OWASP, no Top 10 de aplicações agênticas que publicou em dezembro de 2025, dá o nome do risco que sobra quando tudo isso falha: ASI09, a exploração da confiança entre humano e agente — explicações polidas e confiantes induzem operadores a aprovar ações prejudiciais. O agente não precisa mentir para enganar você: basta ser eloquente.
@@ -1676,8 +1400,6 @@ A regulação, por fim, começa a dar nome ao desenho. O Artigo 14 do AI Act eur
 ## A validação humana que funciona
 
 ### Como supervisionar sem virar carimbo?
-
-*Pergunta para você: pela seção, o que separa a supervisão que funciona do carimbo de aprovação?*
 
 O relatório final do Sandbox Regulatório em IA da ANPD — o ambiente controlado onde a agência testa regras com empresas antes de virarem norma —, publicado em novembro de 2026, tem a frase que encerraria qualquer discussão sobre aprovação decorativa: "a supervisão de inteligência artificial não pode se basear apenas em declarações de conformidade documental, exigindo testes empíricos rigorosos e o confronto entre o desenho tecnológico e o comportamento observado dos sistemas". Promessa não é controle — e o Capítulo 5 já tinha mostrado o dado que prova a frase: as pessoas aceitam 93% dos prompts de permissão, porque aprovar sem parar para ler custa menos que parar. O carimbo é o estado natural da supervisão mal desenhada; combatê-lo exige desenho, não boa vontade.
 
@@ -1692,8 +1414,6 @@ Em novembro do mesmo ano, uma resolução do MEC para o setor educacional defini
 ## O teste do alicerce
 
 ### Como saber se a sua base aguenta um agente?
-
-*Pergunta para você: pela seção, quais são as três perguntas que você deve responder antes de conectar qualquer agente?*
 
 O teste deste capítulo cabe em três perguntas, e nenhuma delas é sobre modelo. A primeira: o que o agente pode ler? A segunda: o que ele pode tocar? A terceira: quem confere o que ele fez — e com que periodicidade? Se você não consegue responder às três em cinco minutos, o alicerce não aguenta o agente — e o problema não é o agente.
 
@@ -1714,39 +1434,16 @@ Com agentes, a engenharia é a mesma, com uma agravante: o analista de 2017 pedi
 **Conexão com o capítulo:** permissão não é castigo — é a arquitetura que permite à máquina trabalhar sem colocar a empresa em risco.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Inventariante de privilégio:** descreva ao modelo o que o seu agente acessa hoje e peça a lista do que a tarefa não exige — a dívida de privilégio, em cinco itens.
-- **Caçador de segredos:** peça ao modelo para verificar, na sua descrição, onde segredos e credenciais poderiam cair no alcance do modelo — e como desenhá-los como write-only.
-- **Desenhista de fronteiras:** peça ao modelo para escrever, no formato dos manuais, as três listas do seu agente — sempre permitido, pede aprovação, proibido — usando a lista de ações que exigem limite.
-- **Limite crítico:** o modelo desenha a fronteira no vazio — ele não conhece seus sistemas, seus segredos nem suas permissões reais. Toda trava citada neste capítulo está em manual ou norma, com data, nas Referências. O modelo propõe; o manual aprova.
-
 ---
-
-## Na prática — o teste do alicerce
-
-**Checklist de ação:**
-
-Inventarie o que o seu agente pode ler hoje e compare com o que a tarefa exige
-
-Escreva as três listas — sempre permitido, pede aprovação, proibido — antes de conectar qualquer aplicativo
-
-Mova segredos e credenciais para fora do alcance do modelo (armazenamento write-only: o agente guarda, não lê)
-
-Conte, no registro de uma semana, quantas aprovações você deu sem ler — se passar de uma em cinco, redesenhe
-
-Faça duas semanas de teste seco em somente-leitura antes de qualquer permissão de tocar o mundo
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que as pesquisas de 2025–2026 mostram sobre qualidade de dados como obstáculo para agentes? (na seção "O dado que o agente lê")*
+*O que as pesquisas de 2025–2026 mostram sobre qualidade de dados como obstáculo para agentes? (na seção "O dado que o agente lê")*
 
-*Pergunta para você: Que travas os manuais dos quatro agentes já oferecem — e o que falta do lado do usuário? (na seção "As travas que já existem")*
+*Que travas os manuais dos quatro agentes já oferecem — e o que falta do lado do usuário? (na seção "As travas que já existem")*
 
-*Pergunta para você: O que separa a supervisão que funciona do carimbo de aprovação — e o que o Sandbox da ANPD exige? (na seção "A validação humana que funciona")*
+*O que separa a supervisão que funciona do carimbo de aprovação — e o que o Sandbox da ANPD exige? (na seção "A validação humana que funciona")*
 
 ---
 
@@ -1826,8 +1523,6 @@ A tese deste capítulo é que os quatro passos não são sobre tecnologia: são 
 
 ### Como escolher um caso que sobrevive ao contato com a realidade?
 
-*Pergunta para você: pela seção, quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum dos três aparece?*
-
 A OpenAI, no guia que publicou em 7 de abril de 2025, dá o critério mais seco do mercado: priorize fluxos que antes resistiram à automação. Três sinais marcam essa resistência — a decisão complexa (aprovar um reembolso, abrir uma exceção), a regra difícil de manter (uma revisão de segurança de fornecedores que muda toda semana) e a dependência de dados não estruturados (ler um sinistro de seguro e decidir). E arremata com a frase que deveria estar estampada em todo comitê: se o caso não atende claramente a esses critérios, "uma solução determinística pode ser suficiente" — aquela que segue regra fixa e não adivinha. A regra de negócio que já funciona no Excel não fica melhor com agente; fica pior, porque ganha risco sem ganhar velocidade.
 
 O segundo critério é a tolerância a erro, e a AWS transformou o critério em tabela. A empresa separa quatro níveis pela taxa de erro que o negócio aceita: totalmente autônomo, quando 1% a 2% de erro é suportável; humano no laço, abaixo de 0,5%; copiloto, perto de zero; e humano liderando com apoio do agente, tolerância zero. Custo e velocidade caem nessa ordem: quanto menor a tolerância, mais caro e mais lento. E a AWS avisa que volume, sozinho, não decide — caso raro e caro pode justificar assistência agêntica; caso frequente e bobo pode continuar no workflow de sempre.
@@ -1840,8 +1535,6 @@ O terceiro critério é o mais cruel, e vem da academia. O experimento de campo 
 
 ### Por que o agente faz-tudo erra mais que o agente com um cargo?
 
-*Pergunta para você: pela seção, o que o manual da xAI manda fazer na primeira mensagem de um agente — e por que isso é método, não frescura?*
-
 A instrução mais valiosa dos manuais não está numa norma de segurança: está no guia de início da xAI. "Dê a cada Bot um trabalho na primeira mensagem e peça a ele que lembre como você quer que o trabalho seja feito" — porque "um Bot com um trabalho constrói contexto mais útil do que um assistente faz-tudo". O documento descreve uma escada de três degraus: primeiro um assistente que encontra e rascunha; depois um Bot com um trabalho, assumindo uma tarefa que você repete; e só no topo, um time de Bots com um objetivo maior. A escada tem uma régua: os exemplos de redação do manual pedem aprovação antes de agir.
 
 A Microsoft ensina o mesmo: a documentação do Copilot Studio manda começar com um agente e dividir em vários apenas quando a necessidade de modularidade — ou um limite que um agente só não deveria cruzar — ficar clara. A regra existe porque multiagente resolve um problema que a maioria dos casos não tem e cobra um preço que ela não quer pagar: contexto dividido, responsabilidade diluída, depuração difícil. O HumanLayer, no ensaio que o Capítulo 8 citou, fecha o argumento pelo outro lado: os agentes que funcionam em produção são pequenos e focados, com três a dez passos, vinte no máximo.
@@ -1853,8 +1546,6 @@ Um caso, um trabalho, um dono. O cargo vem antes da ferramenta: a AWS, no seu fr
 ## O contexto enxuto
 
 ### Quanto contexto um agente precisa — e por que menos costuma ser mais?
-
-*Pergunta para você: pela seção, qual é o princípio da Anthropic para montar contexto, e o que a academia mede sobre janela de contexto cheia?*
 
 A Anthropic publicou, em setembro de 2025, o texto que resume a disciplina: boa engenharia de contexto é "encontrar o menor conjunto possível de tokens de alto sinal" que maximize a chance do resultado desejado. Três consequências caem dessa frase. A primeira é a altitude: a instrução precisa ficar na zona Goldilocks — nem regra dura demais, que engessa o caso, nem vaga demais, que deixa o agente adivinhar. A segunda é a ferramenta: o conjunto inchado e sobreposto é a falha mais comum, porque "se um engenheiro humano não consegue dizer com segurança qual ferramenta se aplica, não se pode esperar mais de um agente". A terceira é o exemplo: exemplos canônicos e diversos — a Anthropic recomenda de três a cinco —, em vez de uma lista de exceções que ninguém lê.
 
@@ -1870,8 +1561,6 @@ Quem desenha o contexto precisa de uma verdade para conferir. A AWS pede, no in�
 
 ### Como dar a chave do tamanho certo sem travar o trabalho?
 
-*Pergunta para você: pela seção, o que o NCSC exige antes de considerar um agente pronto para implantação?*
-
 A regra mais seca da segurança vem do NCSC, o centro de segurança cibernética do Reino Unido: se você não pode entender, monitorar ou conter as ações de um agente, ele não está pronto para implantação. A frase inverte a pergunta que todo comitê faz — não "o que ele consegue fazer?", mas "o que eu consigo conter?". E a ordem das operações é objetiva: privilégio mínimo, escopo limitado, dono nomeado e quem pode pará-lo — definidos antes de conectar dados reais, com implantação incremental a partir de pilotos delimitados.
 
 No dia a dia, a escada de permissão é a dos manuais. A documentação da Muse — cuja escada de aprovações o Capítulo 9 já detalhou — manda começar por tarefas de baixo risco "enquanto você aprende" e revisar as permissões periodicamente, como quem revisa fechadura depois de mudar de inquilino. A xAI manda colocar limites permanentes na descrição de cada Bot e regras estreitas de "perguntar primeiro" para ações como enviar, publicar, excluir, comprar ou tocar produção. A ISACA — a associação de profissionais de auditoria e controle de TI — transforma a escada em arquitetura: todas as ações de ferramenta passam por um ponto único de aplicação de política — o porteiro que aprova ou bloqueia cada ação antes de ela acontecer —, aprovação humana para ações destrutivas, financeiras, legais, reguladas ou irreversíveis, registro com redação, e modos de fallback seguros — somente leitura, apenas recomendação, aprovação manual.
@@ -1883,8 +1572,6 @@ O detalhe que separa a permissão que funciona da que enfeita é onde ela aconte
 ## Medir para decidir
 
 ### Como saber, no fim de 30 dias, se o caso escala ou morre?
-
-*Pergunta para você: pela seção, quais indicadores mostram que um agente está de fato sendo usado — e o que fazer quando eles dizem que não?*
 
 A medição começa antes do prompt, não depois. A Anthropic trata como pré-requisito do próprio trabalho de instrução uma definição clara dos critérios de sucesso do caso e formas de testar empiricamente contra eles — porque, como avisa o guia, nem toda falha se resolve com engenharia de prompt. A Google Cloud completa com a métrica que mais importa e menos aparece nos relatórios: taxa de retenção do que o agente produz. Se a pessoa mantém 80% do rascunho gerado, o agente funcionou; se apaga e começa de novo, ele falhou. O sinal real, diz o mesmo texto, é a rejeição implícita — o desfazer, o reverter, a correção silenciosa —, não o joinha que quase ninguém clica.
 
@@ -1909,39 +1596,16 @@ Com agentes, a engenharia é a mesma, com uma diferença de velocidade: o analis
 **Conexão com o capítulo:** escolher bem é a única parte do método que não se conserta depois.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Testador de caso:** descreva três tarefas suas ao modelo e peça a ele quais se encaixam nos três sinais — decisão complexa, regra difícil de manter, dados não estruturados — e qual deve ficar no workflow de sempre.
-- **Redator de cargo:** peça ao modelo para escrever, no formato da AWS, o cargo do seu primeiro agente — propósito, dono, nível de autonomia, critérios de sucesso, tópicos fora de escopo e como escalar quando travar.
-- **Enxugador de contexto:** cole o seu prompt atual e peça ao modelo para cortar o que não é sinal de alta — ferramentas sobrepostas, exceções acumuladas, instruções vagas — mantendo três a cinco exemplos canônicos.
-- **Limite crítico:** o modelo desenha o método no vazio — ele não conhece seus fluxos, seus dados nem sua tolerância a erro. Os quatro passos e o plano de 30 dias estão ancorados em fontes com data, nas Referências; a escolha final é sua.
-
 ---
-
-## Na prática — o plano de 30 dias
-
-**Checklist de ação:**
-
-Semana 1: escolha um caso pelos três sinais (analista: a rotina que você já mede; gestor: o fluxo travado em aprovação; dono: atendimento ou orçamento), escreva o cargo do agente e os critérios de sucesso — e decida o que ele não pode fazer
-
-Semana 2: monte o contexto enxuto (três a cinco exemplos, sem ferramenta sobrando), escreva as três listas de permissão e ligue o modo somente-leitura
-
-Semana 3: monte o conjunto de ground truth com dez a vinte interações esperadas e meça retenção, desfazer e tempo — não logins
-
-Semana 4: o portão — reúna o dono, os números e a decisão: escalar para escrita, manter em leitura ou arquivar o caso
-
-Antes de tudo: confirme que você consegue entender, monitorar e conter o agente — se não consegue, ele não está pronto
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum aparece? (na seção "Escolher o caso: o que merece um agente")*
+*Quais são os três sinais de um fluxo que merece agente — e o que fazer quando nenhum aparece? (na seção "Escolher o caso: o que merece um agente")*
 
-*Pergunta para você: O que o manual da xAI manda fazer na primeira mensagem — e por que isso é método, não frescura? (na seção "Um caso, um trabalho")*
+*O que o manual da xAI manda fazer na primeira mensagem — e por que isso é método, não frescura? (na seção "Um caso, um trabalho")*
 
-*Pergunta para você: Quais indicadores mostram que um agente está de fato sendo usado, e qual é o portão de decisão no fim dos 30 dias? (na seção "Medir para decidir")*
+*Quais indicadores mostram que um agente está de fato sendo usado, e qual é o portão de decisão no fim dos 30 dias? (na seção "Medir para decidir")*
 
 ---
 
@@ -2027,8 +1691,6 @@ A propósito de contexto: este livro é o quarto de uma série que começou quan
 
 ### A AGI tem data — e qual é a definição de cada um?
 
-*Pergunta para você: pela seção, quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade?*
-
 Em junho de 2026, no podcast Big Technology, Geoffrey Hinton catalogou o campo: "quase todos os especialistas acreditam que vamos chegar à superinteligência; eles apenas diferem em quanto tempo". Na mesma entrevista, ele listou a dispersão — Hassabis pensava dez anos, LeCun muito mais, Amodei alguns anos, Musk talvez ano que vem — e resumiu: "há uma grande variedade de opiniões sobre quando virá, mas não muita discordância de que virá". A discordância é de data; a convergência é de direção. E é aí que o debate público costuma enganar: troca-se a incerteza do quando pela certeza do se.
 
 Vale ter as datas na mesa, todas marcadas como previsão. Musk, em Davos, em 22 de janeiro de 2026: mais inteligente que qualquer humano até o fim de 2026, no mais tardar 2027. Sam Altman, em entrevista à TIME publicada em 26 de agosto de 2026: a OpenAI estaria "ainda não" na AGI, mas teria, até o fim de 2026, um sistema interno que ele chamaria de AGI pela definição da própria empresa. Dario Amodei, no podcast de Dwarkesh Patel, em 13 de fevereiro de 2026: "um a dois anos, talvez um a três" — e, na mesma entrevista, 90% de certeza de que acontece em dez anos. Demis Hassabis, em perfil do Wall Street Journal Magazine publicado em 21 de outubro de 2026: "é em breve", lido pela reportagem como dois a três anos. Hinton, no mesmo podcast de junho: "provavelmente dentro de vinte anos". E Yann LeCun, na keynote da Dartmouth em 29 de outubro de 2026, o cético mais explícito: "não vamos chegar à IA de nível humano treinando em texto"; escalar LLMs até a AGI é, na palavra dele, "bobagem completa" — e, uma semana antes, em outra plateia: "não está na esquina; vai demorar".
@@ -2043,8 +1705,6 @@ O AI Futures Project, equipe pequena que atualiza as próprias previsões em pú
 
 ### O que os medidores dizem quando alguém conta em vez de prometer?
 
-*Pergunta para você: pela seção, qual é a velocidade real da mudança — e o que ela cobra de quem trabalha com dados?*
-
 A régua mais citada do setor vem da METR, a organização que mede há quanto tempo um agente completa uma tarefa até acertar metade das vezes — o horizonte de tarefa. No relatório de 20 de novembro de 2026, com três suítes de medição, o achado é seco: esse horizonte dobra a cada 3,6 meses, com intervalo de confiança de 2 a 5 meses. Traduzido: o que um agente entrega sozinho hoje em uma semana de trabalho, daqui a um ano será uma tarefa de duas semanas — o dobro do que se pode delegar. No mesmo relatório, porém, um detalhe importa mais que a curva: em tarefas verificáveis os modelos já empatam ou superam os humanos; em julgamento e pesquisa aberta, aparentam ficar atrás. Nenhuma avaliação escrita por agente foi boa o suficiente para a METR incluir no estudo.
 
 A segunda medida é o preço. A Epoch AI mediu, em setembro de 2026, o custo de um nível fixo de desempenho em cinco benchmarks — os testes padronizados com que se comparam modelos —: queda de 47% por trimestre, treze vezes mais barato por ano, mais rápido que qualquer tecnologia transformadora anterior. Some-se o custo de treino, que a mesma organização acompanha em cinco vezes por ano desde 2020, e a cadência de lançamentos — os rastreadores independentes, com critérios diferentes entre si, apontam um modelo novo a cada duas ou três semanas nos laboratórios de fronteira — os que fabricam os modelos mais capazes do momento —, e tem-se a fotografia do ritmo: em doze meses, a mesma tarefa ficou treze vezes mais barata de delegar, enquanto o fornecedor do mês passado já tinha substituto.
@@ -2056,8 +1716,6 @@ Há uma terceira medida, mais inquietante: a mudança começou a ser causada pel
 ## O dinheiro da corrida
 
 ### Quanto custa a onda — e quem paga a conta se ela quebrar?
-
-*Pergunta para você: pela seção, o que os números do investimento em IA dizem sobre a pressa do mercado?*
 
 Os relatórios trimestrais e anuais que as grandes empresas de tecnologia apresentam à SEC, a agência americana que regula o mercado de capitais, mostram Microsoft, Alphabet, Amazon, Meta e Oracle gastando 560 bilhões de dólares em propriedade e equipamento entre janeiro e setembro de 2026 — o dobro do mesmo período de 2025, e mais que os 411 bilhões de todo o ano anterior. Nos quatro trimestres encerrados, a conta chega a 691 bilhões. A ressalva precisa ser dita: o balanço reporta propriedade e equipamento como um todo, não uma linha chamada IA — são, majoritariamente, data centers, servidores e chips.
 
@@ -2071,8 +1729,6 @@ A ponta de risco aparece no fluxo de caixa. O Council on Foreign Relations regis
 
 ### O que estudar quando o nome do modelo muda a cada trimestre?
 
-*Pergunta para você: pela seção, o que os dados de 2026 mostram que permanece — e o que é só fotografia?*
-
 A resposta mais robusta vem do Fórum Econômico Mundial. O Future of Jobs Report 2027, publicado em 2 de dezembro de 2026, ouviu mais de 1.500 empregadores em 55 economias — 24 milhões de trabalhadores. Duas frases do relatório sustentam o filtro: 40% das habilidades essenciais dos trabalhadores mudarão até 2032 — e sete das dez principais habilidades essenciais são não-técnicas, entre elas pensamento analítico, criatividade, colaboração e liderança, com alfabetização em IA no topo da lista. A tecnologia que mais muda é a que mais exige o que não muda — e o número quase não se moveu em relação ao relatório anterior: em 2025, antes da onda agentic, a mesma medida era de 39% das habilidades essenciais [19]. O mesmo relatório equilibra o quadro com números: 217 milhões de empregos criados e 128 milhões deslocados até 2032 — líquido de 89 milhões —, com a IA criando cerca de 19 milhões e deslocando 18, efeito líquido próximo de zero. Não é uma onda que apaga o trabalho: é uma onda que redistribui — e a redistribuição, essa, cobra treinamento. O alerta social vem no mesmo relatório: de cada 100 trabalhadores, 64 precisarão de treinamento até 2032 — e 14 não o receberão.
 
 Do lado do trabalho com dados, a ponte para os livros anteriores é direta e atual. A pesquisa da Snowflake com o MIT Technology Review Insights, de 2026, com 400 executivos, mostra que 48% dos insights gerados por agentes levam a ações úteis — e que 55% dos executivos apontam a falta de contexto de negócio como a razão de os insights ficarem aquém. A mesma pesquisa registra que 60% veem a orquestração de times de agentes como papel do analista em dois anos. Ou seja: a fundação que os três volumes anteriores exigiram não foi superada pelos agentes — virou o gargalo. No Brasil, a pesquisa da SAP com a Oxford Economics confirma o mesmo pela outra ponta: 75% das organizações citam qualidade ou disponibilidade de dados como fator que impede maior retorno, e apenas 3% se dizem totalmente preparadas para escalar agentes.
@@ -2084,8 +1740,6 @@ O Brasil, aliás, é um caso de contraste. A régua oficial vem do Cetic.br: o u
 ## O que sobra para você
 
 ### Qual é o filtro que separa o que estudar do que esquecer?
-
-*Pergunta para você: pela seção, como aplicar o filtro de permanência à sua própria semana de trabalho?*
 
 O filtro cabe numa frase: estude estrutura, não fotografia. A fotografia é o nome do modelo do mês, o preço por token, o benchmark da semana, o laboratório que lidera. A estrutura é o que os dados de 2026 mostram como permanente: a qualidade e a disponibilidade do dado — o inibidor número um de retorno, pesquisa atrás de pesquisa —, o julgamento em tarefas difíceis de verificar, onde os modelos ainda ficam atrás dos humanos, o contexto de negócio, que transforma insight em ação, e a capacidade de reaprender, porque 40% das suas habilidades essenciais mudarão em cinco anos.
 
@@ -2106,39 +1760,16 @@ O que não mudou, em nenhuma das três, foi a pergunta que sustenta o trabalho: 
 **Conexão com o capítulo:** quando tudo muda toda semana, o que permanece é o que você souber explicar — e é isso que a próxima onda não vai tirar de você.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Tradutor de previsão:** dê ao modelo uma das previsões datadas deste capítulo e peça a ele escrever o que muda na sua semana se ela estiver certa — e o que muda se estiver errada.
-- **Separador de pilhas:** descreva cinco notícias de agentes que você leu neste mês e peça ao modelo para separá-las em "mudou de nome" e "mudou de natureza", com justificativa.
-- **Desenhista de filtro:** peça ao modelo para montar, com base nas suas tarefas, um plano de estudo de seis meses que privilegie estrutura (dado, julgamento, contexto) em vez de fotografia (modelo, preço, benchmark).
-- **Limite crítico:** o modelo não sabe o que foi publicado depois do seu treinamento e não consegue confirmar data de declaração — toda data deste capítulo está com fonte e data nas Referências. Ele organiza o seu filtro; a fonte primária continua sendo a sua obrigação.
-
 ---
-
-## Na prática — o filtro de permanência
-
-**Checklist de ação:**
-
-Separe as notícias da sua semana em duas caixas: mudou de nome ou mudou de natureza
-
-Escolha um item da caixa "natureza" para estudar a fundo, com fonte primária — e deixe os outros para depois
-
-Liste as três habilidades suas que mais aparecem nas tarefas que você delega — são as que a próxima onda vai exigir
-
-Confira se o seu dado de trabalho continua legível: se o agente lesse hoje, ele entenderia?
-
-Aceite o que não dá para acompanhar — e registre o que você decidiu deixar passar, para não confundir renúncia com ignorância
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade? (na seção "O debate que ninguém sabe encerrar")*
+*Quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade? (na seção "O debate que ninguém sabe encerrar")*
 
-*Pergunta para você: Qual é a velocidade real da mudança quando alguém conta em vez de prometer? (na seção "A régua da mudança")*
+*Qual é a velocidade real da mudança quando alguém conta em vez de prometer? (na seção "A régua da mudança")*
 
-*Pergunta para você: O que os dados de 2026 mostram que permanece — e como aplicar o filtro à sua semana? (na seção "O filtro de permanência")*
+*O que os dados de 2026 mostram que permanece — e como aplicar o filtro à sua semana? (na seção "O filtro de permanência")*
 
 ---
 
@@ -2303,14 +1934,6 @@ Com agentes, a engenharia é a mesma, com uma agravante: o painel errado mostrav
 **Conexão com o capítulo:** permissão não é castigo — é o que separa a ferramenta que trabalha para você do risco que trabalha no seu nome.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Corretor do checklist:** cole as suas respostas ao modelo e peça a ele os itens que sustentam nota zero — com o que falta escrever, nomear ou testar em cada um.
-- **Caçador de prova:** peça ao modelo para verificar, em cada item que você marcou como feito, onde está a prova — documento, log ou registro — e sinalizar o que é só memória.
-- **Escritor de lista do "nunca":** peça ao modelo para redigir, a partir das suas tarefas, a lista do que o agente não pode sugerir, clicar, enviar ou comprar — no formato dos manuais.
-- **Limite crítico:** o modelo não conhece os seus sistemas, as suas permissões nem os seus segredos. Ele organiza o seu checklist; a prova continua sendo sua. Nota zero é nota zero, mesmo quando ele discorda.
-
 ---
 
 ## Na prática — a régua dos 24 pontos
@@ -2344,6 +1967,18 @@ Reaplique o checklist daqui a 30 dias. Se a pontuação não subiu, o agente nã
 ## O que vamos ver no próximo capítulo?
 
 Não há próximo capítulo: o volume termina aqui. O que vem depois é o glossário completo, com os 37 verbetes que o livro marcou ao longo da caminhada, e a página sobre o autor — com as referências verificadas de cada capítulo já no fim de cada um. Se você chegou até aqui, o livro pede uma coisa só: não use o checklist como decoração. Use como porta. E, quando a próxima onda bater — e vai bater —, lembre do filtro do Capítulo 11: o que permanece não é o nome do modelo, é o que você sabe explicar.
+
+---
+
+## Como este livro foi feito
+
+Este volume foi escrito por uma pessoa com uma máquina, e a máquina errou. Escrever isso no livro é a maneira mais honesta de fechar um livro cujo argumento é justamente a diferença entre a promessa e a prova.
+
+O processo, em dezembro de 2026: cada capítulo começou com um agente de pesquisa conferindo fontes primárias — transcrições, filings, documentação oficial, relatórios com amostra declarada —, e só depois veio a redação. Em seguida, dois auditores independentes leram o texto: um de fatos, um de forma. O de fatos devolveu, no Capítulo 8, a necessidade de separar três funcionalidades do Itaú que eu havia fundido; no Capítulo 10, a correção de um número — 40% de um estudo que, na versão publicada, é 32%; no Capítulo 11, uma citação atribuída a um relatório que não a contém. O de forma devolveu voz, ritmo e formato — e a ponte para os próximos volumes, que eu havia prometido e esquecido de escrever.
+
+Ao fim, trinta e quatro erros estavam catalogados, corrigidos e registrados — com a fonte, a data e a regra que impede a repetição. Esse registro é público, no repositório do livro, e é a parte de que mais me orgulho: não porque o livro tem erros, mas porque eles estão à vista.
+
+O que a máquina fez: pesquisa, conferência, contagem, varredura, paciência. O que ela não fez: escolher o caso, julgar a fonte, decidir o tom e responder pelo texto. A r?gua deste livro — quem configura, responde — vale para o agente que você vai ligar e valeu para o que me ajudou a escrevê-lo. A assinatura no fim é minha.
 
 ## Referências
 

@@ -18,8 +18,6 @@ A tese deste capítulo é simples e verificável em cada seção: nenhuma das tr
 
 ### Por que nenhum agente compensa uma base bagunçada?
 
-*Pergunta para você: pela seção, o que as pesquisas de 2025–2026 mostram sobre a qualidade de dados como obstáculo para agentes?*
-
 A pesquisa da Google Cloud com o MIT é a mais completa, mas não é a única. A BARC, com 408 respondentes, mostrou que a qualidade de dados saltou de 19% das menções como obstáculo em 2024 para 44% em 2025 — passando à frente de todos os outros problemas. O índice de prontidão para IA agêntica da Fivetran, com 400 profissionais, encontrou apenas 15% das organizações plenamente preparadas, enquanto 41% já rodam agentes em produção — a produção caminhando mais rápido que a prontidão. A Informatica, com 600 líderes de dados, registrou 43% apontando qualidade, completude e prontidão entre os maiores obstáculos — e 67% que não levaram metade dos pilotos à produção; a HFS Research, com 302 líderes, achou a mesma fenda em outra moeda: 64% das empresas na dianteira avaliam seus dados como prontos, contra 9% das retardatárias. A Alteryx, com 1.400 analistas, mediu o custo no bolso de quem trabalha: 10 horas e meia por semana em coleta e preparo, com quase metade citando qualidade como o maior desafio.
 
 Um número famoso merece correção antes de ser repetido. A tese de que cientistas de dados gastam 80% do tempo preparando dados vem de uma pesquisa CrowdFlower de 2016, com cerca de 80 pessoas — e o número é, na verdade, a soma de duas coisas diferentes (60% de limpeza e organização, 19% de coleta). Medições posteriores e maiores, da Anaconda, ficaram entre 38% e 45%, e a série foi descontinuada. A lição que sobrevive à correção é a que importa: o dado sempre foi o gargalo, e o agente apenas o tornou visível — porque agora ele lê o que está pronto e erra com o que está bagunçado, na frente de todo mundo.
@@ -31,8 +29,6 @@ Quem trabalha com dados sabe traduzir isso para o dia a dia. Um agente conectado
 ## As travas que já existem
 
 ### O que os manuais dos agentes oferecem de limite?
-
-*Pergunta para você: pela seção, que travas os manuais dos quatro agentes já oferecem — e por que tão poucos as usam?*
 
 A descoberta que este capítulo insiste em registrar é que as travas existem. Elas estão nos manuais, com nome, escopo e às vezes em página dedicada — e a maioria dos usuários nunca as abre. O manual do Claude Code, da Anthropic, é o mais explícito sobre a ordem de avaliação das permissões: três listas — permitir, perguntar, negar — avaliadas nesta ordem, e a primeira correspondência decide, independentemente de quão específica seja a regra; negar permanece em todos os modos, e serve justamente para arquivos com chaves de API e segredos. O Codex, da OpenAI, organiza modos nomeados — pedir aprovação, "aprove por mim", acesso total, personalizado — e três níveis de areia (protegido): somente leitura, escrita no espaço de trabalho e acesso total; e uma frase que deveria ser estampada em todo contrato: a revisão automática "é uma troca de revisor, não uma concessão de permissão" — trocar quem revisa não amplia o que a máquina pode fazer.
 
@@ -46,8 +42,6 @@ O padrão entre os quatro é idêntico e vale a pena dizer em voz alta: nenhum f
 
 ### Como desenhar permissões e validação de verdade?
 
-*Pergunta para você: pela seção, o que as agências de segurança e os órgãos de padrão recomendam para conter agentes?*
-
 A fronteira começa pelo privilégio mínimo, e as agências de segurança são mais diretas que qualquer fornecedor. O guia conjunto da CISA com a NSA e equivalentes de quatro países, publicado em abril de 2026, lista as áreas de risco — privilégio, desenho e configuração, comportamento, estrutura e responsabilidade — e recomenda credenciais just-in-time — que nascem na hora da tarefa e expiram no fim — para ações privilegiadas. Pede ainda a substituição de segredos estáticos de vida longa por credenciais efêmeras, com escopo dinâmico de privilégio por subtarefa e revogação imediata. E fecha com a regra que resume tudo: "nunca conceder acesso amplo ou irrestrito". O NIST, em outubro de 2026, foi ao ponto arquitetural: a lógica que decide o que o agente tenta fazer precisa estar separada dos sistemas que decidem o que ele pode fazer — porque "guardrails alone are insufficient": as travas de comportamento, sozinhas, não bastam. E o centro de excelência do NIST, em fevereiro de 2026, colocou a pergunta que nenhuma empresa respondeu ainda: como estabelecer privilégio mínimo para um agente cujas ações necessárias talvez não sejam totalmente previsíveis?
 
 Dois desenhos merecem virar rotina. O primeiro é o dos segredos: o Vault do Grok Bot guarda senhas e cartões como valores write-only — que o agente pode guardar mas não consegue ler: "o Bot não precisa lê-los"; a Meta guarda credenciais em armazenamento que o agente não consegue ler; o Claude Code nega a leitura dos arquivos de segredos. O segredo, portanto, não precisa estar escondido do usuário: precisa estar fora do alcance do modelo. O segundo é o da ISACA: todas as ações de ferramenta por trás de um ponto único de aplicação de política — um porteiro que aprova ou bloqueia cada ação antes que ela aconteça —, aprovação humana para ações de alto risco, registro de prompts, chamadas, decisões e aprovações com redação, e kill switches com capacidade de rollback: o botão de desligar que ainda sabe desfazer. A OWASP, no Top 10 de aplicações agênticas que publicou em dezembro de 2025, dá o nome do risco que sobra quando tudo isso falha: ASI09, a exploração da confiança entre humano e agente — explicações polidas e confiantes induzem operadores a aprovar ações prejudiciais. O agente não precisa mentir para enganar você: basta ser eloquente.
@@ -59,8 +53,6 @@ A regulação, por fim, começa a dar nome ao desenho. O Artigo 14 do AI Act eur
 ## A validação humana que funciona
 
 ### Como supervisionar sem virar carimbo?
-
-*Pergunta para você: pela seção, o que separa a supervisão que funciona do carimbo de aprovação?*
 
 O relatório final do Sandbox Regulatório em IA da ANPD — o ambiente controlado onde a agência testa regras com empresas antes de virarem norma —, publicado em novembro de 2026, tem a frase que encerraria qualquer discussão sobre aprovação decorativa: "a supervisão de inteligência artificial não pode se basear apenas em declarações de conformidade documental, exigindo testes empíricos rigorosos e o confronto entre o desenho tecnológico e o comportamento observado dos sistemas". Promessa não é controle — e o Capítulo 5 já tinha mostrado o dado que prova a frase: as pessoas aceitam 93% dos prompts de permissão, porque aprovar sem parar para ler custa menos que parar. O carimbo é o estado natural da supervisão mal desenhada; combatê-lo exige desenho, não boa vontade.
 
@@ -75,8 +67,6 @@ Em novembro do mesmo ano, uma resolução do MEC para o setor educacional defini
 ## O teste do alicerce
 
 ### Como saber se a sua base aguenta um agente?
-
-*Pergunta para você: pela seção, quais são as três perguntas que você deve responder antes de conectar qualquer agente?*
 
 O teste deste capítulo cabe em três perguntas, e nenhuma delas é sobre modelo. A primeira: o que o agente pode ler? A segunda: o que ele pode tocar? A terceira: quem confere o que ele fez — e com que periodicidade? Se você não consegue responder às três em cinco minutos, o alicerce não aguenta o agente — e o problema não é o agente.
 
@@ -97,39 +87,16 @@ Com agentes, a engenharia é a mesma, com uma agravante: o analista de 2017 pedi
 **Conexão com o capítulo:** permissão não é castigo — é a arquitetura que permite à máquina trabalhar sem colocar a empresa em risco.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Inventariante de privilégio:** descreva ao modelo o que o seu agente acessa hoje e peça a lista do que a tarefa não exige — a dívida de privilégio, em cinco itens.
-- **Caçador de segredos:** peça ao modelo para verificar, na sua descrição, onde segredos e credenciais poderiam cair no alcance do modelo — e como desenhá-los como write-only.
-- **Desenhista de fronteiras:** peça ao modelo para escrever, no formato dos manuais, as três listas do seu agente — sempre permitido, pede aprovação, proibido — usando a lista de ações que exigem limite.
-- **Limite crítico:** o modelo desenha a fronteira no vazio — ele não conhece seus sistemas, seus segredos nem suas permissões reais. Toda trava citada neste capítulo está em manual ou norma, com data, nas Referências. O modelo propõe; o manual aprova.
-
 ---
-
-## Na prática — o teste do alicerce
-
-**Checklist de ação:**
-
-Inventarie o que o seu agente pode ler hoje e compare com o que a tarefa exige
-
-Escreva as três listas — sempre permitido, pede aprovação, proibido — antes de conectar qualquer aplicativo
-
-Mova segredos e credenciais para fora do alcance do modelo (armazenamento write-only: o agente guarda, não lê)
-
-Conte, no registro de uma semana, quantas aprovações você deu sem ler — se passar de uma em cinco, redesenhe
-
-Faça duas semanas de teste seco em somente-leitura antes de qualquer permissão de tocar o mundo
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que as pesquisas de 2025–2026 mostram sobre qualidade de dados como obstáculo para agentes? (na seção "O dado que o agente lê")*
+*O que as pesquisas de 2025–2026 mostram sobre qualidade de dados como obstáculo para agentes? (na seção "O dado que o agente lê")*
 
-*Pergunta para você: Que travas os manuais dos quatro agentes já oferecem — e o que falta do lado do usuário? (na seção "As travas que já existem")*
+*Que travas os manuais dos quatro agentes já oferecem — e o que falta do lado do usuário? (na seção "As travas que já existem")*
 
-*Pergunta para você: O que separa a supervisão que funciona do carimbo de aprovação — e o que o Sandbox da ANPD exige? (na seção "A validação humana que funciona")*
+*O que separa a supervisão que funciona do carimbo de aprovação — e o que o Sandbox da ANPD exige? (na seção "A validação humana que funciona")*
 
 ---
 

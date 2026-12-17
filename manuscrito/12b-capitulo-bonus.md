@@ -101,14 +101,6 @@ Com agentes, a engenharia é a mesma, com uma agravante: o painel errado mostrav
 **Conexão com o capítulo:** permissão não é castigo — é o que separa a ferramenta que trabalha para você do risco que trabalha no seu nome.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Corretor do checklist:** cole as suas respostas ao modelo e peça a ele os itens que sustentam nota zero — com o que falta escrever, nomear ou testar em cada um.
-- **Caçador de prova:** peça ao modelo para verificar, em cada item que você marcou como feito, onde está a prova — documento, log ou registro — e sinalizar o que é só memória.
-- **Escritor de lista do "nunca":** peça ao modelo para redigir, a partir das suas tarefas, a lista do que o agente não pode sugerir, clicar, enviar ou comprar — no formato dos manuais.
-- **Limite crítico:** o modelo não conhece os seus sistemas, as suas permissões nem os seus segredos. Ele organiza o seu checklist; a prova continua sendo sua. Nota zero é nota zero, mesmo quando ele discorda.
-
 ---
 
 ## Na prática — a régua dos 24 pontos
@@ -142,6 +134,18 @@ Reaplique o checklist daqui a 30 dias. Se a pontuação não subiu, o agente nã
 ## O que vamos ver no próximo capítulo?
 
 Não há próximo capítulo: o volume termina aqui. O que vem depois é o glossário completo, com os 37 verbetes que o livro marcou ao longo da caminhada, e a página sobre o autor — com as referências verificadas de cada capítulo já no fim de cada um. Se você chegou até aqui, o livro pede uma coisa só: não use o checklist como decoração. Use como porta. E, quando a próxima onda bater — e vai bater —, lembre do filtro do Capítulo 11: o que permanece não é o nome do modelo, é o que você sabe explicar.
+
+---
+
+## Como este livro foi feito
+
+Este volume foi escrito por uma pessoa com uma máquina, e a máquina errou. Escrever isso no livro é a maneira mais honesta de fechar um livro cujo argumento é justamente a diferença entre a promessa e a prova.
+
+O processo, em dezembro de 2026: cada capítulo começou com um agente de pesquisa conferindo fontes primárias — transcrições, filings, documentação oficial, relatórios com amostra declarada —, e só depois veio a redação. Em seguida, dois auditores independentes leram o texto: um de fatos, um de forma. O de fatos devolveu, no Capítulo 8, a necessidade de separar três funcionalidades do Itaú que eu havia fundido; no Capítulo 10, a correção de um número — 40% de um estudo que, na versão publicada, é 32%; no Capítulo 11, uma citação atribuída a um relatório que não a contém. O de forma devolveu voz, ritmo e formato — e a ponte para os próximos volumes, que eu havia prometido e esquecido de escrever.
+
+Ao fim, trinta e quatro erros estavam catalogados, corrigidos e registrados — com a fonte, a data e a regra que impede a repetição. Esse registro é público, no repositório do livro, e é a parte de que mais me orgulho: não porque o livro tem erros, mas porque eles estão à vista.
+
+O que a máquina fez: pesquisa, conferência, contagem, varredura, paciência. O que ela não fez: escolher o caso, julgar a fonte, decidir o tom e responder pelo texto. A r?gua deste livro — quem configura, responde — vale para o agente que você vai ligar e valeu para o que me ajudou a escrevê-lo. A assinatura no fim é minha.
 
 ## Referências
 

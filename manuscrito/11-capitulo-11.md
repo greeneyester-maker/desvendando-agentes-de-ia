@@ -18,8 +18,6 @@ A propósito de contexto: este livro é o quarto de uma série que começou quan
 
 ### A AGI tem data — e qual é a definição de cada um?
 
-*Pergunta para você: pela seção, quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade?*
-
 Em junho de 2026, no podcast Big Technology, Geoffrey Hinton catalogou o campo: "quase todos os especialistas acreditam que vamos chegar à superinteligência; eles apenas diferem em quanto tempo". Na mesma entrevista, ele listou a dispersão — Hassabis pensava dez anos, LeCun muito mais, Amodei alguns anos, Musk talvez ano que vem — e resumiu: "há uma grande variedade de opiniões sobre quando virá, mas não muita discordância de que virá". A discordância é de data; a convergência é de direção. E é aí que o debate público costuma enganar: troca-se a incerteza do quando pela certeza do se.
 
 Vale ter as datas na mesa, todas marcadas como previsão. Musk, em Davos, em 22 de janeiro de 2026: mais inteligente que qualquer humano até o fim de 2026, no mais tardar 2027. Sam Altman, em entrevista à TIME publicada em 26 de agosto de 2026: a OpenAI estaria "ainda não" na AGI, mas teria, até o fim de 2026, um sistema interno que ele chamaria de AGI pela definição da própria empresa. Dario Amodei, no podcast de Dwarkesh Patel, em 13 de fevereiro de 2026: "um a dois anos, talvez um a três" — e, na mesma entrevista, 90% de certeza de que acontece em dez anos. Demis Hassabis, em perfil do Wall Street Journal Magazine publicado em 21 de outubro de 2026: "é em breve", lido pela reportagem como dois a três anos. Hinton, no mesmo podcast de junho: "provavelmente dentro de vinte anos". E Yann LeCun, na keynote da Dartmouth em 29 de outubro de 2026, o cético mais explícito: "não vamos chegar à IA de nível humano treinando em texto"; escalar LLMs até a AGI é, na palavra dele, "bobagem completa" — e, uma semana antes, em outra plateia: "não está na esquina; vai demorar".
@@ -34,8 +32,6 @@ O AI Futures Project, equipe pequena que atualiza as próprias previsões em pú
 
 ### O que os medidores dizem quando alguém conta em vez de prometer?
 
-*Pergunta para você: pela seção, qual é a velocidade real da mudança — e o que ela cobra de quem trabalha com dados?*
-
 A régua mais citada do setor vem da METR, a organização que mede há quanto tempo um agente completa uma tarefa até acertar metade das vezes — o horizonte de tarefa. No relatório de 20 de novembro de 2026, com três suítes de medição, o achado é seco: esse horizonte dobra a cada 3,6 meses, com intervalo de confiança de 2 a 5 meses. Traduzido: o que um agente entrega sozinho hoje em uma semana de trabalho, daqui a um ano será uma tarefa de duas semanas — o dobro do que se pode delegar. No mesmo relatório, porém, um detalhe importa mais que a curva: em tarefas verificáveis os modelos já empatam ou superam os humanos; em julgamento e pesquisa aberta, aparentam ficar atrás. Nenhuma avaliação escrita por agente foi boa o suficiente para a METR incluir no estudo.
 
 A segunda medida é o preço. A Epoch AI mediu, em setembro de 2026, o custo de um nível fixo de desempenho em cinco benchmarks — os testes padronizados com que se comparam modelos —: queda de 47% por trimestre, treze vezes mais barato por ano, mais rápido que qualquer tecnologia transformadora anterior. Some-se o custo de treino, que a mesma organização acompanha em cinco vezes por ano desde 2020, e a cadência de lançamentos — os rastreadores independentes, com critérios diferentes entre si, apontam um modelo novo a cada duas ou três semanas nos laboratórios de fronteira — os que fabricam os modelos mais capazes do momento —, e tem-se a fotografia do ritmo: em doze meses, a mesma tarefa ficou treze vezes mais barata de delegar, enquanto o fornecedor do mês passado já tinha substituto.
@@ -47,8 +43,6 @@ Há uma terceira medida, mais inquietante: a mudança começou a ser causada pel
 ## O dinheiro da corrida
 
 ### Quanto custa a onda — e quem paga a conta se ela quebrar?
-
-*Pergunta para você: pela seção, o que os números do investimento em IA dizem sobre a pressa do mercado?*
 
 Os relatórios trimestrais e anuais que as grandes empresas de tecnologia apresentam à SEC, a agência americana que regula o mercado de capitais, mostram Microsoft, Alphabet, Amazon, Meta e Oracle gastando 560 bilhões de dólares em propriedade e equipamento entre janeiro e setembro de 2026 — o dobro do mesmo período de 2025, e mais que os 411 bilhões de todo o ano anterior. Nos quatro trimestres encerrados, a conta chega a 691 bilhões. A ressalva precisa ser dita: o balanço reporta propriedade e equipamento como um todo, não uma linha chamada IA — são, majoritariamente, data centers, servidores e chips.
 
@@ -62,8 +56,6 @@ A ponta de risco aparece no fluxo de caixa. O Council on Foreign Relations regis
 
 ### O que estudar quando o nome do modelo muda a cada trimestre?
 
-*Pergunta para você: pela seção, o que os dados de 2026 mostram que permanece — e o que é só fotografia?*
-
 A resposta mais robusta vem do Fórum Econômico Mundial. O Future of Jobs Report 2027, publicado em 2 de dezembro de 2026, ouviu mais de 1.500 empregadores em 55 economias — 24 milhões de trabalhadores. Duas frases do relatório sustentam o filtro: 40% das habilidades essenciais dos trabalhadores mudarão até 2032 — e sete das dez principais habilidades essenciais são não-técnicas, entre elas pensamento analítico, criatividade, colaboração e liderança, com alfabetização em IA no topo da lista. A tecnologia que mais muda é a que mais exige o que não muda — e o número quase não se moveu em relação ao relatório anterior: em 2025, antes da onda agentic, a mesma medida era de 39% das habilidades essenciais [19]. O mesmo relatório equilibra o quadro com números: 217 milhões de empregos criados e 128 milhões deslocados até 2032 — líquido de 89 milhões —, com a IA criando cerca de 19 milhões e deslocando 18, efeito líquido próximo de zero. Não é uma onda que apaga o trabalho: é uma onda que redistribui — e a redistribuição, essa, cobra treinamento. O alerta social vem no mesmo relatório: de cada 100 trabalhadores, 64 precisarão de treinamento até 2032 — e 14 não o receberão.
 
 Do lado do trabalho com dados, a ponte para os livros anteriores é direta e atual. A pesquisa da Snowflake com o MIT Technology Review Insights, de 2026, com 400 executivos, mostra que 48% dos insights gerados por agentes levam a ações úteis — e que 55% dos executivos apontam a falta de contexto de negócio como a razão de os insights ficarem aquém. A mesma pesquisa registra que 60% veem a orquestração de times de agentes como papel do analista em dois anos. Ou seja: a fundação que os três volumes anteriores exigiram não foi superada pelos agentes — virou o gargalo. No Brasil, a pesquisa da SAP com a Oxford Economics confirma o mesmo pela outra ponta: 75% das organizações citam qualidade ou disponibilidade de dados como fator que impede maior retorno, e apenas 3% se dizem totalmente preparadas para escalar agentes.
@@ -75,8 +67,6 @@ O Brasil, aliás, é um caso de contraste. A régua oficial vem do Cetic.br: o u
 ## O que sobra para você
 
 ### Qual é o filtro que separa o que estudar do que esquecer?
-
-*Pergunta para você: pela seção, como aplicar o filtro de permanência à sua própria semana de trabalho?*
 
 O filtro cabe numa frase: estude estrutura, não fotografia. A fotografia é o nome do modelo do mês, o preço por token, o benchmark da semana, o laboratório que lidera. A estrutura é o que os dados de 2026 mostram como permanente: a qualidade e a disponibilidade do dado — o inibidor número um de retorno, pesquisa atrás de pesquisa —, o julgamento em tarefas difíceis de verificar, onde os modelos ainda ficam atrás dos humanos, o contexto de negócio, que transforma insight em ação, e a capacidade de reaprender, porque 40% das suas habilidades essenciais mudarão em cinco anos.
 
@@ -97,39 +87,16 @@ O que não mudou, em nenhuma das três, foi a pergunta que sustenta o trabalho: 
 **Conexão com o capítulo:** quando tudo muda toda semana, o que permanece é o que você souber explicar — e é isso que a próxima onda não vai tirar de você.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Tradutor de previsão:** dê ao modelo uma das previsões datadas deste capítulo e peça a ele escrever o que muda na sua semana se ela estiver certa — e o que muda se estiver errada.
-- **Separador de pilhas:** descreva cinco notícias de agentes que você leu neste mês e peça ao modelo para separá-las em "mudou de nome" e "mudou de natureza", com justificativa.
-- **Desenhista de filtro:** peça ao modelo para montar, com base nas suas tarefas, um plano de estudo de seis meses que privilegie estrutura (dado, julgamento, contexto) em vez de fotografia (modelo, preço, benchmark).
-- **Limite crítico:** o modelo não sabe o que foi publicado depois do seu treinamento e não consegue confirmar data de declaração — toda data deste capítulo está com fonte e data nas Referências. Ele organiza o seu filtro; a fonte primária continua sendo a sua obrigação.
-
 ---
-
-## Na prática — o filtro de permanência
-
-**Checklist de ação:**
-
-Separe as notícias da sua semana em duas caixas: mudou de nome ou mudou de natureza
-
-Escolha um item da caixa "natureza" para estudar a fundo, com fonte primária — e deixe os outros para depois
-
-Liste as três habilidades suas que mais aparecem nas tarefas que você delega — são as que a próxima onda vai exigir
-
-Confira se o seu dado de trabalho continua legível: se o agente lesse hoje, ele entenderia?
-
-Aceite o que não dá para acompanhar — e registre o que você decidiu deixar passar, para não confundir renúncia com ignorância
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade? (na seção "O debate que ninguém sabe encerrar")*
+*Quem são os donos das previsões mais citadas de 2026 — e em que eles discordam de verdade? (na seção "O debate que ninguém sabe encerrar")*
 
-*Pergunta para você: Qual é a velocidade real da mudança quando alguém conta em vez de prometer? (na seção "A régua da mudança")*
+*Qual é a velocidade real da mudança quando alguém conta em vez de prometer? (na seção "A régua da mudança")*
 
-*Pergunta para você: O que os dados de 2026 mostram que permanece — e como aplicar o filtro à sua semana? (na seção "O filtro de permanência")*
+*O que os dados de 2026 mostram que permanece — e como aplicar o filtro à sua semana? (na seção "O filtro de permanência")*
 
 ---
 

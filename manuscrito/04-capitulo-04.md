@@ -18,8 +18,6 @@ Este capítulo lê as quatro promessas como um diretor de empresa leria uma apre
 
 ### O que a Anthropic promete — e o que ela se recusa a fazer?
 
-*Pergunta para você: pela seção, qual é a aposta da Anthropic — e que frase de Amodei resume o travo de confiança dela?*
-
 A aposta da Anthropic é a mais contraintuitiva do mercado: vender controle. O Claude Duet foi apresentado, em 21 de outubro de 2026, como "um novo app onde o Claude trabalha como um agente proativo" — anúncio oficial da Anthropic —, "para profissionais e pequenos empresários", na cobertura da The Verge no dia. Nada de bilhões de usuários, nada de graça: plano pago, empresa, trabalho. A arquitetura do produto inteira foi construída em torno de uma ideia — a de que o agente só age com licença, e que algumas coisas ele se recusa a fazer mesmo com a sua aprovação (a lista do Capítulo 3, encurtada: títulos, dinheiro, conta alheia). Um classificador automático, separado do modelo, avalia se a ação corresponde à sua intenção antes de ela acontecer.
 
 A frase que resume a aposta não é do anúncio: é de Dario Amodei, o CEO, na prévia de uma entrevista ao 60 Minutes divulgada em 12 de dezembro de 2026. Perguntado sobre os limites do que a empresa ensina ao Claude, ele respondeu: "eu não acho que devêssemos treinar o Claude para tirar a agência das pessoas ou dizer a elas o que fazer. No fim do dia, as escolhas são suas." Traduzido para o escritório: o produto não substitui o seu julgamento — ele preserva a sua agência. É uma aposta de confiança, e ela tem preço: a Anthropic admite, no próprio lançamento, que o Duet é uma versão inicial, que "ainda pode mal interpretar uma thread ou calibrar mal o que é urgente", e que não é "tão forte" em recados pessoais como reservar passagens.
@@ -31,8 +29,6 @@ Quem paga a conta também está documentado. Segundo leituras do prospecto da em
 ## OpenAI: o agente que tem um ecossistema
 
 ### O que a OpenAI promete — e como ela cobra?
-
-*Pergunta para você: pela seção, qual é a aposta da OpenAI — e o que o wallet muda nessa história?*
 
 A aposta da OpenAI é o ecossistema. O dot não é um agente: é um agente com tomadas. No lançamento, em 29 de setembro de 2026, os dots conectavam-se a "mais de 4 mil aplicativos" pela plataforma de plugins; em 2 de dezembro, o diretório passava de 10 mil. Preço da tomada? Zero na instalação — o dinheiro está em outro lugar. O ChatGPT Wallet, lançado em 13 de novembro de 2026, permite que o dot pague com um token de pagamento — um substituto do número do seu cartão, com número, código de segurança e validade próprios — com verificação de segurança em cada compra; segundo a CNBC, a OpenAI não ficou com fatia das transações no lançamento. É a jogada clássica de plataforma: construir a praça, cobrar o aluguel depois.
 
@@ -46,8 +42,6 @@ A Reuters, no dia do lançamento, enquadrou a disputa pelo que ela é: uma corri
 
 ### O que a Meta promete — e quem paga a conta?
 
-*Pergunta para você: pela seção, qual é a aposta da Meta — e de onde vem o dinheiro se o produto é grátis?*
-
 A aposta da Meta é a escala, e o dinheiro vem de quem você não vê. No keynote da Connect, em 23 de setembro de 2026, Mark Zuckerberg foi literal, segundo transcrições replicadas por mais de um veículo: "acreditamos que a Muse vai fazer dinheiro para você... estamos por trás disso tornando a Muse grátis para um número enorme de tokens, com a expectativa de que, com o tempo, lucremos com uma pequena taxa sobre transações." A lógica é honesta e antiga: o usuário não é o cliente, é o produto — e o cliente são os negócios que pagam a taxa quando o agente fecha a compra. A chamada de resultados do terceiro trimestre confirmou a direção: mais de 10 milhões de setups, compras como uso mais comum, e a Meta construindo as ferramentas de comércio para receber dos negócios, não das pessoas.
 
 A promessa ao usuário é a maior de todas: "superinteligência pessoal agora ao alcance", no dizer de Zuckerberg na mesma Connect, com a Muse como "peça central da visão do que estamos construindo", e "entregar a superinteligência pessoal" agora "ao alcance" — transcrição do keynote. O executivo que toca o produto, Alexandr Wang, já tinha defendido a camada grátis como aposta para conquistar usuário, à Axios: "para a grande maioria dos usuários, eles devem conseguir fazer o que precisam dentro do plano gratuito." E foi além: em 22 de novembro de 2026, Wang postou um ensaio — reportado pela Fortune no dia seguinte — dizendo que "a superinteligência está chegando" e que os modelos serão "inteligentes o suficiente para automatizar toda a pesquisa de IA". A promessa da Meta, na boca do seu número dois, já tinha data de validade técnica: o futuro. A arquitetura segue a mesma lógica: máquina virtual segura dedicada por pessoa, grafo social como contexto, e o Sentinel — a autoridade de permissão separada do Capítulo 3 — como travo de confiança.
@@ -60,8 +54,6 @@ Quem faz a conta vê o outro lado. Segundo análise da MoffettNathanson reportad
 
 ### O que a SpaceX Super Intelligence promete — e o que a economia cobra?
 
-*Pergunta para você: pela seção, qual é a aposta da SpaceX Super Intelligence — e por que o custo é o calcanhar dela?*
-
 A aposta da empresa de Elon Musk é a força de trabalho. O Grok Bot não foi vendido como assistente, mas como colega: "contrate o Grok Bot como colega e dê a ele as suas tarefas mais difíceis", escreveu Musk no X em 11 de novembro de 2026, no dia da versão 1.0 — post relatado por veículos especializados. A arquitetura inteira foi desenhada para sustentar a metáfora: os Bots conversam entre si e entregam o trabalho pronto — um puxa os números da semana, outro redige a campanha, um terceiro revisa — e dividem um computador na nuvem, com o qual assinam sites usando as suas credenciais. A Bloomberg estampou, no dia do lançamento em beta (11 de agosto de 2026), uma manchete que resume a aposta: "SpaceXAI unveils Grok Bot to work like a team of AI agents" — software projetado para agir como um time de agentes de IA.
 
 Quem paga é a assinatura. O Grok Bot está incluído nos planos do X — Premium a US$ 30, Super a US$ 100, Ultra a US$ 200 —, e o uso sai do pool semanal compartilhado com os outros produtos da casa. É a receita mais previsível das quatro — e também a mais exposta, porque custa caro servir agente o dia inteiro. A prova veio do próprio fundador: em 1º de novembro de 2026, respondendo a reclamações de assinantes sobre limites de uso já apertados, Musk escreveu no X que "o custo de servir o Grok Bot era insustentável perto da receita" — a frase era a explicação do aperto, não a causa de um aperto posterior. É a frase mais honesta do mercado de agentes em 2026, dita pelo homem que mais prometeu: a economia do produto ainda não fechou.
@@ -73,8 +65,6 @@ A letra miúda da promessa de "colega" tem nome e sobrenome: o computador é com
 ## O que as quatro promessas têm em comum
 
 ### O que toda promessa de fundador esconde — e o que sobra quando a compara?
-
-*Pergunta para você: pela seção, o que as quatro apostas revelam quando lidas juntas — e qual régua sobra para o leitor?*
 
 A WIRED, no dia do anúncio dos dots, resumiu a disputa em um título: os agentes da OpenAI são "a resposta à Muse". Lidas juntas, as quatro promessas desenham o mercado com mais clareza que qualquer relatório. A Anthropic vende trabalho profissional com supervisão, para a empresa, com receita cobrada pelo uso. A OpenAI vende ecossistema e comodidade, para o consumidor de plano pago, com a praça de plugins como vantagem difícil de copiar. A Meta vende escala e comércio, para o usuário de graça, com os negócios pagando a taxa. A SpaceX Super Intelligence vende força de trabalho digital, para o assinante, com a economia de custo como calcanhar. Nenhuma delas mente sobre o que o produto faz. Todas elas escolhem, com cuidado de roteirista, o que enfatizar.
 
@@ -95,39 +85,16 @@ A lição que aprendi nessas salas é a que aplico aos agentes: a visão do fund
 **Conexão com o capítulo:** as quatro apostas são quatro modelos de receita. Saber quem paga a conta é o primeiro passo para saber o que o produto vai fazer com você.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Tradutor de tese:** cole o anúncio de um agente e peça ao modelo para extrair as três respostas — que problema captura, quem paga, o que trava. Ele devolve o esqueleto em minutos; você confere no manual.
-- **Caçador de contraponto:** peça ao modelo para listar as declarações públicas do próprio fundador sobre os limites do produto, com data e veículo. É o antídoto contra a leitura publicitária.
-- **Comparador de apostas:** peça ao modelo para colocar os quatro agentes lado a lado nas mesmas três perguntas, usando apenas os documentos oficiais. A tabela que ele devolve é mapa, não veredicto.
-- **Limite crítico:** o modelo conhece as frases dos fundadores — mas não as datas, e muitas vezes nem a autoria. Ele alucina fonte com a mesma naturalidade com que alucina conteúdo — a citação bonita vem sem data, sem veículo, com a mesma confiança da certa. Toda frase de líder neste capítulo tem veículo e data nas Referências. A máquina propõe; a fonte aprova.
-
 ---
-
-## Na prática — lendo a próxima promessa
-
-**Checklist de ação:**
-
-Escolha um agente qualquer e responda por escrito: que problema ele captura? quem paga a conta? o que me trava?
-
-Encontre uma declaração pública do fundador (ou do manual) admitindo um limite do produto — e guarde o link, com data e veículo
-
-Compare a promessa de marketing com a letra miúda dos planos: o que custa, o que consome, o que expira
-
-Escreva em uma frase qual das quatro apostas (profissional, ecossistema, escala grátis, força de trabalho) serve ao seu trabalho
-
-Marque uma data daqui a seis meses para reler este capítulo e conferir qual aposta envelheceu melhor
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Qual é a aposta de cada um dos quatro fundadores — e que frase oficial resume o travo de confiança de cada um? (na seção "Anthropic: o agente que pede licença")*
+*Qual é a aposta de cada um dos quatro fundadores — e que frase oficial resume o travo de confiança de cada um? (na seção "Anthropic: o agente que pede licença")*
 
-*Pergunta para você: De onde vem o dinheiro da Muse se o produto é grátis — e qual é o contraponto dos analistas? (na seção "Meta: o agente que é de graça")*
+*De onde vem o dinheiro da Muse se o produto é grátis — e qual é o contraponto dos analistas? (na seção "Meta: o agente que é de graça")*
 
-*Pergunta para você: Quais são as três perguntas da régua final — problema, quem paga, o que trava? (na seção "O que as quatro promessas têm em comum")*
+*Quais são as três perguntas da régua final — problema, quem paga, o que trava? (na seção "O que as quatro promessas têm em comum")*
 
 ---
 

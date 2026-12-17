@@ -18,8 +18,6 @@ A tese deste capítulo é simples e verificável em cada caso: o lucro de verdad
 
 ### Que fatia do mercado gera valor de verdade?
 
-*Pergunta para você: pela seção, qual é o tamanho real da parcela que lucra — e por que os números de consultoria merecem leitura cuidadosa?*
-
 A primeira coisa a dizer sobre a parcela é o tamanho, e a segunda é a fonte. A pesquisa da BCG com mil executivos, divulgada em outubro de 2024, mostrou que só 26% das empresas tinham as capacidades para escalar valor com IA, sendo 4% na dianteira — e a mesma consultoria, um ano depois, com 1.250 executivos, registrou 5% na dianteira gerando valor em escala (com a categoria seguinte agora em 35%), e 60% sem valor material algum. A Gartner, pela mesma época, projetou o cancelamento de 40% dos projetos agênticos até 2027 e estimou que apenas cerca de 130 dos milhares de fornecedores "agênticos" são reais. A RAND, por fim, registrou que mais de 80% dos projetos de IA fracassam — número que a própria organização atribui a "algumas estimativas", não à sua pesquisa com 65 entrevistas. A régua, portanto, precisa de cuidado: são números de consultoria e estimativas citadas, não censo.
 
 Vale dizer de onde vem cada número, porque a régua muda de tamanho conforme quem a segura. A BCG é consultoria e vende transformação; a Gartner é analista e vende previsão; a RAND fez o trabalho mais modesto e mais honesto — 65 entrevistas, sem amostra probabilística — e é a única que atribui a famosa estatística de 80% de fracasso a "algumas estimativas", não a si mesma. Nenhuma das três é censo. O que as três têm em comum é a direção: um funil largo na entrada, um gargalo estreito na saída. A proporção honesta, somando as fontes, é a de um funil largo e um gargalo estreito: quase todo mundo experimenta, uma minoria integra, uma fração diminuta mede. E a fração que mede é a única que sabe dizer, em número, o que o agente trouxe. A pequena parcela deste capítulo vive nessa fração — e a definição que a separa não é o orçamento, é o método. Quem mede, passa; quem não mede, cancela. É a diferença entre estratégia e hype: o mercado fala mais do que mede. O Capítulo 5 já tinha mostrado o outro lado do funil — a grande massa confundindo movimento com produtividade —; este capítulo mostra o que faz a minoria que não confunde.
@@ -29,8 +27,6 @@ Vale dizer de onde vem cada número, porque a régua muda de tamanho conforme qu
 ## O método: agentes menores, gente no meio
 
 ### O que os especialistas fazem diferente?
-
-*Pergunta para você: pela seção, o que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam?*
 
 A primeira surpresa do método é o tamanho. O estudo de Berkeley, IBM e Stanford — com 306 questionários de praticantes, 86 deles com agentes em produção ou piloto, e 20 casos entrevistados — mostra um retrato quase oposto ao anúncio: 68% dos agentes em produção executam no máximo 10 passos antes de exigir intervenção humana; 70% usam modelos de prateleira sem ajuste de pesos (sem fine-tuning, no jargão); 79% dependem de construção manual de instruções (prompt); 85% dos 20 casos entrevistados (17 de 20) optaram por implementação própria em vez de frameworks de terceiros — na pesquisa, 61% declararam usar algum framework; e 92,5% dos agentes implantados servem a usuários humanos — 52% funcionários internos e 40% clientes externos. A motivação número um, declarada por 73%, é produtividade — não autonomia.
 
@@ -44,8 +40,6 @@ O padrão que se repete é claro. Antes do modelo, software. Antes da autonomia,
 
 ### Como se mede o lucro de verdade?
 
-*Pergunta para você: pela seção, o que separa os casos com retorno medido dos casos com retorno anunciado?*
-
 O caso que melhor ensina o método é o do DBS, o banco de Cingapura. A CFO da instituição, Chng Sok Hui, explicou, em conferência de avaliação de negócios (IVAS–IVSC Business Valuation Conference) em agosto de 2025, que o banco criou, para cada caso de uso de IA, um grupo de controle que não usou a tecnologia e comparou os resultados — método A/B — um grupo usa a tecnologia, outro não, e se compara os dois — aplicado a IA. O número que saiu dali: 750 milhões de dólares de Cingapura de valor econômico em 2024, mais do que o dobro do ano anterior, com mais de 1,3 milhão de horas de trabalho manual eliminadas e uma checagem que vale o capítulo: a revisão de pedidos de mudança por IA passou de 5% para 100%, e os incidentes causados por mudanças caíram 81%. O Relatório Anual de 2024 indica os números e a Euromoney os reproduz — que, vale a ressalva, são da própria empresa, sem auditoria externa, mas com método público.
 
 Os outros casos medidos seguem o mesmo formato — e começam pelo mesmo lugar: dentro. A revista que descreveu a operadora europeia é a mesma que concluiu, no próprio título, que os agentes "não estão prontos para trabalho voltado ao consumidor" — e recomenda acertar os processos internos primeiro. A revista Harvard Business Review descreveu, em novembro de 2025, uma operadora europeia de telecomunicações que usou agentes em processos internos e cortou 60% do tempo de resolução, com mais de um milhão de euros de economia recorrente por ano. O Financial Times publicou, em maio de 2025, a compilação de Pascal Bornet com 167 empresas de vários setores que têm agentes em produção: ganhos de tempo de 12 a 30% no atendimento, de 30 a 90% em operações internas e aumento de 9 a 21% na receita de vendas e marketing. Um experimento acadêmico randomizado em larga escala — milhões de usuários e produtos numa plataforma de varejo — mostrou que o efeito varia de zero a 16,3% de aumento de vendas, dependendo do encaixe com a prática da empresa. No Brasil, o Itaú informou, em 2025, 300 mil horas de trabalho economizadas com mais de 200 agentes, uma queda de 98% nos incidentes de alto impacto e um detalhe de desenho que resume o capítulo: o agente conversacional opera em "modo protegido", com aprovação final do cliente e limite de valor — acima do qual o próprio cliente confirma por biometria. O Grupo Boticário, por sua vez, mediu um aumento de 46% na conversão de vendas no primeiro mês de uma assistente integrada às APIs do e-commerce. No caso do Itaú, vale separar duas coisas que a imprensa às vezes confunde: as 300 mil horas referem-se à readequação do CNPJ alfanumérico, um caso específico; o agente conversacional de Pix via WhatsApp tem aprovação final do cliente e limite de R$ 200, acima do qual o próprio cliente confirma por biometria no aplicativo — não um humano do banco; e o "modo protegido" é outra faca da mesma régua: só redes Wi-Fi confiáveis, com biometria fora delas.
@@ -58,8 +52,6 @@ A consultoria Oliver Wyman, analisando casos de agentes digitais em telecomunica
 
 ### Por que nenhum agente compensa uma base fraca?
 
-*Pergunta para você: pela seção, o que os casos de sucesso revelam sobre dados, integração e processo — e o que isso antecipa para o Capítulo 9?*
-
 O método da pequena parcela tem um alicerce, e ele não é técnico no sentido de ferramenta: é de processo. A pesquisa do Google Cloud com 3.466 líderes seniores, publicada em setembro de 2025 — de fornecedor, vale dizer —, é direta sobre onde os projetos travam: "os maiores obstáculos para a maioria das organizações estão nas fundações de segurança de dados e integração de sistemas". A Gartner, no mesmo tom, observa que integrar agentes a sistemas legados é complexo e que, em muitos casos, "repensar os fluxos de trabalho com IA agêntica desde o início é o caminho ideal". E a BCG documenta o caso que fecha o argumento: a empresa de tecnologia que reduziu o tempo de atendimento em 50% não comprou um agente — redesenhou o fluxo e montou um motor de IA sobre mais de 2.000 documentos de suporte e mais de 10.000 casos.
 
 A revista MIT Sloan Management Review deu o nome da estrutura que separa quem escala de quem para: a "espinha de IA". Em 23 grandes organizações acompanhadas, apenas duas escalaram IA generativa como capacidade estratégica — e as duas tinham criado uma estrutura central com donos de tecnologia, donos de negócio e, peça que falta em quase toda empresa, "donos de conhecimento": pessoas responsáveis por curar a verdade do processo (ground truth), que descobriram, numa empresa de codificação médica, que os rótulos do treinamento eram inconsistentes. O detalhe que melhor resume o método: num banco, funcionários eram pagos para classificar respostas de um a cinco e registrar as edições. Alguém, com nome, respondia pelo que a máquina aprendia.
@@ -71,8 +63,6 @@ A integração, quando funciona, tem caso documentado: a Vodafone construiu o as
 ## Quem lidera: o perfil da parcela
 
 ### Quem é o especialista que faz isso acontecer?
-
-*Pergunta para você: pela seção, qual é o perfil de quem lidera as implementações que dão lucro — e o que o caso da Liberty Mutual ensina?*
 
 O perfil tem um fundador técnico e um tradutor de processo — a Andreessen Horowitz observa que as empresas nativas de IA são lideradas por fundadores técnicos que contratam contexto o mais cedo possível. O estudo americano mostra que os praticantes que constroem os agentes em produção são, dominantemente, engenheiros de software e de machine learning. Mas o MIT Sloan completa o retrato com a frase que explica a parcela: quem lidera bem é quem tem "o modelo mental correto de como a IA funciona por dentro" — e, sobretudo, quem trata o papel como gerência: "você vai se tornar gerente de agentes, não de pessoas; precisa dar a eles novo treinamento, nova descrição de cargo." A gestão, portanto, é de gente que supervisiona máquina — e de máquina que precisa de escopo.
 
@@ -93,39 +83,16 @@ O que mudou, três ondas depois, é a velocidade do agente — que erra e acerta
 **Conexão com o capítulo:** o método da pequena parcela é o mesmo que sempre funcionou em negócio — escopo, medição e dono — aplicado a uma ferramenta que erra mais rápido.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Desenhista de grupo de controle:** peça ao modelo para desenhar, para uma tarefa sua, o experimento A/B que separaria o valor real do movimento — variável, período, métrica e critério de parada.
-- **Auditor de avaliações:** descreva um caso de uso de agente e peça ao modelo para escrever as cinco avaliações que você deveria rodar antes de escalar — e o que faria você abortar.
-- **Economista de tarefa:** peça ao modelo para estimar o custo de inferência — o gasto de rodar o LLM — de uma tarefa sua, com número de passos e tokens — é o orçamento que o fornecedor não entrega.
-- **Limite crítico:** o modelo não tem acesso ao seu grupo de controle, ao seu custo real nem à sua fila de trabalho — ele desenha o experimento no vazio e entrega número bonito sem lastro. Toda medição deste capítulo tem veículo, data e amostra nas Referências. O modelo propõe; o dado confirma.
-
 ---
-
-## Na prática — montando o seu método
-
-**Checklist de ação:**
-
-Escolha uma tarefa e desenhe o grupo de controle: o que você mede, por quanto tempo e o que faria você abortar
-
-Conte os passos que o seu agente dá antes de encontrar você — se forem mais de dez, redesenhe para menos
-
-Escreva as cinco avaliações que você rodaria antes de escalar o caso — e os erros que provocariam o aborto
-
-Nomeie o dono do conhecimento: quem responde pelo que a máquina aprendeu sobre o seu processo
-
-Comece interno: primeiro o colega que pode corrigir, depois o cliente que não perdoa
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o tamanho real da parcela que gera valor — e por que os números de consultoria exigem ressalva? (na seção "O tamanho da parcela")*
+*Qual é o tamanho real da parcela que gera valor — e por que os números de consultoria exigem ressalva? (na seção "O tamanho da parcela")*
 
-*Pergunta para você: O que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam? (na seção "O método: agentes menores, gente no meio")*
+*O que o estudo com 306 praticantes revela sobre o desenho dos agentes que funcionam? (na seção "O método: agentes menores, gente no meio")*
 
-*Pergunta para você: O que separa os casos com retorno medido (DBS, Itaú, Boticário) dos casos com retorno anunciado? (na seção "O dinheiro medido: os casos que mostram o caminho")*
+*O que separa os casos com retorno medido (DBS, Itaú, Boticário) dos casos com retorno anunciado? (na seção "O dinheiro medido: os casos que mostram o caminho")*
 
 ---
 

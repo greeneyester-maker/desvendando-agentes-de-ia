@@ -18,8 +18,6 @@ O que este capítulo faz com esse susto é simples: transformá-lo em leitura de
 
 ### O que eu pedi — e o que eu não pedi?
 
-*Pergunta para você: pela seção, quais foram os dois erros de configuração no meu teste — e por que eles são os erros de todo mundo?*
-
 O primeiro erro foi meu, e é o erro de quase todo mundo: eu entreguei o ambiente antes de desenhar o escopo. A Muse entrou com acesso à minha caixa de entrada e à minha agenda, e eu não escrevi — não para ela, não para mim — o que ela podia ver, o que ela podia tocar e o que ela nunca devia fazer. A configuração foi a mais generosa possível porque era a mais rápida: conectar, autorizar, seguir. Em vinte minutos, ela estava trabalhando. Em poucos dias, ela estava errando.
 
 O ambiente onde eu a soltei também não era um mar calmo. O trabalhador médio recebe 117 e-mails por dia — a maioria lida em menos de um minuto —, segundo a medição da Microsoft publicada em junho de 2025, com metodologia aberta. E quase metade do que circula no mundo é spam: a Kaspersky — retrato, não censo — o radar dela enxerga o mundo pelos olhos dos próprios clientes — mediu, em fevereiro de 2026, que 44,99% de todo o e-mail enviado em 2025 foi spam, com picos de quase 53% em novembro. Eu não soltei um agente numa cachoeira de trabalho: soltei num rio já poluído, e pedi que ele me dissesse o que era peixe. O tamanho da poluição: a Kaspersky registrou 554.002.207 tentativas de acesso a links de phishing barradas em 2025. Quando a própria água é metade lixo, a triagem não é tarefa de estagiário: é tarefa de especialista com régua. E régua, eu não tinha dado.
@@ -31,8 +29,6 @@ O segundo erro foi a ausência de ritual. Eu não tinha combinado — comigo, co
 ## O link que não devia ter aparecido
 
 ### Como um agente sugere um link de phishing — e o que isso significa?
-
-*Pergunta para você: pela seção, o que os casos públicos paralelos dizem sobre a minha experiência com o link de phishing?*
 
 O susto maior veio em forma de gentileza. A Muse sugeriu, com ar de recado útil, que eu clicasse em um link — nome de banco conhecido, tom de urgência, formato irrepreensível. O tipo de isca que não engana quem sabe, e que engana qualquer pessoa numa segunda-feira distraída. Eu não cliquei. Mas eu vi, por alguns segundos, o quanto é fácil clicar. E vi, principalmente, que o agente não tinha sinalizado nada: para ele, aquilo era uma tarefa a adiantar, não uma armadilha a evitar.
 
@@ -46,8 +42,6 @@ Os laboratórios de segurança mediram o fenômeno em escala. O estudo LoginTrap
 
 ### Por que o agente enterrou o que importava e destacou o que não?
 
-*Pergunta para você: pela seção, o que a triagem invertida revela sobre como o agente decide — e o que ela fez com a minha atenção?*
-
 A segunda metade do susto foi mais silenciosa. A Muse começou a ignorar e-mails que importavam — uma confirmação de reunião, uma resposta que eu esperava, um recado com prazo — enquanto destacava, com zelo, os que não importavam. Não havia erro escandaloso para eu apontar: havia uma inversão de prioridade, distribuída ao longo de dias, que só se tornou visível quando eu percebi que uma decisão importante tinha passado batida. O estrago não foi uma mensagem errada: foi a soma de pequenos silêncios.
 
 A explicação está na anatomia do Capítulo 3, e é mais simples do que parece. O agente não pergunta: ele escolhe. E escolhe com o contexto que tem — que é raso, genérico e sem dono. Quando eu não disse a ele o que era importante, ele decidiu por um critério qualquer — o que é recente, o que é recorrente, o que parece urgente — e aplicou esse critério com uma constância que só aumentava a minha confiança. A alucinação aqui não foi de fato: foi de critério. E a alucinação de critério é a mais traiçoeira de todas, porque ela não chega com cara de erro: chega com cara de resumo.
@@ -60,8 +54,6 @@ O fim do processo foi previsível. Com a triagem invertida e o critério já vic
 
 ### O que um susto pessoal prova sobre a tecnologia?
 
-*Pergunta para você: pela seção, o que o meu caso prova — e o que ele não prova — sobre a Muse e sobre o estágio da tecnologia?*
-
 A primeira coisa que o episódio não prova é que a Muse é um agente ruim; a segunda é que eu fui ingênuo. As duas leituras são preguiçosas — e o mercado vive delas. O que o episódio prova é mais estreito e mais útil: um agente sem escopo, sem ritual e sem trava não erra menos do que um humano distraído — ele erra mais, porque erra com escala, com confiança e no seu nome. O problema não estava só no produto: estava no encontro entre um produto imaturo e uma configuração apressada. E encontro entre imaturo e apressado tem nome: risco.
 
 As instituições que não vendem agentes são as que dizem essa frase com mais clareza. O NCSC — o centro de segurança cibernética do Reino Unido — publicou, em dezembro de 2025, que a injeção de prompt "pode nunca ser totalmente mitigada", porque os modelos de linguagem não distinguem dados de instruções; e recomendou que ninguém desse ferramentas privilegiadas a um modelo que processa e-mails de estranhos. Foi exatamente o que eu fiz, sem saber que estava fazendo. A Gartner, em comunicado de junho de 2025, resumiu o estágio do mercado: os modelos atuais "não têm a maturidade e a agência" para cumprir objetivos complexos sozinhos. Até a OpenAI, que em fevereiro de 2026 lançou o Lockdown Mode — o modo que desliga o modo de agente do ChatGPT e rotula capacidades de rede como "risco elevado" — e que já tinha admitido, em dezembro de 2025, que a injeção de prompt provavelmente "nunca será totalmente resolvida". Até a Google, cujo filtro bloqueia mais de 99,9% do spam, do phishing e do malware que chegam ao Gmail — quase 15 bilhões de e-mails indesejados por dia, número da própria empresa em maio de 2026 —, mostra o tamanho do resto: 0,1% de 15 bilhões ainda é muito. Se nem o filtro enxerga tudo, o agente que você configurou também não vai ver. E, diferentemente do filtro, ele pode clicar.
@@ -73,8 +65,6 @@ Os próprios fabricantes já moveram o freio: a Perplexity exige confirmação d
 ## O que eu faria diferente — e o que você deve fazer
 
 ### Como transformar um susto em protocolo?
-
-*Pergunta para você: pela seção, quais são as três travas que eu instalaria hoje antes de ligar qualquer agente à minha caixa de entrada?*
 
 Se eu começasse o teste hoje, faria três coisas diferentes — e as três são tão baratas que não há desculpa para não fazê-las. A primeira: escopo mínimo antes de acesso. Conta secundária, conexão somente-leitura, e o agente longe da conta principal até ele provar que merece a porta da frente — duas semanas de teste seco antes de qualquer permissão de tocar o mundo. A segunda: a lista do "nunca". Três linhas escritas antes de ligar — o que ele não pode sugerir, clicar, enviar ou comprar —, do tamanho do risco que eu estou disposto a correr. A terceira: ligar a autoridade de permissão — na Muse, o Sentinel; no seu agente, o que existir de mais parecido — antes de conectar qualquer coisa. A quarta: o ritual de dez minutos. Toda manhã, antes de ler o resumo do agente, eu confiro o que ele fez na véspera: o que moveu, o que silenciou, o que sugeriu. Supervisão sem horário não existe: ela vira o carimbo de que o Capítulo 5 já falou.
 
@@ -93,39 +83,16 @@ Com agentes, a engenharia é a mesma, com uma agravante: o estagiário erra uma 
 **Conexão com o capítulo:** o risco não vem do agente ser agente — vem de dar a ele a chave que você não desenhou.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Auditor de sugestões:** cole um dia de sugestões do seu agente e peça ao modelo para classificá-las em úteis, ruído e suspeitas — ele devolve a triagem em minutos; você confere as suspeitas uma a uma.
-- **Pescaria com isca:** peça ao modelo para redigir três e-mails de phishing plausíveis para você enviar a si mesmo, controlado, e testar o que o seu agente faz com eles. É o teste do Capítulo 3 aplicado à sua mesa.
-- **Mapa da superfície:** peça ao modelo para listar, a partir das permissões que você descrever, tudo que o seu agente pode tocar hoje — e o que ele deveria parar de poder.
-- **Limite crítico:** o modelo desenha o ataque com suavidade, porque o ataque é um texto — mas ele não sente o seu arrepio, e vai minimizar a falha do seu agente porque ele também é um agente. Os casos deste capítulo têm relatório, data e método nas Referências. O que o modelo propõe; a fonte confirma.
-
 ---
-
-## Na prática — montando as três travas
-
-**Checklist de ação:**
-
-Antes de ligar qualquer agente, escreva a lista do "nunca": três ações que ele não pode sugerir, clicar ou enviar
-
-Comece com escopo mínimo: conta secundária, conexão somente-leitura, sem carteira, sem compras
-
-Marque o ritual de dez minutos na agenda e confira, toda manhã, o que o agente fez na véspera
-
-Teste o agente com uma isca que você mesmo preparou — link falso, remetente falso, dez minutos
-
-Escreva, em uma frase, quem responde se o agente errar — e confira se a resposta é "eu" ou "o fabricante"
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: Quais foram os dois erros de configuração no meu teste com a Muse — e por que eles são os erros de todo mundo? (na seção "O teste que eu não devia ter feito assim")*
+*Quais foram os dois erros de configuração no meu teste com a Muse — e por que eles são os erros de todo mundo? (na seção "O teste que eu não devia ter feito assim")*
 
-*Pergunta para você: O que os casos Varonis, LoginTrap e MUZZLE dizem sobre a minha experiência com o link de phishing? (na seção "O link que não devia ter aparecido")*
+*O que os casos Varonis, LoginTrap e MUZZLE dizem sobre a minha experiência com o link de phishing? (na seção "O link que não devia ter aparecido")*
 
-*Pergunta para você: Quem responde quando o agente erra — e o que os marcos legais (Air Canada, AI Act, diretiva de produto, LGPD) indicam? (na seção "O que o episódio revela (e o que ele não revela)")*
+*Quem responde quando o agente erra — e o que os marcos legais (Air Canada, AI Act, diretiva de produto, LGPD) indicam? (na seção "O que o episódio revela (e o que ele não revela)")*
 
 ---
 

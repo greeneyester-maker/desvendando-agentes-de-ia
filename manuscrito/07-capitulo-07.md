@@ -18,8 +18,6 @@ A regra que vale do primeiro ao último parágrafo é simples e cruel: previsão
 
 ### O agente substitui a equipe inteira?
 
-*Pergunta para você: pela seção, o que o plano abortado da Meta revela sobre a promessa de substituição — e o que os dados internos mostravam?*
-
 A promessa mais cara do mercado é a de que o agente substitui o time. Ela foi testada em escala real, com documentos internos, e o resultado está publicado. A Reuters investigou, em 26 de agosto de 2026, o plano interno da Meta — apelidado de Project OT — de cortar até 60% de algumas equipes num modelo "AI-native", em duas ondas. A segunda onda foi cancelada. O mesmo levantamento mostra o que a substituição produziu enquanto durou: as mudanças de código nas plataformas internas subiram 220% no ano, mas as novas funcionalidades que chegaram ao usuário subiram apenas 36% — e os incidentes técnicos e de segurança subiram 40%, com o tempo de combate a eles 70% maior do que antes. Mais atividade, menos entrega, muito mais risco. Foi exatamente o que o Capítulo 5 chamou de movimento: só que agora medido dentro da empresa que mais promete.
 
 Os casos de mercado contam a mesma história em tom menor. A IBM relatou, em 2025, ter substituído funções de recursos humanos por automação — e o emprego total da empresa subiu, porque o dinheiro economizado voltou como investimento em outras áreas; a frase do CEO Arvind Krishna ao The Wall Street Journal foi direta: "nosso emprego total, na verdade, subiu". A pesquisa da Robert Half com dois mil gerentes de contratação dos EUA, divulgada em 2026, mostrou 32% de empresas cortando uma função por automação e recontratando para a mesma função — e, segundo relatos secundários que citam a pesquisa, os cargos recontratados voltaram 20 a 35% mais caros. A Klarna, cuja história o Capítulo 2 já contou, é o mesmo filme: corte, custo virando "fator de avaliação predominante demais", e gente de volta. E o Commonwealth Bank of Australia mostrou o ciclo em versão rápida: cortou 45 cargos de atendimento depois de um bot de voz, e três semanas depois os restaurou — chamando a decisão de erro; no tribunal, o banco assumiu que não considerara que o aumento de chamadas continuaria, e o sindicato registrou que o volume de trabalho de quem ficou subiu.
@@ -31,8 +29,6 @@ A promessa ficou tão comum que virou política de tamanho de equipe (headcount)
 ## A mentira da economia mágica
 
 ### Agente barateia ou encarece?
-
-*Pergunta para você: pela seção, o que os dados de custo mostram sobre a promessa de economia — e quem está medindo?*
 
 A segunda mentira é a mais sedutora para o financeiro: o agente como corte de custo garantido. A realidade medida vai na direção oposta. A Gartner projetou — é previsão de analista, não medição —, em agosto de 2026, que o custo de inferência por fluxo de trabalho agêntico aumentará mais de cinco vezes até 2028 — inferência é o nome do gasto de rodar o modelo: cada pensamento do agente — cada chamada ao LLM — consome tokens, e tokens custam dinheiro — porque rotear uma tarefa para um modelo de raciocínio custa, no mínimo, cinco vezes mais do que uma interação de chatbot. A pesquisa da Bain com 150 executivos financeiros (CFOs) de empresas acima de um bilhão de dólares, publicada em novembro de 2026, encontrou 77% deles relatando custos de agentes inesperados ou sem orçamento — e apenas 10% capturando praticamente todo o gasto relacionado em relatório formal: é a Shadow AI em escala corporativa — a IA que a empresa usa sem saber quanto custa. A Capgemini Research Institute, com 500 executivos, registrou no mesmo período que quase três em cada cinco organizações estouraram o orçamento de IA, em média 24%.
 
@@ -46,8 +42,6 @@ A economia existe, sim — mas ela é obra de escopo, não de agente. E a curva 
 
 ### Nenhum deles é totalmente autônomo?
 
-*Pergunta para você: pela seção, o que os números de autonomia real mostram — e o que os próprios fornecedores admitem?*
-
 A terceira mentira é a que dá título ao livro: a de que o agente age sozinho. A frase que melhor a desmonta é de um analista de mercado, não de um crítico de tecnologia. Tim Sanders, VP de pesquisa do G2, disse à CIO Dive em julho de 2025: "nenhum deles é totalmente autônomo, então qualquer um que te diga o contrário está escondendo algo de você." A Gartner mediu o mercado no mesmo tom: em setembro de 2025, apenas 15% dos líderes de aplicações de TI consideravam, pilotavam ou implantavam agentes totalmente autônomos — definidos como ferramentas que não exigem supervisão humana; 13% acreditavam ter a governança certa; e 19% confiavam nas proteções do fornecedor contra alucinação.
 
 Os números de autonomia real são ainda mais diretos. O teste comparativo (benchmark) acadêmico do TheAgentCompany — uma empresa simulada, com 175 tarefas reais de trabalho — mostrou que o melhor agente disponível completa 30,3% das tarefas sozinho; em finanças, o número é 8,3%; em administração, 13,3%. Um time de pesquisa da Salesforce mediu agentes de CRM num benchmark próprio — e os números não são do produto da casa, são dos modelos que ela integra: cerca de 58% em cenários de uma única volta caindo para aproximadamente 35% em conversas de múltiplas voltas — e quase zero consciência de confidencialidade nos modelos avaliados. Até a Gartner deu nome ao exagero — o agent washing, a maquiagem de vendedor: em maio de 2026, alertou que quem promete planejamento autônomo de cadeia de suprimentos, ponta a ponta, antes de 2027 está "superestimando o que é possível no curto prazo".
@@ -60,8 +54,6 @@ E a conta da autonomia sem supervisão chega também como invasão: a Reuters re
 
 ### O que as previsões prometeram — e o que os dados mostraram?
 
-*Pergunta para você: pela seção, o que aconteceu com as previsões mais famosas de substituição de profissionais — e o que os dados de mercado realmente mostram?*
-
 A quarta mentira é a mais pessoal: a de que a sua profissão está com os dias contados. A promessa tem data, autor e, muitas vezes, uma caminhada de volta. Dario Amodei, CEO da Anthropic, previu em março de 2025 que a IA estaria escrevendo 90% do código em três a seis meses — e, em fevereiro de 2026, revisou a própria previsão: "isso é, na verdade, um critério muito fraco. As pessoas acharam que eu estava dizendo que não precisaríamos mais de 90% dos engenheiros de software. Essas coisas são mundos à parte." A ressalva precisa ser justa: no mesmo depoimento, Amodei disse que a previsão se cumprira pelo menos em alguns lugares — aconteceu na própria Anthropic — e que o que ele rebaixou foi o critério, não a meta. A mesma caminhada de volta, com a mesma honestidade, aconteceu com a previsão de Suleyman, que abriu este capítulo — e com a própria Meta, cujo CEO admitiu em town hall, em julho de 2026, que o desenvolvimento de agentes foi mais lento do que o esperado. E os dados de mercado de trabalho, quando medidos sem paixão, não mostram a substituição anunciada: o laboratório de economia digital de Stanford, acompanhando dados da ADP, registrou em 2026 que não houve deslocamento amplo e geral — o efeito concentra-se em jovens de 22 a 25 anos nas ocupações mais expostas, que estão 19% abaixo do que estariam; a Challenger, Gray & Christmas contabiliza 142.393 demissões atribuídas à IA de janeiro a novembro de 2026, mas o total de cortes anunciados no ano caiu 41% em relação a 2025; a Gartner, no atendimento, mostra que só 21% dos líderes reduziram equipes por causa de agentes; e a SignalFire registrou, em 2026, que o "apocalipse do código de IA" não se materializou — quem foi mais atingido foram designers e profissionais de marketing, e engenheiros de software passaram a representar 55% de toda a contratação nas grandes empresas de tecnologia.
 
 O efeito real, documentado até agora, é na base da pirâmide e em contratação, não em demissão em massa de quem tem experiência. É grave, especialmente para quem está começando, mas é o oposto exato da profecia "o agente substitui o time". A mentira sobrevive porque confunde o sinal de alerta com o fenômeno: está ficando mais difícil entrar, não mais fácil sair.
@@ -71,8 +63,6 @@ O efeito real, documentado até agora, é na base da pirâmide e em contrataçã
 ## O que funciona de verdade
 
 ### O que os casos medidos mostram quando a promessa é honesta?
-
-*Pergunta para você: pela seção, o que os casos bem-sucedidos têm em comum — e por que os números deles pedem ressalva?*
 
 A demolição seria desonesta se ignorasse o que funciona. E funciona, com números. A Salesforce, usando o próprio Agentforce como primeiro cliente de si mesma, relata mais de 6 milhões de conversas de suporte tratadas pelo agente e mais de 100 milhões de dólares anuais em economia — com a ressalva obrigatória: são números da empresa sobre o próprio produto, e a definição de "resolução" mudou ao longo do tempo. A Fin (ex-Intercom, hoje da Salesforce) publica taxa média de resolução de 76% em 12 mil equipes clientes — e a honestidade rara de reconhecer, no próprio material, que "se o Fin resolve 66% das consultas, ele ainda não está fazendo 66% do trabalho por você". A Anthropic, cliente da Intercom, registra cerca de 560 mil resoluções por mês. A DEWA, empresa de água e eletricidade de Dubai, migrou 76% dos serviços para IA agêntica em menos de 90 dias e cortou a conciliação de pagamentos de cerca de 13 milhões de transações anuais de quatro horas para doze minutos por dia. A UWM, com a UiPath, encolheu o tempo de ideia à produção de oito semanas para três e reduziu em 60 a 70% o esforço de revisão de contratos — com uma frase que resume o capítulo inteiro: "Jurídico e Compliance retêm a aprovação final."
 
@@ -91,39 +81,16 @@ Com agentes, a fronteira não é diferente: é mais rápida. O mito morre quando
 **Conexão com o capítulo:** toda mentira sobre agentes é uma omissão sobre o trabalho que sobra para você — e o trabalho que sobra é o único que não se terceiriza.
 
 ---
-
-## IA em Ação — como a máquina acelera esta etapa
-
-- **Detector de mito:** cole o anúncio de um agente e peça ao modelo para marcar as frases que prometem resultado sem nomear o trabalho transferido a você. Ele devolve o texto grifado em minutos.
-- **Decifrador de previsão:** peça ao modelo para separar, num texto de executivo, o que é capacidade, o que é previsão e o que é pedido de dinheiro — as três coisas que o mercado mistura de propósito.
-- **Conferidor de estudo de caso:** peça ao modelo para listar, num caso publicado, o que é medido, o que é autorrelatado e o que falta de definição — é a auditoria que o fornecedor não fez.
-- **Limite crítico:** o modelo foi treinado no próprio hype que este capítulo audita — ele repete a promessa com a mesma fluência com que repete o manual, e às vezes sem saber qual dos dois está falando. Toda frase deste capítulo tem veículo, data e prova nas Referências. O modelo propõe; a fonte confirma.
-
 ---
-
-## Na prática — desarmando o próximo anúncio
-
-**Checklist de ação:**
-
-Escolha um anúncio de agente que você recebeu e marque as frases que prometem resultado sem nomear o trabalho transferido a você
-
-Para cada previsão de substituição que você ouviu, escreva a data e a fonte — e confira daqui a seis meses o que aconteceu
-
-Antes de acreditar numa economia, pergunte: qual é o custo por tarefa, quem mede, e o que acontece quando o uso passa do previsto
-
-Separe, num estudo de caso, o que é medido do que é autorrelatado — e o que falta de definição
-
-Guarde uma frase: previsão não é fato, e estudo de caso de fornecedor não é auditoria
-
 ---
 
 ## Como responderia?
 
-*Pergunta para você: O que o Project OT da Meta revela sobre a promessa de substituição de equipes? (na seção "A mentira da substituição")*
+*O que o Project OT da Meta revela sobre a promessa de substituição de equipes? (na seção "A mentira da substituição")*
 
-*Pergunta para você: Quais números mostram que nenhum agente é totalmente autônomo — e o que os próprios fornecedores admitem? (na seção "A mentira da autonomia total")*
+*Quais números mostram que nenhum agente é totalmente autônomo — e o que os próprios fornecedores admitem? (na seção "A mentira da autonomia total")*
 
-*Pergunta para você: O que os casos bem-sucedidos (Salesforce, Intercom, DEWA, UWM) têm em comum — e que ressalva todos pedem? (na seção "O que funciona de verdade")*
+*O que os casos bem-sucedidos (Salesforce, Intercom, DEWA, UWM) têm em comum — e que ressalva todos pedem? (na seção "O que funciona de verdade")*
 
 ---
 

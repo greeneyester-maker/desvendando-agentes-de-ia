@@ -66,7 +66,7 @@ O Capítulo 11 abre a última porta: o ritmo frenético de um cenário que muda 
 
 A Seção Bônus fecha o livro com o que é para ser usado, não para ser admirado: um guia prático de avaliação antes de ativar qualquer agente (checklist de segurança, base de dados, limites e retorno real), um glossário desmistificado e as referências verificadas de cada afirmação.
 
-Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Na prática** (o passo a passo de cada capítulo, para aplicar na sua realidade) e **Referências** (as fontes de cada afirmação, com data e endereço). Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
+Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo) e **Referências** (as fontes de cada afirmação, com data e endereço). Os exercícios de cada capítulo — o que pedir à máquina e onde ela para — estão reunidos no **Apêndice IA em Ação**, com modelos de prompt prontos para copiar; o passo a passo operacional virou o **checklist da Seção Bônus**, uma página só, com pontuação e limiar de "não ative". Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
 
 ---
 
