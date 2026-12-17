@@ -194,6 +194,25 @@ Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
   critérios antes do prompt, Upwork "conviction is ahead of proof", Nautis payback
   3,2 meses vs 9% ROI medido, McKinsey 1:3:5 + personas, SAP BR 3% preparadas,
   Google/IDC 2% ROI). Glossário 33 verbetes (3 novos). Dossiê Seção 10 (25 itens).
+- **Capítulo 11 — ESCRITO E VALIDADO (fatos + editorial), commit feito** (2.688 palavras,
+  26 refs): "Tudo Muda Amanhã" — debate da AGI com nome+data+previsão (Musk 22/01/2026,
+  Altman 26/08/2026, Amodei 13/02/2026, Hassabis 21/10/2026, Hinton 04/06/2026, LeCun 29/10/2026
+  + Science 25/06/2026 + Radical Ventures 22/10/2026), medidores (AI Impacts 2042/2044, FRI 2050,
+  AI Futures 2027), régua (METR 3,6 meses, Epoch −47%/trimestre, METR/Anthropic 2× com
+  ressalvas), dinheiro (SEC US$691bi, CFR FCF negativo, circular Amazon-Anthropic, Nasdaq
+  −US$2tri, Aberdeen 85/100), filtro de permanência (WEF 40%/7 de 10/+89mi, Snowflake 55%,
+  SAP 75%), ponte para os Livros 2 e 3 + Brasil (OCDE 27% vs 16%, Cetic 17%, Dynatrace 95%/27%).
+  28 achados de validação aplicados (ponte para os Livros 2/3, pergunta de abertura do livro,
+  SEC vs CVM, glosas, duplicação removida, refs blindadas).
+- **Capítulo 12 — Seção Bônus ESCRITA E VALIDADA, commit feita** (982 palavras de corpo + 619
+  de lista): "O Checklist Antes de Ativar Qualquer Agente" — 4 blocos, 24 itens numerados
+  (6 por bloco), régua de 24 pontos (20+ somente-leitura / 13–19 fechar furos / ≤12 não ative),
+  "ão sei" vale zero, índice de origem por bloco. 21 achados aplicados (contagem 24×20, dado
+  Google Cloud fiel, citação ANPD integral, título "Capítulo 12", refs do índice corrigidas).
+- **LIVRO 4 — TEXTO COMPLETO** (17/12/2026): Prefácio + Caps 1–12 + glossário (37 verbetes)
+  + sobre o autor; ~49.700 palavras; dossiê Seções 0–11; site no ar local; acessibilidade
+  Lighthouse 1,00; robots.txt + sitemap.xml criados; exports LIVRO-4-TEXTO-COMPLETO (.txt/.md)
+  e espelho do manuscrito no repo do site.
 - **Capítulo 11 — ESCRITO; fatos VALIDADOS e corrigidos (18 pontos), editorial EM ANDAMENTO** (2.656
   palavras, 25 refs, 0 órfãos): "Tudo Muda Amanhã: O Que Vem Depois Dessa Onda" — debate
   da AGI com nome+data+marcação de previsão (Musk 22/01/2026, Altman 26/08/2026, Amodei
@@ -240,5 +259,10 @@ Depois: Cap 11 + Seção Bônus (checklist, glossário, referências) e a Etapa 
 
 **Estado do Cap 9/10:** Cap 9 ESCRITO E VALIDADO (27 itens factuais, 26 achados editoriais).
 Cap 10 ESCRITO E VALIDADO (29 itens factuais, 19 achados editoriais).
-Cap 11 escrito, build/print/commit feitos — validacao dupla em subagentes.
-Falta: Seção Bônus + Etapa 4 (auditoria global, exports, decisão de publicação).
+**ETAPA 4 — CONCLUÍDA (exceto publicação):** varredura global de integridade (CJK 0,
+escapes 0, ? corrompido 0, canone ok), repetições entre capítulos (só citações de
+referência — legítimas), exports gerados, Lighthouse 1,00, render desktop conferido.
+FALTA SÓ A PUBLICAÇÃO (decisão do autor): (1) criar o repo GitHub
+greeneyester-maker/desvendando-agentes-de-ia (gh não instalado — criar pelo site do GitHub
+e `git remote add origin` + push); (2) ativar GitHub Pages na branch; (3) card do livro no
+/livros do portfólio greeneyester-maker.github.io/jose-cabral.
