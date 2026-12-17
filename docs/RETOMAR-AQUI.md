@@ -9,7 +9,7 @@
 ## 1. ONDE TUDO MORA
 
 ```
-Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
+Projetos\Livros\04-Desvendando os Agentes de IA\
 ├─ livro-4\                     FONTES DO LIVRO (fonte da verdade)
 │  ├─ texto\                    00-prefacio.md, 01..11, 12b-capitulo-bonus.md, 13-glossario.md, 14-sobre-o-autor.md
 │  ├─ gerar_bookdata.py         markdown -> site-livro-4/src/data/bookData.ts
@@ -235,7 +235,7 @@ Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
   métrica oficial; site publica wordCount maior).
 - **Dossiê:** Seções 0–9 registradas — documentação oficial dos 4 produtos (Seção 3,
   20 itens) + fontes verificadas por capítulo (Seções 5–9).
-- **Cânon atualizado:** `03-Canon/ESTADO-DO-PROJETO.md` e `MEMORIA-SESSAO.md` (§27)
+- **Cânon atualizado:** `Projetos/Memoria/ESTADO-DO-PROJETO.md` e `MEMORIA-SESSAO.md` (§27)
   registram o volume 4.
 - **Mapa editorial** em `MAPA-EDITORIAL.md`.
 
