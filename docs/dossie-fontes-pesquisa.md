@@ -303,3 +303,39 @@ rotulado; fonte primária de fornecedor descreve capacidade documentada, não ga
 
 **SEM DADO PÚBLICO (não forçar o texto):** pesquisa sobre desenho de verificação humana em produção (amostragem, limites de valor); overlay agentivo final do NIST; guia da ANPD sobre agentes.
 
+---
+
+## Seção 10 — o método na prática (Capítulo 10)
+
+*Verificado por subagente de fontes em 17/12/2026; página da xAI reconferida por fetch direto
+em 17/12/2026. Regra: percentual de fornecedor é auto-reportado — citar como "o
+fornecedor diz". Não somar percentuais de pesquisas que medem coisas diferentes.*
+
+1. **OpenAI — "A Practical Guide to Building Agents"** (PDF 07/04/2025 — corroborado pelo metadado da URL; a página oficial NÃO exibe data de publicação — o "15/01/2026" era confusão com card de notícia; citado como "consultado em 17/12/2026"): três sinais (decisão complexa, regras difíceis de manter, dados não estruturados); "otherwise, a deterministic solution may suffice"; agente único primeiro; instruções a partir de documentos existentes; guardrails por limite de falhas e alto risco. CONFIRMADO (fornecedor, sem amostra).
+2. **AWS Prescriptive Guidance — "Understanding agentic AI economics"** (consultado 17/12/2026): quatro abordagens × tolerância a erro (autônomo 1–2%; humano no laço <0,5%; copiloto ~zero; humano-liderado zero); "volume alone doesn't determine approach". CONFIRMADO.
+3. **AWS Builder Center** (19/09/2026): casos ordenados por "quem vê o erro"; três perguntas 1–5; dois sinais de pareamento (dados nunca registrados; ninguém concordar a regra). RESSALVA: blog de fornecedor.
+4. **Dell'Acqua et al. — Organization Science 37(2): 403–423** (2026; DOI 10.1287/orsc.2025.21838; resumo HBS): **32% de qualidade em média nas tarefas adequadas** e 19 p.p. menos chance de acerto nas inadequadas. ATENÇÃO: o "mais de 40%" é do working paper de 2023 (e do resumo do HBS que o reproduz) — a versão publicada reporta 32%. Autoria completa: HBS + Wharton + Warwick + MIT Sloan + BCG Henderson. CONFIRMADO (revisado por pares); alinhado ao registro do Cap 5 (ref [12]).
+5. **xAI — Grok Bot, "Get started"** (verificado por fetch direto em 17/12/2026 — ressalva anterior encerrada): "A Bot with one job builds more useful context than a catch-all helper"; "Ask the way you'd ask a coworker... limits, and when to check with you"; escada assistência → Bot com um trabalho → time de Bots; exemplos "don't send". CONFIRMADO.
+6. **Microsoft Learn — Copilot Studio, multiagente** (página sem data de publicação; metadado updated_at 24/11/2026 — citado como "consultado em 17/12/2026"): "comece com um agente; divida só quando a necessidade de modularidade ficar clara". CONFIRMADO.
+7. **AWS Well-Architected — Agentic AI Lens** (10/06/2026): descrição de cargo por agente; anti-padrão de critérios só técnicos. RESSALVA: fornecedor.
+8. **NCSC (Reino Unido)** (15/05/2026): "se você não pode entender, monitorar ou conter, não está pronto para implantação"; dono e poder de parar antes de conectar dados; pilotos delimitados. CONFIRMADO (fonte primária de órgão público).
+9. **Anthropic — "Effective context engineering"** (29/09/2025): menor conjunto de tokens de alto sinal; altitude Goldilocks; falha mais comum = ferramentas inchadas ("se um engenheiro humano não consegue dizer com segurança qual ferramenta se aplica, não se pode esperar mais de um agente"); exemplos canônicos e diversos (SEM o número 3–5 — ele está na página de prompting best practices); just-in-time retrieval. CONFIRMADO (post de engenharia, autores declarados).
+10. **Anthropic — Prompting best practices** (consultado 17/12/2026): "funcionário brilhante, mas novo"; regra do colega com contexto mínimo; **3–5 exemplos para melhores resultados**; documentos longos no topo "melhora o desempenho em todos os modelos" (sem %) e **consulta no final = até 30% "em testes"** — SEM protocolo público. CONFIRMADO COM RESSALVA.
+11. **Chroma — "Context Rot"** (relatório de 14/07/2025; citado no cookbook oficial da Anthropic, publicado em 20/03/2026): degradação gradativa de recordação com mais tokens. RESSALVA: pesquisa de laboratório da indústria.
+12. **SIGHUM/ACL 2026 — "Too Long, Didn't Model"** (março de 2026; ACL Anthology 2026.latechclfl-1.28, DOI 10.18653/v1/2026.latechclfl-1.28 — a Anthology exibe só mês/ano): nenhum de 7 modelos de fronteira retém compreensão estável além de 64k tokens. CONFIRMADO (venue revisado).
+13. **SIGIR 2026 — reprodutibilidade de "lost in the middle"** (19/07/2026): efeitos variam com amostragem de tópicos e recuperação — ressalva metodológica usada no texto. CONFIRMADO.
+14. **AWS ML Blog — Bedrock AgentCore** (03/02/2026): ground truth de interações esperadas (comuns + casos extremos). RESSALVA: fornecedor.
+15. **Microsoft Learn — agent design framework** (página sem data; metadado updated_at 04/11/2026 — citado como "consultado em 17/12/2026" — título real é "agent design framework", não "canvas"): prontidão de dados = bloqueador tardio mais comum; instruções devem dizer o que não fazer. CONFIRMADO.
+16. **Meta Help Center** (consultado 17/12/2026): "Only search my email, not my text messages"; "start with low risk tasks"; "revise suas permissões periodicamente"; 5 escopos de aprovação. CONFIRMADO.
+17. **ISACA** (15/09/2026): PEP determinístico; HITL para destrutivas/financeiras/legais/reguladas/irreversíveis; log com redação; kill switches; fallbacks seguros. CONFIRMADO.
+18. **Google Cloud — KPIs de agentes em produção** (26/02/2026): retenção do rascunho (80%); rejeição implícita (desfazer/reverter); latência ponta a ponta. RESSALVA: fornecedor.
+19. **Upwork Research Institute** (10/06/2026; n=750, PMEs n=195): "Conviction is ahead of proof"; 62% muito confiantes. RESSALVA: fornecedor com método.
+20. **Nautis via Exame** (05/09/2026; 60 executivos, 20+ projetos): payback 3,2 meses; 9% com ROI medido. RESSALVA: amostra pequena, via imprensa.
+21. **McKinsey — agentic adoption gap** (07/08/2026): proporção 1:3:5; jornadas por persona; medir tempo de ciclo/qualidade/experiência, não logins. RESSALVA: consultoria.
+22. **SAP Brasil + Oxford Economics** (10/09/2026; recorte BR n=200): 77% atribuem aos agentes "potencial moderado a alto de transformar" (não "potencial transformador"), 55% pilotos, 3% preparadas; todos com ao menos um desafio (61% integração, 54% confiabilidade, 40% ações incorretas). RESSALVA: fornecedor, auto-reportado, recorte pequeno.
+23. **Google Cloud + IDC — Horizonte em Foco 2026** (26/11/2026; 808 profissionais, 4 países): 2% com ROI positivo em agentes na região; 10% próximos; 42% sem métricas claras. RESSALVA: fornecedor + IDC, amostra agrega portes.
+24. **Vantage Point — plano de 30 dias** (05/08/2026, atualizado em 11/11/2026): dias 1–5 observar o trabalho; 6–10 validar dados/busca/permissões; 11–15 biblioteca de 5–10 prompts; escalar de somente-leitura só após teste. RESSALVA: consultoria/parceiro.
+25. **Forrester — "Unlock AI Agent Potential"** (02/02/2026): modelo de avaliação de 12 pontos (conteúdo completo paywalled). RESSALVA: usado só como referência de existência — não citado no corpo.
+
+**SEM DADO PÚBLICO:** plano canônico de 30 dias publicado por instituição neutra (a formulação em 4 semanas é do livro, ancorada nas fontes acima — declarado no corpo). Não há pesquisa comparando diretamente os três perfis de leitor.
+

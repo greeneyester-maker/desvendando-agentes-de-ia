@@ -61,3 +61,9 @@
 **AI Act** — a lei europeia de inteligência artificial: classifica os sistemas por risco e exige supervisão humana proporcional à autonomia. Não vale no Brasil — mas costuma servir de referência para reguladores de outros países.
 
 **Dívida de privilégio** — a distância entre o que o agente pode acessar e o que a tarefa exige. Ela não aparece no contrato: aparece no incidente. Pagar a dívida é inventariar o acesso e cortar o que sobra.
+
+**Janela de contexto** — a memória de trabalho do modelo: quanto texto ele carrega de uma vez para responder. Ela tem um limite duro — e, antes do limite, um limite fofo: quanto mais tokens dentro da janela, menos o modelo recorda com precisão o que leu. Encher a janela não é estratégia; é esperança.
+
+**Engenharia de contexto** — a disciplina de montar o que o agente lê: o menor conjunto de tokens de alto sinal — instrução na altitude certa, ferramentas mínimas, três a cinco exemplos canônicos e a consulta no fim. É o trabalho que separa o agente útil do faz-tudo confuso.
+
+**Context rot** — o apodrecimento do contexto: à medida que a janela se enche, a qualidade do que o modelo recupera cai em degradação — gradativa, antes mesmo do limite técnico. O nome, em inglês, vem de estudo de laboratório citado na documentação oficial de um dos fabricantes.

@@ -179,6 +179,21 @@ Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
   parecer protocolado), ANPD "abriu a contratação" em julho, xAI "consultada 17/12",
   cinco escopos da Muse também no Cap 3 (harmonização), verbete Dívida de privilégio.
   Glossário 30 verbetes. Dossiê Seção 9 (23 itens).
+- **Capítulo 10 — ESCRITO E VALIDADO (fatos + editorial), commit feito** (2.699
+  palavras, 27 refs, 0 órfãos): "Como Liberar o Poder Máximo na Prática" — método
+  de 4 passos (escolher/contextualizar/permissionar/medir) + plano de 30 dias com
+  portão de decisão. Escolha (OpenAI 3 sinais + "determinística pode ser suficiente",
+  AWS tolerância a erro 1–2%/<0,5%/~/zero, Dell'Acqua +40%/pior que sem IA, AWS
+  Builder "quem vê o erro"), um caso um trabalho (xAI "Bot com um trabalho", Microsoft
+  "comece com um agente", HumanLayer 3–10 passos, AWS job description), contexto
+  (Anthropic menor conjunto de alto sinal, funcionário brilhante mas novo, 30% em
+  testes do fornecedor, Context Rot, TLDM 64k + ressalva SIGIR, ground truth AWS,
+  Microsoft "não fazer", Meta "só meu e-mail"), permissão (NCSC
+  entender/monitorar/conter, Muse low-risk + revisar permissões, ISACA PEP/HITL/
+  fallbacks), medição (Google Cloud retenção 80% e rejeição implícita, Anthropic
+  critérios antes do prompt, Upwork "conviction is ahead of proof", Nautis payback
+  3,2 meses vs 9% ROI medido, McKinsey 1:3:5 + personas, SAP BR 3% preparadas,
+  Google/IDC 2% ROI). Glossário 33 verbetes (3 novos). Dossiê Seção 10 (25 itens).
 - **Critério de contagem documentado** em `livro-4/DOCUMENTACAO.md` (medir_caps.py é a
   métrica oficial; site publica wordCount maior).
 - **Dossiê:** Seções 0–9 registradas — documentação oficial dos 4 produtos (Seção 3,
@@ -205,5 +220,6 @@ pequena parcela do Cap 8. Ciclo: subagente de fontes → redação → validaç�
 Depois: Cap 11 + Seção Bônus (checklist, glossário, referências) e a Etapa 4
 (auditoria global, exports e decisão de publicacão).
 
-**Estado do Cap 9:** ESCRITO E VALIDADO (27 itens factuais conferidos, 26 achados editoriais
-aplicados), commit feito, print conferido. Faltam: Caps 10, 11 + Seção Bônus.
+**Estado do Cap 9/10:** Cap 9 ESCRITO E VALIDADO (27 itens factuais, 26 achados editoriais).
+Cap 10 ESCRITO E VALIDADO (29 itens factuais conferidos, 19 achados editoriais aplicados).
+Faltam: Cap 11 + Seção Bônus.
