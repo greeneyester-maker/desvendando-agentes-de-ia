@@ -67,3 +67,11 @@
 **Engenharia de contexto** — a disciplina de montar o que o agente lê: o menor conjunto de tokens de alto sinal — instrução na altitude certa, ferramentas mínimas, três a cinco exemplos canônicos e a consulta no fim. É o trabalho que separa o agente útil do faz-tudo confuso.
 
 **Context rot** — o apodrecimento do contexto: à medida que a janela se enche, a qualidade do que o modelo recupera cai em degradação — gradativa, antes mesmo do limite técnico. O nome, em inglês, vem de estudo de laboratório citado na documentação oficial de um dos fabricantes.
+
+**Superinteligência** — a hipotética IA que supera os humanos em tudo ou quase tudo, inclusive na pesquisa que produz a própria IA. Nenhum sistema atual chegou lá, e não há teste aceito para dizer quando chegou: cada laboratório mede com a sua régua. É por isso que as datas em público divergem tanto — e por isso vale a regra deste capítulo: data sem nome e sem definição é barra de manchete, não é informação.
+
+**Horizonte de tarefa** — a medida da METR: há quanto tempo de trabalho um agente entrega a tarefa sozinho acertando metade das vezes. É a régua que trocou a opinião pela conta — e ela dobra a cada poucos meses, com os modelos ainda atrás dos humanos nas tarefas de julgamento.
+
+**Modelos de fronteira** — os modelos mais capazes disponíveis a cada momento, os que puxam o estado da arte. Régua móvel por natureza: o de hoje é superado pelo de amanhã, e é por isso que livro sério não casa com nome de modelo.
+
+**Filtro de permanência** — o teste que separa o que estudar do que esquecer: o que sobrevive à troca de nome, preço e fornecedor é estrutura (dado, julgamento, contexto); o que cai com a moda é fotografia. Aplicar o filtro é renunciar a acompanhar tudo — e dizer, por escrito, o que você deixou passar.

@@ -194,6 +194,24 @@ Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
   critérios antes do prompt, Upwork "conviction is ahead of proof", Nautis payback
   3,2 meses vs 9% ROI medido, McKinsey 1:3:5 + personas, SAP BR 3% preparadas,
   Google/IDC 2% ROI). Glossário 33 verbetes (3 novos). Dossiê Seção 10 (25 itens).
+- **Capítulo 11 — ESCRITO; fatos VALIDADOS e corrigidos (18 pontos), editorial EM ANDAMENTO** (2.656
+  palavras, 25 refs, 0 órfãos): "Tudo Muda Amanhã: O Que Vem Depois Dessa Onda" — debate
+  da AGI com nome+data+marcação de previsão (Musk 22/01/2026, Altman 26/08/2026, Amodei
+  13/02/2026, Hassabis 21/10/2026, Hinton 04/06/2026, LeCun 21/10/2026; medidores: AI Impacts
+  2042, FRI 2050, AI Futures 2027), régua da mudan?a (METR 3,6 meses + verificável vs.
+  julgamento, METR/Anthropic 2× com ressalvas, Epoch −47%/trimestre, 5×/ano compute,
+  lançamento a cada 2–3 semanas com ressalva de rastreador), dinheiro (SEC US$691bi
+  propriedade e equipamento sem linha "IA", CFR FCF negativo e US$214bi em dívida, circular
+  Amazon-Anthropic, Nasdaq −US$2tri), filtro de permanência (WEF 40% skills, 7 de 10
+  não-técnicas, +89 mi líquido; Snowflake/MIT 55% contexto; SAP 75% dados), ponte para os
+  Livros 2 e 3 + Brasil (OCDE 27% vs 16%, Febraban 52%, Cetic 17%, Dynatrace 95%/27%).
+  Correções factuais aplicadas: LeCun (Dartmouth 29/10/2026, "complete nonsense" é da Science
+  25/06/2026, "not around the corner" é da Radical Ventures 22/10/2026), citação sem lastro do
+  FRI removida (centro da distribuição décadas à frente), Hassabis citação exata, Amodei
+  sem "rejeita AGI", dynatrace "acompanham" + amostra (100 BR, receita ≥US$100mi), Cetic
+  release 15/06 + 4.174 empresas, Snowflake data/campo, 4 grandes nomeadas, refs órfãs [19]
+  e [23] citadas no corpo, nova [26] Aberdeen (85/100), AI Futures condição, ESPAI mediana
+  2044, METR "aparentam". Glossário 37 verbetes (4 novos). Dossiê Seção 11 (25 itens).
 - **Critério de contagem documentado** em `livro-4/DOCUMENTACAO.md` (medir_caps.py é a
   métrica oficial; site publica wordCount maior).
 - **Dossiê:** Seções 0–9 registradas — documentação oficial dos 4 produtos (Seção 3,
@@ -221,5 +239,6 @@ Depois: Cap 11 + Seção Bônus (checklist, glossário, referências) e a Etapa 
 (auditoria global, exports e decisão de publicacão).
 
 **Estado do Cap 9/10:** Cap 9 ESCRITO E VALIDADO (27 itens factuais, 26 achados editoriais).
-Cap 10 ESCRITO E VALIDADO (29 itens factuais conferidos, 19 achados editoriais aplicados).
-Faltam: Cap 11 + Seção Bônus.
+Cap 10 ESCRITO E VALIDADO (29 itens factuais, 19 achados editoriais).
+Cap 11 escrito, build/print/commit feitos — validacao dupla em subagentes.
+Falta: Seção Bônus + Etapa 4 (auditoria global, exports, decisão de publicação).

@@ -339,3 +339,38 @@ fornecedor diz". Não somar percentuais de pesquisas que medem coisas diferentes
 
 **SEM DADO PÚBLICO:** plano canônico de 30 dias publicado por instituição neutra (a formulação em 4 semanas é do livro, ancorada nas fontes acima — declarado no corpo). Não há pesquisa comparando diretamente os três perfis de leitor.
 
+---
+
+## Seção 11 — o que vem depois (Capítulo 11)
+
+*Verificado por subagente de fontes em 17/12/2026. Regra: toda previsão vem com nome, data e a
+palavra "previsão"; nada de teste objetivo de AGI existe — só autoavaliações de laboratório.*
+
+1. **WEF — transcrição oficial "Meet the Leader"** (Davos, 22/01/2026; transcrição publicada em 29/01/2026): Musk — "IA mais inteligente que qualquer humano até o fim deste ano... não depois do ano que vem". CONFIRMADO (transcrição primária).
+2. **TIME** (26/08/2026): Altman — "not quite yet"; sistema interno que chamaria de AGI pela definição do OpenAI Charter até o fim de 2026. CONFIRMADO (autoavaliação declarada).
+3. **Dwarkesh Podcast** (transcrição, 13/02/2026): Amodei — "one to two years, maybe one to three years"; 99% em dez anos. CONFIRMADO.
+4. **WSJ Magazine** (21/10/2026): Hassabis — "It's soon. I'm updating nearer and nearer."; reportado como 2–3 anos (paráfrase da reportagem). CONFIRMADO.
+5. **Big Technology** (transcrição, 04/06/2026): Hinton — "quase todos acreditam... diferem apenas no tempo"; ele próprio ~20 anos. CONFIRMADO (âncora do capítulo).
+6. **Dartmouth "AI at 70: What Must Remain Human?"** (keynote de **29/10/2026**, Moore Theater; conferência 29–31/10/2026): LeCun — "We're not going to get to human-level AI by just training on text". ATENÇÃO A FONTES DISTINTAS: "complete nonsense" é de **Science/AAAS, 25/06/2026** (Matthew Hutson); "it's not just around the corner. It's going to take a while" é da **Radical Ventures, 22/10/2026**. CONFIRMADO (3 fontes separadas).
+7. **AI Impacts — ESPAI 2024** (publicado 14/09/2026; campo 09–24/12/2024; 1.580 pesquisadores, resposta 10%): 50% de HLMI em **2042 (média agregada; 2044 na mediana agregada)**; mediana 2061 (2016) → 2042 (2024). RESSALVA: campo de 2024 — não captura o salto agentic de 2025–2026.
+8. **FRI — LEAP Wave 8** (01/06/2026; campo 20/04–11/05/2026; 205 especialistas + 52 superprevisores): mediana 2050, 25% até 2039; definição própria de AGI (percentil 90, custo ≤5×). CONFIRMADO. NOTA: o relatório NÃO contém a frase "ficam muito aquém dos avisos dos líderes" — foi removida do capítulo (era citação sem lastro).
+9. **AI Futures Project** (10/11/2026): cenário "explosão de inteligência" em 2027 **salvo desaceleração deliberada**; 35–65% de TED-AI antes de 2028. RESSALVA: poucos autores; usado como previsão pública datada e testável.
+10. **METR — capability update** (20/11/2026; 3 suítes, 333 tarefas): horizontes de tarefa dobrando a cada ~3,6 meses (IC 95% 2,08–4,94); verificáveis = empatam humanos; julgamento = atrás. CONFIRMADO.
+11. **METR — avaliação independente na Anthropic** (05/11/2026; 11 semanas, 12/08–29/10/2026): ~2× o ritmo anterior (1,9× AECI, IC 1,5–2,8×), sem mais compute de treino. RESSALVA: atribuição incerta; evidência redigida pela empresa; com rivais, 1,4×.
+12. **Epoch AI — "The plunging price of thought"** (22/09/2026): custo de nível fixo de desempenho caindo ~47%/trimestre desde 2023 (13×/ano). CONFIRMADO.
+13. **Epoch AI — "Trends in AI"** (atualizado 05/11/2026): compute de treino 5×/ano desde 2020. CONFIRMADO.
+14. **Rastreadores de lançamentos** (theaiengineering, aireleasetracker, benchlm, zolamir — 16/12/2026): um modelo novo a cada 2–3 semanas nos labs de fronteira. RESSALVA: critérios divergentes — nenhuma contagem absoluta confiável.
+15. **Filings SEC** (Amazon, Alphabet, Microsoft, Meta, Oracle — 3º trim/2026; compilações atlasbig 13/11/2026 e davemanuel 16/12/2026): US$ 560,4 bi jan–set/2026 em propriedade e equipamento; US$ 691 bi nos 4 trimestres. RESSALVA: sem linha "IA" — são data centers, servidores e chips.
+16. **CFR — "Boom or Bubble?"** (19/11/2026): FCF negativo em Alphabet, Amazon e Meta no 3º trim/2026; US$ 214 bi em empréstimos em 2026 vs. US$ 83 bi em 2025. CONFIRMADO.
+17. **The Atlantic** (24/11/2026): financiamento circular — Amazon US$ 33 bi na Anthropic vs. compra de US$ 110 bi; Microsoft US$ 13 bi na OpenAI vs. US$ 250 bi em nuvem. CONFIRMADO.
+18. **Reuters** (03/11/2026): mais de US$ 2 tri em valor de mercado apagados do Nasdaq 100 em outubro/2026. CONFIRMADO.
+19. **WEF — Future of Jobs Report 2027** (02/12/2026; 1.500+ empregadores, 55 economias, 24 mi de trabalhadores): 40% das habilidades essenciais mudam até 2032; 7 das 10 top skills são não-técnicas, com alfabetização em IA no topo; 217 mi criados vs. 128 mi deslocados (+89 mi líquido); 64 de cada 100 precisam de treinamento, 14 não receberão. CONFIRMADO.
+20. **WEF — Future of Jobs Report 2025** (07/01/2025; 1.000+ empresas, 14 mi de trabalhadores): 39% das habilidades até 2030; pensamento analítico = skill essencial mais procurada. CONFIRMADO.
+21. **MIT Technology Review Insights para Snowflake — "Agentic Analytics"** (publicado 02/11/2026; campo jul–ago/2026; 400 executivos): 48% dos insights de agentes geram ação; 55% culpam falta de contexto de negócio; 60% veem o analista como orquestrador de times de agentes em dois anos. RESSALVA: fornecedor.
+22. **SAP BR + Oxford Economics** (10/09/2026; recorte BR n=200): 75% citam qualidade/disponibilidade de dadoscomo inibidor; 3% totalmente preparados. RESSALVA: fornecedor.
+23. **OECD — "Competition and Agentic AI, Note by Brazil"** (DAF/COMP/WD(2026)38, 24/11/2026; Ministério da Fazenda): compila Cetic (17%), IBGE PINTEC (41,9% indústria), Febraban/Deloitte (52% dos bancos), Anbima/Datafolha (21%), Microsoft WTI (27% dos trabalhadores brasileiros vs. 16% global). CONFIRMADO (fonte primária governamental).
+24. **Cetic.br — TIC Empresas 16ª ed.** (release **15/06/2026**; dados 2025; 4.174 empresas com 10+ pessoas ocupadas, amostra probabilística nacional): IA nas empresas 13% → 17%; grandes 38% → 50%; pequenas 10% → 15%. CONFIRMADO.
+25. **Dynatrace — State of Observability 2026** (recorte BR, 01/12/2026; 1.202 líderes de empresas com receita ≥US$100 mi em 12 países — 100 respondentes no BR —, campo 10–24/08/2026): 95% dos respondentes BR usam agentes em observabilidade/TI (global 87%); só 27% **tratam** da visibilidade sobre como decidem (45% consideram importante). RESSALVA: só grandes empresas.
+
+**SEM DADO PÚBLICO (não forçar o texto):** teste objetivo de AGI; recorte de IA no capex; número primário do FMI sobre financiamento circular; contagem canônica de lançamentos; pesquisa de pesquisadores colhida em 2026; demonstração financeira auditada dos laboratórios; impacto ocupacional de agentes no Brasil; ranking IMD em fonte primária; prazos internos de AGI dos laboratórios.
+26. **Aberdeen Investments — índice "bubble heat"** (23/11/2026, dados até dez/2026): 85 de 100 em novembro de 2026, contra pico de 84 antes do dot-com. RESSALVA: índice proprietário de gestora — régua de comparação, não previsão.
