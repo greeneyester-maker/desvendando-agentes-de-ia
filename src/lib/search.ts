@@ -25,26 +25,27 @@ function blockTexts(bl: BookBlock): string[] {
     case "heading":
     case "paragraph":
     case "quote":
-    case "recap":
-      return [bl.text];
+    case "recap":
+
+      return [stripHtml(bl.text)];
     case "list":
-      return bl.items;
+      return bl.items.map(stripHtml);
     case "figure":
-      return [bl.caption, bl.alt];
+      return [stripHtml(bl.caption), stripHtml(bl.alt)];
     case "question":
-      return [bl.title, bl.text];
+      return [stripHtml(bl.title), stripHtml(bl.text)];
     case "box": {
-      const out = [bl.title, bl.subtitle ?? "", ...bl.rows];
-      if (bl.checklist) out.push(...bl.checklist.items.map((i) => i.text));
+      const out = [stripHtml(bl.title), stripHtml(bl.subtitle ?? ""), ...bl.rows.map(stripHtml)];
+      if (bl.checklist) out.push(...bl.checklist.items.map((i) => stripHtml(i.text)));
       return out;
     }
   }
 }
 
 function blockTitle(ch: Chapter, bl: BookBlock): string {
-  if (bl.type === "heading") return bl.text;
-  if (bl.type === "box") return bl.subtitle ? `${bl.title} — ${bl.subtitle}` : bl.title;
-  return ch.title;
+  if (bl.type === "heading") return stripHtml(bl.text);
+  if (bl.type === "box") return bl.subtitle ? `${stripHtml(bl.title)} — ${stripHtml(bl.subtitle)}` : stripHtml(bl.title);
+  return stripHtml(ch.title);
 }
 
 export const SEARCH_INDEX: IndexEntry[] = (() => {
@@ -55,8 +56,8 @@ export const SEARCH_INDEX: IndexEntry[] = (() => {
       chapterLabel: ch.label,
       blockId: ch.id,
       kind: "chapter",
-      title: ch.title,
-      text: `${ch.title} ${ch.tagline ?? ""}`,
+      title: stripHtml(ch.title),
+      text: `${stripHtml(ch.title)} ${ch.tagline ?? ""}`,
     });
     for (const bl of ch.blocks) {
       const text = blockTexts(bl).join(" \u2014 ");
@@ -83,6 +84,11 @@ export const SEARCH_INDEX: IndexEntry[] = (() => {
   }
   return entries;
 })();
+
+/** Remove tags HTML (<strong> etc.) para o texto cru de busca e snippet. */
+export function stripHtml(s: string): string {
+  return s.replace(/<[^>]+>/g, "");
+}
 
 function norm(s: string) {
   return s

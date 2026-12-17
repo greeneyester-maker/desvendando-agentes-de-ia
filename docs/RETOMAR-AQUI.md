@@ -246,6 +246,7 @@ Meus Projetos\02-Livros\04-Desvendando os Agentes de IA\
 3. Rigor factual: fonte primária no dossiê antes de escrever o parágrafo; lacuna → sinalizar.
 4. Voz: 2ª pessoa, simples, direta, humana, humor seco; "Da Minha Trajetória" só fatos reais.
 5. Ao fechar cada capítulo: `python publicar.py` (sem git), typecheck/build limpos, print de conferência.
+6. **Memória de erros:** todo subagente de validação (fatos ou editorial) LÊ `ERROS-E-CORREÇÕES.md` ANTES de auditar e confere item por item se o erro se repete; achado novo entra no registro no fim da sessão.
 
 ## 5. PRÓXIMO PASSO
 
