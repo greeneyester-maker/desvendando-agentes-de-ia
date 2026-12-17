@@ -10,6 +10,7 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>(
     <div
       ref={ref}
       role="progressbar"
+      aria-label="Progresso de leitura"
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(value)}
