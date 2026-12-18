@@ -289,3 +289,22 @@ Mudanças aplicadas em todos os capítulos, com validação em curso:
 - Scripts do pipeline (5) corrigidos para o caminho novo: `auditar_asteriscos.py`, `gerar_bookdata.py`, `gerar_md.py`, `gerar_txt.py`, `medir_caps.py`. O `publicar.py` usa caminho relativo — nenhuma correção necessária.
 - Repo do site: `Projetos\Livros\04-Desvendando os Agentes de IA\site-livro-4` (git íntegro, sincronizado com origin/main).
 
+---
+
+## 18/12/2026 — RECUPERAÇÃO E OTIMIZAÇÃO DAS REFERÊNCIAS
+
+- **Pasta original inacessível** (dano de metadado NTFS após a reorganização de outro agente;
+  OneDrive com 1.823 downloads falhos). Projeto recuperado por cópia via provider e espelhado
+  no GitHub. **Pendente do usuário:** `chkdsk C: /f` (admin, com reboot) para reparar a pasta
+  original — ou substituí-la pela cópia já validada.
+- **Cópia de trabalho:** `%TEMP%\opencode\livro4-limpo` (fora do OneDrive).
+- **Referências otimizadas em todos os capítulos** (regra nova do autor): formato
+  `Fonte. "Título" (data; amostra). Dado usado no corpo. URL. RESSALVA: ...`. −1.017 linhas no
+  total; fusões: dots no cap 3, dots+FAQ no cap 4, duas Epoch no cap 11; entrada nova [17]
+  Aberdeen no cap 11 (o corpo citava e a lista não tinha).
+- **Conflitos corpo×referência resolvidos:** CBA "três semanas" (não seis); memo do
+  Shopify tornado público (não vazado); "avaliação de mercado que compila a EY" (o corpo
+  prometia mais que a fonte); cap 11 "desloca cerca de 18 milhões" + Dynatrace com os 45%.
+- **Anti-inflação (regra nova):** cortes de números e comentários que só existiam fora do
+  corpo; Cap 8 reduzido a 2.695 palavras (corpo).
+- **Rascunhos das referências:** `%TEMP%\opencode\refs_otimizadas\` (+ PENDENCIAS-CORPO.md).
