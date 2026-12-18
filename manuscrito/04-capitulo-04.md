@@ -86,7 +86,6 @@ A lição que aprendi nessas salas é a que aplico aos agentes: a visão do fund
 
 ---
 ---
----
 
 ## Como responderia?
 
@@ -104,46 +103,46 @@ O Capítulo 5 desce do palco para a plateia: a visão da grande massa — os mil
 
 ## Referências
 
-[1] OpenAI. "Introducing dots" (29/09/2026). openai.com/index/introducing-dots. ("Remarkably capable, always-on agents built to handle everything"; mais de 4.000 aplicativos via plugins.)
+[1] OpenAI. "Introducing dots" (29/09/2026) e FAQ de privacidade, segurança e safety dos dots. "Agentes notavelmente capazes, sempre ativos, construídos para dar conta de tudo"; mais de 4.000 aplicativos via plugins; "os dots podem cometer erros, então sempre revise o trabalho que importa". openai.com/index/introducing-dots; help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs.
 
-[2] AP (via The Hindu BusinessLine, 30/09/2026). "OpenAI unveils dots AI agents as Sam Altman promises always-on AI helper." thehindubusinessline.com/info-tech/openai-unveils-dots-ai-agents-as-sam-altman-promises-always-on-ai-helper/article71526539.ece. (Citação do DevDay: "like an AI helper that always has your back, inspired by the cool versions of what we all watched in movies growing up".)
+[2] AP (via The Hindu BusinessLine, 30/09/2026). "OpenAI unveils dots AI agents as Sam Altman promises always-on AI helper." Citação do DevDay: "como um ajudante de IA que está sempre do seu lado, inspirado nas versões legais do que todos nós assistíamos nos filmes quando crescíamos". thehindubusinessline.com/info-tech/openai-unveils-dots-ai-agents-as-sam-altman-promises-always-on-ai-helper/article71526539.ece.
 
-[3] Anthropic. "Introducing Claude Duet" (21/10/2026). claude.com/resources/articles/claude-duet. ("A new app where Claude works as a proactive agent.") The Verge (Jay Peters, 21/10/2026): the " designed for professionals and small business owners"; a empresa admite que a versão inicial "still might misread a thread or miscalibrate what's urgent" e não é "as strong" em recados pessoais. theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent.
+[3] Anthropic. "Introducing Claude Duet" (21/10/2026). "Um novo app onde o Claude trabalha como um agente proativo", "para profissionais e pequenos empresários" (The Verge, 21/10/2026); a empresa admite que a versão inicial "ainda pode mal interpretar uma thread ou calibrar mal o que é urgente" e não é "tão forte" em recados pessoais. claude.com/resources/articles/claude-duet; theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent.
 
 [4] CBS News. "Anthropic's Dario Amodei: 'I don't think we should train Claude to take away people's agency or tell them what to do'" — prévia do 60 Minutes (12/12/2026; entrevista de Ross Douthat). cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview.
 
-[5] Anthropic — prospecto definitivo 424B4 (19/11/2026; última emenda S-1/A em 17/11/2026), CIK 0002130357. sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm. (US$ 33,2 bi em 9 meses até 30/09/2026; usage-based fees = 79% da receita; mais de 300 mil clientes corporativos; ~80% da receita de clientes corporativos — números lidos por analistas secundários; reconferir no documento antes de publicar.)
+[5] Anthropic — prospecto definitivo 424B4 (19/11/2026; última emenda S-1/A em 17/11/2026), CIK 0002130357. Receita de US$ 33,2 bilhões nos nove meses até 30/09/2026; 79% da receita vinda de uso por token; aproximadamente 80% da receita de clientes corporativos. sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm. RESSALVA: valores lidos por analistas secundários.
 
-[6] OpenAI. "Introducing ChatGPT Wallet" (13/11/2026). openai.com/index/introducing-chatgpt-wallet. (Token de pagamento — número, código de segurança e validade próprios; verificação de segurança por compra; cartão real não compartilhado. No lançamento, só para assinantes Pro nos EUA; parceiros Amex, Chase, Mastercard e Visa.)
+[6] OpenAI. "Introducing ChatGPT Wallet" (13/11/2026). Token de pagamento — número, código de segurança e validade próprios; verificação de segurança por compra; cartão real não compartilhado. openai.com/index/introducing-chatgpt-wallet.
 
 [7] CNBC (13/11/2026). "OpenAI is not taking a cut of transactions to start." cnbc.com/2026/11/13/openai-chatgpt-wallet-dot-purchases.html.
 
-[8] OpenAI. "Bringing dots to more people in ChatGPT" (02/12/2026). openai.com/index/bringing-dots-to-more-people-in-chatgpt. (Dots no plano Plus; 10.000+ plugins; "temporarily extended usage".)
+[8] OpenAI. "Bringing dots to more people in ChatGPT" (02/12/2026). Dots no plano Plus; 10.000+ plugins; uso incluído temporariamente estendido. openai.com/index/bringing-dots-to-more-people-in-chatgpt.
 
-[9] OpenAI. "Introducing dots" (29/09/2026) e FAQ de privacidade, segurança e safety dos dots. openai.com/index/introducing-dots; help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs. ("Dots can still make mistakes, so always review consequential work.")
+[9] The Decoder. "OpenAI CEO Sam Altman sees 'proactive AI' as the next big phase after chatbots and agents" (04/06/2026). the-decoder.com/openai-ceo-sam-altman-sees-proactive-ai-as-the-next-big-phase-after-chatbots-and-agents/. RESSALVA: artigo parcialmente em paywall — citação literal não recuperável; o capítulo usa paráfrase.
 
-[10] The Decoder. "OpenAI CEO Sam Altman sees 'proactive AI' as the next big phase after chatbots and agents" (04/06/2026). the-decoder.com/openai-ceo-sam-altman-sees-proactive-ai-as-the-next-big-phase-after-chatbots-and-agents/. RESSALVA: artigo parcialmente em paywall — citação literal não recuperável; o capítulo usa paráfrase.
+[10] Meta — transcrição oficial do keynote da Connect (23/09/2026). Zuckerberg: "acreditamos que a Muse vai fazer dinheiro para você... estamos por trás disso tornando a Muse grátis para um número enorme de tokens, com a expectativa de que, com o tempo, lucremos com uma pequena taxa sobre transações"; "A peça central da visão do que estamos construindo é a Muse"; "Entregar a superinteligência pessoal está agora ao alcance". stockanalysis.com/stocks/meta/transcripts/759230-meta-connect-2026-opening-keynote/. Réplicas: TechCrunch, TheStreet, moneycontrol.
 
-[11] Meta — transcrição oficial do keynote da Connect (23/09/2026). stockanalysis.com/stocks/meta/transcripts/759230-meta-connect-2026-opening-keynote/. (Zuckerberg: "Muse also has a novel business model. We believe that Muse will make you money, and we're standing behind this by making Muse free for a huge number of tokens with the expectation that over time, we will profit by taking a small fee from transactions."; "The centerpiece of our vision for what we're building is Muse."; "Delivering personal super intelligence is now within reach.") Réplicas: TechCrunch, TheStreet, moneycontrol.
+[11] Meta — transcrição oficial da chamada de resultados do 3º trimestre (21/10/2026). Mais de 10 milhões de setups; compras como uso mais comum; a Meta construindo as ferramentas de comércio para receber dos negócios. s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf. Corroboração: TechCrunch, 21/10/2026 ("Meta says Muse has over 10M users, with shopping a top activity"). techcrunch.com/2026/10/21/meta-says-muse-has-over-10m-users-with-shopping-a-top-activity/.
 
-[12] Meta — transcrição oficial da chamada de resultados do 3º trimestre (21/10/2026). s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf. Corroboração: TechCrunch, 21/10/2026 ("Meta says Muse has over 10M users, with shopping a top activity"). techcrunch.com/2026/10/21/meta-says-muse-has-over-10m-users-with-shopping-a-top-activity/.
+[12] Axios. "Meta debuts Muse, a personal AI agent" (08/09/2026). Wang: "para a grande maioria dos usuários, eles devem conseguir fazer o que precisam dentro do plano gratuito". axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent. RESSALVA: Axios retorna HTTP 403; citação replicada literalmente por 5+ veículos datados de 08/09/2026.
 
-[13] Axios. "Meta debuts Muse, a personal AI agent" (08/09/2026). axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent. (Wang: "For the vast majority of users, they should be able to do what they need to within the free tier.") RESSALVA: Axios retorna HTTP 403; citação replicada literalmente por 5+ veículos datados de 08/09/2026.
+[13] Business Insider (Peter Kafka, 28/09/2026). Análise da MoffettNathanson sobre dados do Federal Reserve de Atlanta: o consumidor médio americano faz 47 pagamentos por mês; 11 adequados a agentes depois de excluir contas automáticas, postos de gasolina e loja física; conclusão dos analistas: a Meta acabaria vendendo anúncios ou assinaturas. businessinsider.com/meta-muse-shopping-ecommerce-ads-mark-zuckerberg-2026-9. RESSALVA: análise de consultoria.
 
-[14] Business Insider (Peter Kafka, 28/09/2026). "Meta Muse shopping ecommerce ads" — análise da MoffettNathanson sobre dados do Federal Reserve de Atlanta: 47 pagamentos/mês do consumidor médio; 11 adequados a agentes depois de excluir contas automáticas, postos e loja física. businessinsider.com/meta-muse-shopping-ecommerce-ads-mark-zuckerberg-2026-9.
+[14] Bloomberg. "SpaceXAI unveils Grok Bot to work like a team of AI agents" (Carmen Arroyo, 11/08/2026). bloomberg.com/news/articles/2026-08-11/spacexai-unveils-grok-bot-to-work-like-a-team-of-ai-agents.
 
-[15] Bloomberg. "SpaceXAI unveils Grok Bot to work like a team of AI agents" (Carmen Arroyo, 11/08/2026) — manchete. bloomberg.com/news/articles/2026-08-11/spacexai-unveils-grok-bot-to-work-like-a-team-of-ai-agents. ("Digital labor" é caracterização do setor, não citação da Bloomberg.)
+[15] Elon Musk no X (11/11/2026): "Contrate o Grok @Bot como colega e dê a ele as suas tarefas mais difíceis!" x.com/elonmusk/status/2120584535423565889.
 
-[16] Elon Musk no X (11/11/2026): "Hire Grok @Bot as a colleague and give it your hardest tasks!" x.com/elonmusk/status/2120584535423565889.
+[16] Elon Musk no X (01/11/2026): "O custo de servir o Grok Bot era insustentavelmente alto em relação à receita." x.com/elonmusk/status/2116992258520064397. Cobertura: TechCrunch, 02/11/2026, "Elon Musk throttles Grok Bot limits due to unsustainably high costs". techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/.
 
-[17] Elon Musk no X (01/11/2026): "The cost of serving Grok Bot was unsustainably high relative to revenue." x.com/elonmusk/status/2116992258520064397. Cobertura: TechCrunch, 02/11/2026, "Elon Musk throttles Grok Bot limits due to unsustainably high costs" — a frase responde a reclamações sobre limites já apertados. techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/.
+[17] SpaceX Super Intelligence — documentação de preços e assinaturas (vigente em 16/12/2026). Premium US$ 30 / Super US$ 100 / Ultra US$ 200; pool semanal compartilhado, "not a separate additive pool". docs.grok.com/x-subscription/pricing. RESSALVA: preços de fornecedor.
 
-[18] SpaceX Super Intelligence — documentação de preços e assinaturas (vigente em 16/12/2026). docs.grok.com/x-subscription/pricing. (Premium US$ 30 / Super US$ 100 / Ultra US$ 200; pool semanal compartilhado, "not a separate additive pool".)
+[18] WIRED (Julian Chokkattu, 29/09/2026). "OpenAI's Dots Are Always-On AI Agents—and Its Answer to Meta's Muse." wired.com/story/openai-dots-always-on-ai-agents-that-proactively-help/.
 
-[19] WIRED (Julian Chokkattu, 29/09/2026). "OpenAI's Dots Are Always-On AI Agents—and Its Answer to Meta's Muse." wired.com/story/openai-dots-always-on-ai-agents-that-proactively-help/.
+[19] Reuters (wire, 29/09/2026). "OpenAI takes on Meta with always-on dots agent in enterprise AI push." (Deepa Seetharaman e Aditya Soni.) Corrida pelo mercado corporativo e pelo direito de vender a IA que trabalha sozinha. reuters.com.
 
-[20] Reuters (wire, 29/09/2026). "OpenAI takes on Meta with always-on dots agent in enterprise AI push." (Deepa Seetharaman e Aditya Soni.)
+[20] Fortune (23/11/2026). "Alexandr Wang: Meta's chief AI officer says superintelligence is arriving." Post original: x.com/alexandr_wang/status/2124636606959345776, 22/11/2026. fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff.
 
-[21] Fortune (23/11/2026). "Alexandr Wang: Meta's chief AI officer says superintelligence is arriving." fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff. (Post original: x.com/alexandr_wang/status/2124636606959345776, 22/11/2026.)
+[21] Reuters (wire, 08/09/2026). "Meta launches AI agent that can access other apps to send emails, make payments." Testes internos: travamentos e exposição não autorizada de dados sensíveis. reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08.
 
-[22] Reuters (wire, 08/09/2026). "Meta launches AI agent that can access other apps to send emails, make payments." reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08. (Testes internos: travamentos e exposição não autorizada de dados sensíveis.)
+> Nota do revisor: 22 referências antes, 21 depois. Fusão: as antigas [1] ("Introducing dots") e [9] ("Introducing dots" + FAQ de privacidade/segurança) foram fundidas numa única entrada — mesmo documento de lançamento, duas URLs, sustentando o mesmo fato (a promessa dos dots e o pedido oficial de revisão). Numeração refeita. Cortes de conteúdo ausente no corpo: "mais de 300 mil clientes corporativos" e a instrução de processo "reconferir no documento antes de publicar" em [5] (mantive apenas "valores lidos por analistas secundários", que é informação de procedência); restrição a assinantes Pro e parceiros de bandeira em [6]; a observação de que "digital labor" é caracterização do setor em [14].

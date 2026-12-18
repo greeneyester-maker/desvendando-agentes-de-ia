@@ -90,7 +90,6 @@ A mesma coreografia vale para agentes, com uma agravante: o analista de 2017 err
 
 ---
 ---
----
 
 ## Como responderia?
 
@@ -108,32 +107,32 @@ O Capítulo 4 sobe da oficina para a sala de reuniões: a visão dos fundadores 
 
 ## Referências
 
-[1] Anthropic. "Claude Duet Safety, Privacy, and Security" (23/10/2026, atualizado em 10/12/2026). claude.com/resources/articles/claude-duet-safety-privacy-and-security. (Senhas, cookies e tokens fora da memória; ações proibidas mesmo com aprovação; fadiga de aprovação; "uma salvaguarda entre várias" contra injeção.)
+[1] Anthropic. "Claude Duet Safety, Privacy, and Security" (23/10/2026, atualizado em 10/12/2026). Senhas, cookies e tokens fora da memória; ações proibidas mesmo com aprovação; fadiga de aprovação; defesas contra injeção como "uma salvaguarda entre várias". claude.com/resources/articles/claude-duet-safety-privacy-and-security.
 
-[2] Anthropic. "Get started with Claude Duet" (Help Center, vigente em 16/12/2026). support.claude.com/en/articles/17631495-get-started-with-claude-duet. (Memória da conta Claude; conectores nomeados; trabalho proativo conta no limite semanal.)
+[2] Anthropic. "Get started with Claude Duet" (Help Center, vigente em 16/12/2026). Usa a memória, as habilidades e os conectores já configurados na conta Claude, com reset do que ele lembra; trabalho proativo conta no limite semanal. support.claude.com/en/articles/17631495-get-started-with-claude-duet.
 
-[3] OpenAI. "Get started with your dot" e FAQ dos dots (Help Center, vigente em 16/12/2026). help.openai.com/en/articles/20001530 e /20001529. (Memórias que o usuário não pode ver/apagar individualmente; prompt injection; take over; limite diário.)
+[3] OpenAI. "Get started with your dot" e FAQ dos dots (Help Center, vigente em 16/12/2026). Memórias do dot que o usuário não pode ver, apagar ou modificar individualmente — a única forma de excluí-las é deletar o dot inteiro, e ainda assim os arquivos sobrevivem; descrição do ataque de injeção de prompt; take over em ações sensíveis. help.openai.com/en/articles/20001530 e /20001529.
 
-[4] OpenAI. "Introducing ChatGPT Wallet" (13/11/2026). openai.com/index/introducing-chatgpt-wallet. (Token de pagamento com verificação de segurança; cartão real não compartilhado.)
+[4] OpenAI. "Introducing ChatGPT Wallet" (13/11/2026). Token de pagamento com número, código de segurança e validade próprios; verificação de segurança em cada compra; cartão real não compartilhado. openai.com/index/introducing-chatgpt-wallet.
 
-[5] OpenAI. "Designing agents to resist prompt injection" (11/03/2026). openai.com/index/designing-agents-to-resist-prompt-injection. (Ataque real funcionou em 50% dos testes.)
+[5] OpenAI. "Designing agents to resist prompt injection" (11/03/2026). Um ataque real testado funcionou em 50% das vezes. openai.com/index/designing-agents-to-resist-prompt-injection.
 
-[6] Meta. "Introducing Muse, your personal AI agent" (08/09/2026). about.fb.com/news/2026/09/introducing-muse-personal-ai-agent. (Secure VM; sem visibilidade de senhas e formas de pagamento.)
+[6] Meta. "Introducing Muse, your personal AI agent" (08/09/2026). Muse Secure VM; sem visibilidade de senhas e formas de pagamento. about.fb.com/news/2026/09/introducing-muse-personal-ai-agent.
 
-[7] Meta. Documentação da Muse (vigente em 16/12/2026). meta.com/help/superintelligence/2225571704857152 (memória MEMORY.md, "esquecer na medida do possível") e /1687253048996149 (conectores; conectores personalizados não revisados).
+[7] Meta. Documentação da Muse (vigente em 16/12/2026). Memória em MEMORY.md, arquivo que você pode ler e editar à mão; esquecer "na medida do possível", com a Muse podendo "ainda lembrar" o que aprendeu com o que foi deletado; conectores personalizados criados pelo agente não passam por revisão da Meta. meta.com/help/superintelligence/2225571704857152 e /1687253048996149.
 
-[8] Meta. Blog de segurança da Muse (08/09/2026). security.muse.ai/blog. (Sentinel como única autoridade de permissão; aprovações como capacidades estritas; tokens reais invisíveis ao agente.)
+[8] Meta. Blog de segurança da Muse (08/09/2026). Sentinel como única autoridade de permissão; aprovações como capacidades estritas; tokens reais invisíveis ao agente. security.muse.ai/blog.
 
-[9] SpaceX Super Intelligence (a antiga xAI). Documentação do Grok Bot (vigente em 16/12/2026). docs.x.ai/grok-bot/overview, /how-grok-bot-works, /bots, /vault, /approvals-security-and-privacy, /faq. (Computador compartilhado por todos os Bots; memória por Bot; Auto Review; aprovações que expiram em ~30 minutos; Vault; "não use Bots separados como fronteira de segurança".)
+[9] SpaceX Super Intelligence (a antiga xAI). Documentação do Grok Bot (vigente em 16/12/2026). Computador na nuvem compartilhado por todos os Bots da conta; memória por Bot; Auto Review ligado por padrão; aprovações de trabalho iniciado sem você expiram em cerca de trinta minutos; Vault write-only; "não use Bots separados como fronteira de segurança"; as chaves de autorização nunca chegam ao Bot. docs.x.ai/grok-bot/overview, /how-grok-bot-works, /bots, /vault, /approvals-security-and-privacy, /faq.
 
-[10] OpenAI. "Bringing dots to more people in ChatGPT" (02/12/2026). openai.com/index/bringing-dots-to-more-people-in-chatgpt/. (10.000+ plugins; sequência 4.000 → 10.000+.)
+[10] OpenAI. "Bringing dots to more people in ChatGPT" (02/12/2026) e "Introducing dots" (29/09/2026). 4.000 aplicativos no lançamento, número que passou de 10.000 em dezembro; computador em nuvem próprio. openai.com/index/bringing-dots-to-more-people-in-chatgpt; openai.com/index/introducing-dots.
 
-[11] OpenAI. "Introducing dots" (29/09/2026). openai.com/index/introducing-dots. (4.000 aplicativos no lançamento; computador em nuvem próprio.)
+[11] Anthropic. "Introducing Claude Duet" (21/10/2026) e "Claude Duet is out of research preview" (10/12/2026). Mais de 15 mil conectores e plugins no marketplace em 10/12/2026; "Claude Duet checks your connected accounts every few hours, because checking nonstop would use up your plan's limits much faster". claude.com/resources/articles/claude-duet; claude.com/changelog/claude-duet-out-of-research-preview.
 
-[12] Anthropic. "Introducing Claude Duet" (21/10/2026) e "Claude Duet is out of research preview" (10/12/2026). claude.com/resources/articles/claude-duet; claude.com/changelog/claude-duet-out-of-research-preview. (15.000+ conectores e plugins no marketplace, 10/12/2026; no artigo de lançamento: "Claude Duet checks your connected accounts every few hours, because checking nonstop would use up your plan's limits much faster".)
+[12] Google. Blog de segurança do Google (23/04/2026). Injeção indireta de prompt: site, e-mail ou documento com instruções maliciosas. blog.google/security/prompt-injections-web.
 
-[13] Google. Blog de segurança do Google (23/04/2026). blog.google/security/prompt-injections-web. (Injeção indireta de prompt: site, e-mail ou documento com instruções maliciosas.)
+[13] Meta. "Muse — your personal AI agent" (vigente em 16/12/2026). "Muse Secure VM... protegido por camadas de defesa"; "se a tarefa precisa de uma ferramenta que não existe, o seu agente a constrói para você"; trilha de auditoria. ai.meta.com/muse.
 
-[14] Meta. "Muse — your personal AI agent" (vigente em 16/12/2026). ai.meta.com/muse. ("Muse Secure VM... protegido por camadas de defesa"; "If a task needs a tool that doesn't exist, your agent builds it for you"; trilha de auditoria.)
+[14] Anthropic. "One memory across chat, Claude Duet, and Claude Cowork" (Help Center, vigente em 16/12/2026). O Duet "também guarda algumas notas de trabalho que não aparecem nas suas configurações". support.claude.com/en/articles/11817273.
 
-[15] Anthropic. "One memory across chat, Claude Duet, and Claude Cowork" (Help Center, vigente em 16/12/2026). support.claude.com/en/articles/11817273. ("It also keeps some working notes that don't appear in Settings".)
+> Nota do revisor: 15 referências antes, 14 depois. Fusão: as antigas [10] ("Bringing dots to more people in ChatGPT") e [11] ("Introducing dots") foram fundidas numa única entrada, porque sustentam o mesmo fato — o tamanho do ecossistema de aplicativos dos dots (4.000 no lançamento, mais de 10.000 em dezembro) — e a numeração foi refeita. Corte: "limite diário" no parêntese dos dots [3], número que não aparece no corpo do Capítulo 3.

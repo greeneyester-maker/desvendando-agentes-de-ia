@@ -18,7 +18,6 @@ A pontuação não é certificado: é fotografia do dia. O mesmo checklist, apli
 
 ### O que o agente enxerga hoje — e o que a tarefa exige?
 
-*Pergunta para você: neste bloco, o que o seu agente pode ler hoje, e o que ele deveria poder ler?*
 
 Este bloco existe porque o dado é o alicerce, e alicerce não se compensa com modelo melhor. A pesquisa da Google Cloud com o MIT Technology Review Insights mediu, em agosto de 2026, que as organizações dão aos agentes acesso a apenas 45% dos seus dados — e que 51% confiam na precisão das decisões dos agentes, número que cai para 22% entre as que expõem 30% ou menos. Agente com metade da empresa na cabeça entrega metade da empresa, com a segurança de quem entregaria tudo.
 
@@ -37,7 +36,6 @@ Os itens:
 
 ### Qual é a lista do "nunca" — e onde ela está escrita?
 
-*Pergunta para você: neste bloco, o que o seu agente não pode fazer, e quem pode pará-lo?*
 
 Este bloco existe porque as travas já existem — e quase ninguém as abre. Os manuais citados neste livro — Claude Code, Codex, Muse e Grok Bot — trazem lista de permissão, escopos de aprovação, modo protegido (a "areia" dos manuais) e autoridade separada; a CISA, o NIST e a ISACA já transformaram isso em padrão de segurança publicado. O que falta, do lado de cá, é alguém que leia o manual antes de conectar a primeira ferramenta. E a regra que vale para todos os blocos: permissão não pode depender da sua atenção — ela precisa estar no desenho.
 
@@ -56,7 +54,6 @@ Os itens:
 
 ### Quem confere o que o agente fez — e com que periodicidade?
 
-*Pergunta para você: neste bloco, qual é o ritual de verificação — e o que ele faz quando você não está?*
 
 Este bloco existe porque supervisão sem rotina vira carimbo. A Anthropic mediu, em março de 2026, que seus usuários aceitam 93% dos prompts de permissão — a fadiga de aprovação, o estado em que as pessoas param de prestar atenção no que aprovam. E o relatório final do Sandbox Regulatório da ANPD encerrou a discussão em novembro de 2026: a supervisão de inteligência artificial "não pode se basear apenas em declarações de conformidade documental, exigindo testes empíricos rigorosos e o confronto entre o desenho tecnológico e o comportamento observado dos sistemas". Promessa não é controle.
 
@@ -75,7 +72,6 @@ Os itens:
 
 ### O que muda no resultado — e como se prova sem sensação?
 
-*Pergunta para você: neste bloco, o que o agente melhorou, e o número que prova?*
 
 Este bloco existe porque a diferença entre o caso medido e o caso anunciado é o método — grupo de controle, escopo declarado, humano com poder de veto. A pesquisa da Upwork Research Institute resumiu o campo em junho de 2026: "a convicção está à frente da prova". E a medida que importa não é o login: é quanto do resultado a pessoa mantém, o que ela desfaz e o que o negócio ganhou.
 
@@ -121,13 +117,13 @@ Reaplique o checklist daqui a 30 dias. Se a pontuação não subiu, o agente nã
 
 ## Como responderia?
 
-*Pergunta para você: O que o seu agente pode ler hoje — e o que ele deveria poder ler? (no bloco "O dado que o agente lê")*
+*O que o seu agente pode ler hoje — e o que ele deveria poder ler? (no bloco "O dado que o agente lê")*
 
-*Pergunta para você: Qual é a lista do "nunca" do seu agente — e quem pode pará-lo? (no bloco "O limite do que ele pode tocar")*
+*Qual é a lista do "nunca" do seu agente — e quem pode pará-lo? (no bloco "O limite do que ele pode tocar")*
 
-*Pergunta para você: Qual é o ritual de verificação — e o que ele faz quando você não está? (no bloco "A supervisão que não é carimbo")*
+*Qual é o ritual de verificação — e o que ele faz quando você não está? (no bloco "A supervisão que não é carimbo")*
 
-*Pergunta para você: O que muda no resultado — e como se prova sem sensação? (no bloco "O retorno que dá para mostrar")*
+*O que muda no resultado — e como se prova sem sensação? (no bloco "O retorno que dá para mostrar")*
 
 ---
 
@@ -143,9 +139,9 @@ Este volume foi escrito por uma pessoa com uma máquina, e a máquina errou. Esc
 
 O processo, em dezembro de 2026: cada capítulo começou com um agente de pesquisa conferindo fontes primárias — transcrições, filings, documentação oficial, relatórios com amostra declarada —, e só depois veio a redação. Em seguida, dois auditores independentes leram o texto: um de fatos, um de forma. O de fatos devolveu, no Capítulo 8, a necessidade de separar três funcionalidades do Itaú que eu havia fundido; no Capítulo 10, a correção de um número — 40% de um estudo que, na versão publicada, é 32%; no Capítulo 11, uma citação atribuída a um relatório que não a contém. O de forma devolveu voz, ritmo e formato — e a ponte para os próximos volumes, que eu havia prometido e esquecido de escrever.
 
-Ao fim, trinta e quatro erros estavam catalogados, corrigidos e registrados — com a fonte, a data e a regra que impede a repetição. Esse registro é público, no repositório do livro, e é a parte de que mais me orgulho: não porque o livro tem erros, mas porque eles estão à vista.
+Ao fim, cinquenta e cinco erros estavam catalogados, corrigidos e registrados — com a fonte, a data e a regra que impede a repetição. Esse registro é público, no repositório do livro, e é a parte de que mais me orgulho: não porque o livro tem erros, mas porque eles estão à vista.
 
-O que a máquina fez: pesquisa, conferência, contagem, varredura, paciência. O que ela não fez: escolher o caso, julgar a fonte, decidir o tom e responder pelo texto. A r?gua deste livro — quem configura, responde — vale para o agente que você vai ligar e valeu para o que me ajudou a escrevê-lo. A assinatura no fim é minha.
+O que a máquina fez: pesquisa, conferência, contagem, varredura, paciência. O que ela não fez: escolher o caso, julgar a fonte, decidir o tom e responder pelo texto. A régua deste livro — quem configura, responde — vale para o agente que você vai ligar e valeu para o que me ajudou a escrevê-lo. A assinatura no fim é minha.
 
 ## Referências
 

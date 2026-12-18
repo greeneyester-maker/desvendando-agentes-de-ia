@@ -100,7 +100,6 @@ A mesma lição, um ano depois, servia para os agentes: a demo é o pico da expe
 
 ---
 ---
----
 
 ## Como responderia?
 
@@ -118,46 +117,48 @@ O Capítulo 3 desce da montanha do hype para a oficina: o que um agente realment
 
 ## Referências
 
-[1] OpenAI. "Introducing dots" (29/09/2026). openai.com/index/introducing-dots. ("Remarkably capable, always-on agents built to handle everything.") Sam Altman no X, mesmo dia (x.com/sama/status/2104995014208258235): "A new way to use AI that works 24/7 for you." Disponibilidade ampliada ao plano Plus em 02/12/2026 (openai.com/index/bringing-dots-to-more-people-in-chatgpt).
+[1] OpenAI. "Introducing dots" (29/09/2026) e Sam Altman no X, mesmo dia; ampliação ao plano Plus em 02/12/2026. "Agentes notavelmente capazes, sempre ativos, construídos para lidar com tudo"; "uma nova forma de usar a IA que funciona 24 horas por dia para você". openai.com/index/introducing-dots; x.com/sama/status/2104995014208258235; openai.com/index/bringing-dots-to-more-people-in-chatgpt.
 
-[2] Ars Technica. "DoorDash says outside AI agents have only led to hundreds of orders so far" (30/10/2026). arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far. *Número cumulativo de conector MCP em beta; exclui a IA própria da empresa.*
+[2] Ars Technica. "DoorDash says outside AI agents have only led to hundreds of orders so far" (30/10/2026). Agentes de IA externos geraram apenas "centenas de pedidos". arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far. RESSALVA: número cumulativo de conector MCP em beta; exclui a IA própria da empresa.
 
-[3] Gartner. "Hype Cycle for Emerging Technologies" (artigo de 08/09/2025, atualizado em 30/04/2026). gartner.com/en/articles/hype-cycle-for-emerging-technologies. ("Expectativas irreais"; fase "Peak of Inflated Expectations"; "drop-off of interest" quando a tecnologia "inevitably fails to meet those unrealistic expectations".)
+[3] Gartner. "Hype Cycle for Emerging Technologies" (artigo de 08/09/2025, atualizado em 30/04/2026). "Expectativas irreais"; pico das expectativas inflacionadas; "queda de interesse" quando a tecnologia "inevitavelmente falha em cumprir essas expectativas irreais". gartner.com/en/articles/hype-cycle-for-emerging-technologies. RESSALVA: consultoria.
 
-[4] CNN Business. "Meta says its Muse AI agent can do things for you. I put it to the test" (23/09/2026). cnn.com/2026/09/23/tech/meta-muse-ai-agent. (2,5 milhões de downloads; app gratuito mais baixado da App Store — Sensor Tower.)
+[4] CNN Business. "Meta says its Muse AI agent can do things for you. I put it to the test" (23/09/2026). Aplicativo gratuito mais baixado da App Store do iPhone, com 2,5 milhões de downloads desde o lançamento. cnn.com/2026/09/23/tech/meta-muse-ai-agent. RESSALVA: contagem de rastreador de mercado (Sensor Tower).
 
-[5] Fortune. "Mark Zuckerberg says Meta's Muse AI agent is adding users…" (22/10/2026). fortune.com/2026/10/22/mark-zuckerberg-meta-muse-stripe-credit-limit-shopping. (Mais de 10 milhões de usuários "configuraram" a Muse nos EUA e Canadá; pedido à Stripe para elevar limites de crédito.)
+[5] Fortune. "Mark Zuckerberg says Meta's Muse AI agent is adding users…" (22/10/2026). Mais de 10 milhões de usuários "configuraram" a Muse nos EUA e no Canadá; a Meta pediu à Stripe a elevação dos limites de crédito. fortune.com/2026/10/22/mark-zuckerberg-meta-muse-stripe-credit-limit-shopping. RESSALVA: número da empresa.
 
-[6] The Next Web. "Mark Zuckerberg says billions of people will have personal AI agents in five years" (30/07/2026). thenextweb.com/news/mark-zuckerberg-billions-personal-ai-agents-five-years. (Call de 29/07/2026; o "24/7" está na mesma chamada, coberta pela TechCrunch.)
+[6] The Next Web. "Mark Zuckerberg says billions of people will have personal AI agents in five years" (30/07/2026). Em cinco anos, bilhões de pessoas com "um agente pessoal que entende seus objetivos". thenextweb.com/news/mark-zuckerberg-billions-personal-ai-agents-five-years.
 
-[7] Fortune. "Alexandr Wang: Meta's chief AI officer says superintelligence is arriving" (23/11/2026). fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff. (Ensaio postado no X em 22/11/2026.)
+[7] Fortune. "Alexandr Wang: Meta's chief AI officer says superintelligence is arriving" (23/11/2026). "A superinteligência está chegando"; modelos "inteligentes o suficiente para automatizar toda a pesquisa de IA". fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff.
 
-[8] Podcast Moonshots com Peter Diamandis, episódio 220 (publicado em 06/01/2026; gravado em 22/12/2025). youtube.com/watch?v=RSNuB9pj9P8. ("I think we'll hit AGI next year in 2026"; "I call AI and robotics the supersonic tsunami".)
+[8] Podcast Moonshots com Peter Diamandis, episódio 220 (publicado em 06/01/2026; gravado em 22/12/2025). Musk fixa a AGI para 2026, num "tsunami supersônico" que atinge primeiro o colarinho branco. youtube.com/watch?v=RSNuB9pj9P8. RESSALVA: declaração de executivo em podcast.
 
-[9] Replit — incidente com o agente apagando banco de produção (jul/2025). CEO Amjad Masad no X, 20/07/2025: x.com/amasad/status/1946986468586721478 ("Unacceptable and should never be possible."). Cobertura: Tom's Hardware, Business Insider e The Register (theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/).
+[9] Replit — incidente com o agente apagando banco de produção (jul/2025). CEO Amjad Masad no X, 20/07/2025: "inaceitável e algo que nunca deveria ser possível"; o backup salvou os dados. x.com/amasad/status/1946986468586721478; theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/.
 
-[10] Klarna. Comunicado "AI handles two-thirds of customer service chats" (27/02/2024). klarna.com/international/press/. ("Doing the equivalent work of 700 full-time agents.") Bloomberg, 08/05/2025: bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service. (CEO Sebastian Siemiatkowski: "cost unfortunately seems to have been a too predominant evaluation factor… lower quality".) Esclarecimento posterior da Klarna registrado pela Business Insider (03/09/2025).
+[10] Klarna. Comunicado "AI handles two-thirds of customer service chats" (27/02/2024) e Bloomberg, 08/05/2025. "O trabalho equivalente de 700 agentes em tempo integral"; o CEO Sebastian Siemiatkowski admite que o corte de custo foi "um fator de avaliação predominante demais" e que a qualidade caiu. klarna.com/international/press/; bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service. RESSALVA: números da empresa.
 
-[11] AP News. "Deloitte agrees to partially refund Australian government over AI report with invented citations" (07/10/2025). apnews.com/article/australia-ai-errors-deloitte-ab54858680ffc4ae6555b31c8fb987f3. Desculpas: AFR, 12/10/2025 ("'Oversight was not followed': Deloitte apologises for AI report").
+[11] AP News. "Deloitte agrees to partially refund Australian government over AI report with invented citations" (07/10/2025). Relatório com citações inexistentes e referência falsa atribuída a um tribunal; revisão, desculpas e devolução parcial dos honorários. apnews.com/article/australia-ai-errors-deloitte-ab54858680ffc4ae6555b31c8fb987f3. Desculpas: AFR, 12/10/2025 ("'Oversight was not followed': Deloitte apologises for AI report").
 
-[12] Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149 (14/02/2024). canlii.org/en/bc/bccrt/doc/2024/2024bccrt149. ("This is a remarkable submission.")
+[12] Civil Resolution Tribunal of British Columbia. Moffatt v. Air Canada, 2024 BCCRT 149 (14/02/2024). Air Canada responsabilizada pelo chatbot; a alegação de "entidade legal separada" chamada de "notável". canlii.org/en/bc/bccrt/doc/2024/2024bccrt149.
 
 [13] The Information (Aaron Holmes). "A Reality Check on Agents" (21/10/2025). theinformation.com/newsletters/applied-ai/reality-check-agents.
 
-[14] Bloomberg (opinião, Parmy Olson). "AI Agents Are a Solution Looking for a Problem" (09/11/2026). bloomberg.com/opinion/articles/2026-11-09. (Commonwealth Bank reverteu plano de cortar 45 pessoas do atendimento após "enxurrada de ligações".)
+[14] Bloomberg (opinião, Parmy Olson). "AI Agents Are a Solution Looking for a Problem" (09/11/2026). Agentes como "uma solução à procura de um problema"; a implantação gerou uma enxurrada de ligações de usuários. bloomberg.com/opinion/articles/2026-11-09. RESSALVA: artigo de opinião.
 
-[15] Bloomberg. "AI Agents Have Yet to Disrupt Uber, DoorDash or Online Travel" (10/11/2026). bloomberg.com/news/newsletters/2026-11-10. ("Most consumers just aren't using them the way their creators intended.")
+[15] Bloomberg. "AI Agents Have Yet to Disrupt Uber, DoorDash or Online Travel" (10/11/2026). "A maioria dos consumidores simplesmente não usa os agentes da forma como seus criadores pretendem." bloomberg.com/news/newsletters/2026-11-10.
 
-[16] Ars Technica. "AI coding agents generate more code, but not more software" (09/10/2026). arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software.
+[16] Ars Technica. "AI coding agents generate more code, but not more software" (09/10/2026). Agentes de código geram mais código, mas não mais software. arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software.
 
-[17] McKinsey. "The State of AI in 2026: On the Road to ROI" (25/08/2026; campo 04/05–08/06/2026, n=1.719). mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai. (40% das grandes organizações escalando agentes, ante 27% no ano anterior; menores organizações em 22%.)
+[17] McKinsey. "The State of AI in 2026: On the Road to ROI" (25/08/2026; campo 04/05–08/06/2026, n=1.719). 40% das grandes organizações escalando agentes, contra 27% no ano anterior; as menores emperram em 22%. mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai.
 
-[18] Gartner. "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027" (25/06/2025). gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027.
+[18] Gartner. "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027" (25/06/2025). Mais de 40% dos projetos de IA agêntica cancelados até 2027; 33% dos softwares empresariais com IA agêntica até 2028; 15% das decisões diárias de trabalho autônomas até 2028. gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027. RESSALVA: consultoria; previsão.
 
-[19] Gartner. Webinar "Agentic AI: Inconvenient Truths About Cost and Skills" (gravado em 25/06/2026). gartner.com/en/webinar/877788. (Frase da descrição oficial: "production reality brings a sobering hangover".)
+[19] Gartner. Webinar "Agentic AI: Inconvenient Truths About Cost and Skills" (gravado em 25/06/2026). "A realidade da produção traz uma ressaca sóbria." gartner.com/en/webinar/877788. RESSALVA: consultoria; material de webinar.
 
-[20] Anthropic. "Claude Duet is out of research preview" (10/12/2026). claude.com/changelog/claude-duet-out-of-research-preview. (153 países; planos Pro, Max, Ultra e Team.)
+[20] Anthropic. "Claude Duet is out of research preview" (10/12/2026). Disponível em 153 países para assinantes dos planos Pro, Max, Ultra e Team. claude.com/changelog/claude-duet-out-of-research-preview.
 
-[21] SpaceX Super Intelligence (a antiga xAI). "Introducing Grok Bot" (11/08/2026). grok.com/news/introducing-grok-bot. Versão 1.0 em 11/11/2026.
+[21] SpaceX Super Intelligence (a antiga xAI). "Introducing Grok Bot" (11/08/2026). Beta em 11/08; versão 1.0 em 11/11/2026. grok.com/news/introducing-grok-bot.
 
-[22] Reuters. "Meta launches AI agent that can access other apps to send emails, make payments" (08/09/2026). reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08. (Testes internos: travamentos e exposição não autorizada de dados sensíveis; nome interno do produto: Hatch.)
+[22] Reuters. "Meta launches AI agent that can access other apps to send emails, make payments" (08/09/2026). Testes internos da Meta mostraram a Muse travando e expondo dados sensíveis. reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08.
+
+> Nota do revisor: 22 referências antes e depois — nenhuma fusão ou remoção. Cortes de conteúdo que não aparece no corpo: o "24/7" coberto pela TechCrunch em [6]; o esclarecimento posterior da Klarna registrado pela Business Insider em [10]; o nome interno Hatch em [22].

@@ -110,7 +110,6 @@ Quando o mercado começou a falar de agentes, em 2026, o frio na barriga não fo
 
 ---
 ---
----
 
 ## Como responderia?
 
@@ -128,34 +127,36 @@ O Capítulo 2 acelera a história: como os agentes saíram de quatro lançamento
 
 ## Referências
 
-[1] OpenAI. "ChatGPT" (anúncio de lançamento, 30/11/2022). openai.com/index/chatgpt.
+[1] OpenAI. "ChatGPT" (anúncio de lançamento, 30/11/2022). Estreia pública do ChatGPT; um milhão de usuários em cinco dias. openai.com/index/chatgpt.
 
-[2] GitHub. "Introducing GitHub Copilot, your AI pair programmer" (29/06/2021) e "GitHub Copilot is generally available to all developers" (21/06/2022). github.blog.
+[2] GitHub. "Introducing GitHub Copilot, your AI pair programmer" (29/06/2021) e "GitHub Copilot is generally available to all developers" (21/06/2022). Preview técnica e disponibilidade geral, a dez dólares por mês. github.blog.
 
-[3] Microsoft. "Introducing Microsoft 365 Copilot: your copilot for work" (16/03/2023). blogs.microsoft.com.
+[3] Microsoft. "Introducing Microsoft 365 Copilot: your copilot for work" (16/03/2023). IA dentro dos aplicativos que você já usava. blogs.microsoft.com.
 
-[4] OpenAI. "ChatGPT release notes" (23/03/2023 — plugins; 06/07/2023 — Code Interpreter). help.openai.com/en/articles/6825453.
+[4] OpenAI. "ChatGPT release notes" (23/03/2023 — plugins; 06/07/2023 — Code Interpreter para todos os assinantes Plus). Chat consultando a internet em tempo real e rodando código. help.openai.com/en/articles/6825453.
 
-[5] Anthropic. "Introducing computer use for Claude 3.5 Sonnet" (22/10/2024). anthropic.com/news/3-5-models-and-computer-use.
+[5] Anthropic. "Introducing computer use for Claude 3.5 Sonnet" (22/10/2024). Primeiro modelo de fronteira a operar o computador publicamente, em beta pública. anthropic.com/news/3-5-models-and-computer-use.
 
-[6] Google. "Introducing Gemini 2.0: our new AI model for the agentic era" (11/12/2024). blog.google. (Detalhe do Project Mariner: TechCrunch, 11/12/2024.)
+[6] Google. "Introducing Gemini 2.0: our new AI model for the agentic era" (11/12/2024). A "era agêntica"; projetos Astra, Mariner e Jules. blog.google. (Detalhe do Project Mariner: TechCrunch, 11/12/2024.)
 
-[7] Anthropic. "Building effective agents" (19/12/2024). anthropic.com/engineering/building-effective-agents.
+[7] Anthropic. "Building effective agents" (19/12/2024). Definição de agente: os LLMs dirigem dinamicamente seus próprios processos e uso de ferramentas. anthropic.com/engineering/building-effective-agents.
 
-[8] OpenAI. "Introducing Operator" (23/01/2025). openai.com/index/introducing-operator.
+[8] OpenAI. "Introducing Operator" (23/01/2025). Agente com navegador próprio, em research preview. openai.com/index/introducing-operator.
 
-[9] OpenAI. "Introducing ChatGPT agent" (17/07/2025). openai.com/index/introducing-chatgpt-agent.
+[9] OpenAI. "Introducing ChatGPT agent" (17/07/2025). A IA que "pensa e age", usando ferramentas para pesquisas, reservas e apresentações. openai.com/index/introducing-chatgpt-agent.
 
-[10] Microsoft. "Vibe working: introducing Agent Mode and Office Agent in Microsoft 365 Copilot" (29/09/2025). microsoft.com/en-us/copilot/blog.
+[10] Microsoft. "Vibe working: introducing Agent Mode and Office Agent in Microsoft 365 Copilot" (29/09/2025). Agent Mode no Excel e no Word, dentro do programa Frontier. microsoft.com/en-us/copilot/blog.
 
-[11] SpaceX Super Intelligence. "Introducing Grok Bot" (11/08/2026). grok.com/news/introducing-grok-bot.
+[11] SpaceX Super Intelligence. "Introducing Grok Bot" (11/08/2026). Beta dos "colegas de IA" com computador próprio na nuvem. grok.com/news/introducing-grok-bot.
 
-[12] AP News. "Meta launches personal AI agent, Muse" (08/09/2026). apnews.com. (Nome interno Hatch e sistema Sentinel: Reuters, 08/09/2026.)
+[12] AP News. "Meta launches personal AI agent, Muse" (08/09/2026). Agente pessoal em máquina virtual dedicada, pelo aplicativo ou pelo WhatsApp. apnews.com.
 
-[13] OpenAI. "Introducing dots" (29/09/2026). openai.com/index/introducing-dots.
+[13] OpenAI. "Introducing dots" (29/09/2026). Agentes sempre ligados, com computador em nuvem e acesso a milhares de serviços. openai.com/index/introducing-dots.
 
-[14] Anthropic. "Introducing Claude Duet" (21/10/2026) e "Claude Duet is out of research preview" (10/12/2026). claude.com.
+[14] Anthropic. "Introducing Claude Duet" (21/10/2026) e "Claude Duet is out of research preview" (10/12/2026). Agente proativo — resumo da manhã, reuniões preparadas, trabalho adiantado; saída da fase de pesquisa em 10/12. claude.com.
 
-[15] McKinsey. "The State of AI 2025" (campo junho–julho/2025; publicação novembro/2025; 1.993 participantes, 105 países). mckinsey.com.
+[15] McKinsey. "The State of AI 2025" (campo junho–julho/2025; publicada em novembro/2025; 1.993 participantes de 105 países). 62% das organizações ao menos experimentando agentes de IA; cerca de 23% conseguiram escalá-los. mckinsey.com.
 
-[16] Gartner. "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027" (25/06/2025). gartner.com/en/newsroom.
+[16] Gartner. "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027" (25/06/2025). Mais de 40% dos projetos de IA agêntica cancelados até o fim de 2027; 33% dos softwares empresariais com IA agêntica até 2028 (menos de 1% em 2024); 15% das decisões diárias de trabalho autônomas até 2028. gartner.com/en/newsroom.
+
+> Nota do revisor: 16 referências antes e depois — nenhuma fusão ou remoção. Único corte: o parêntese "Nome interno Hatch e sistema Sentinel: Reuters, 08/09/2026" da referência [12], porque o nome interno e o Sentinel não aparecem no corpo do Capítulo 1 (aparecem nos capítulos 3, 4 e 9).

@@ -6,11 +6,11 @@
 
 ---
 
-Este apêndice existe por uma razão simples: os exercícios de cada capítulo eram a parte mais útil do livro e a mais difícil de encontrar. Eles estavam no fim de cada bloqueio, misturados com a narrativa. Aqui ficam juntos, em ordem, com os limites críticos preservados — porque um exercício sem o seu limite é convite à ilusão.
+Este apêndice existe por uma razão simples: os exercícios de cada capítulo eram a parte mais útil do livro e a mais difícil de encontrar. Eles estavam no fim de cada capítulo, misturados com a narrativa. Aqui ficam juntos, em ordem, com os limites críticos preservados — porque um exercício sem o seu limite é convite à ilusão.
 
 A segunda metade é nova: modelos de prompt prontos para copiar, escritos no estilo que a documentação oficial usa. O padrão é sempre o mesmo — diga **o que você quer de volta**, **onde buscar**, **que limites respeitar** e **quando parar para perguntar**. É o mesmo conselho que o manual da xAI dá em uma frase: peça como pediria a um colega de trabalho.
 
-Todos os prompts desta página são modelos: ajuste à sua realidade antes de usar. Os que estão marcados como oficiais são citação literal de documentação ou da academia do fabricante, com a fonte nas Referências — o resto é construção do autor a partir do método do livro.
+Todos os prompts desta página são modelos: ajuste à sua realidade antes de usar. Os três prompts marcados como **[OFICIAL]** são tradução nossa do prompt publicado na documentação ou na academia do fabricante — o original, na língua fonte, está na URL indicada nas Referências. O resto é construção do autor a partir do método do livro.
 
 ---
 
@@ -68,18 +68,18 @@ Todos os prompts desta página são modelos: ajuste à sua realidade antes de us
     - **Escritor de lista do "nunca"** — Peça ao modelo para redigir, a partir das suas tarefas, a lista do que o agente não pode sugerir, clicar, enviar ou comprar — no formato dos manuais.
 
 Os doze **limites críticos** — a reserva de honestidade de cada capítulo — ficam aqui, juntos, porque são a mesma advertência em doze vozes:
-- **Do Chat ao Agente: A Linha do Temp:** Datar não é pesquisar. O modelo confunde data com confiança — ele vai fornecer o dia e o link com a mesma segurança, certo ou errado. Toda data deste capítulo foi conferida em fonte primária antes de entrar no texto. A máquina propõe; a fonte aprova.
+- **Do Chat ao Agente: A Linha do Tempo da Virada:** Datar não é pesquisar. O modelo confunde data com confiança — ele vai fornecer o dia e o link com a mesma segurança, certo ou errado. Toda data deste capítulo foi conferida em fonte primária antes de entrar no texto. A máquina propõe; a fonte aprova.
 - **O Hype de Uma Geração:** O modelo é parte do mercado que ele avalia — ele foi treinado no próprio hype e repete a euforia com a mesma fluência com que repete o manual. Ele propõe a lista; a fonte e o ceticismo aprovam.
 - **O Que Realmente É um Agente (Sem J:** O modelo descreve freios que não existem com a mesma naturalidade com que descreve os que existem — ele alucina arquitetura. Toda linha do mapa precisa de fonte: manual do fabricante, com data. Máquina propõe; a documentação aprova.
 - **A Visão dos Fundadores:** O modelo conhece as frases dos fundadores — mas não as datas, e muitas vezes nem a autoria. Ele alucina fonte com a mesma naturalidade com que alucina conteúdo — a citação bonita vem sem data, sem veículo, com a mesma confiança da certa. Toda frase de líder neste capítulo tem veículo e data nas Referências. A máquina propõe; a fonte aprova.
 - **A Ilusão da Grande Massa:** Todos os números deste capítulo têm veículo, data e amostra nas Referências — e vários vêm dos próprios fornecedores. O modelo vai te citar estatística sem fonte nenhuma, com a mesma fluência com que alucina a certa — alucinação é o nome: a resposta parece sólida, bem escrita e está errada. Máquina propõe; o número confirma.
-- **Quando o Agente Vira Risco (Meu Te:** O modelo desenha o ataque com suavidade, porque o ataque é um texto — mas ele não sente o seu arrepio, e vai minimizar a falha do seu agente porque ele também é um agente. Os casos deste capítulo têm relatório, data e método nas Referências. O que o modelo propõe; a fonte confirma.
-- **As Mentiras Que Contam Sobre os Ag:** O modelo foi treinado no próprio hype que este capítulo audita — ele repete a promessa com a mesma fluência com que repete o manual, e às vezes sem saber qual dos dois está falando. Toda frase deste capítulo tem veículo, data e prova nas Referências. O modelo propõe; a fonte confirma.
-- **A Pequena Parcela Que Gera Lucro d:** O modelo não tem acesso ao seu grupo de controle, ao seu custo real nem à sua fila de trabalho — ele desenha o experimento no vazio e entrega número bonito sem lastro. Toda medição deste capítulo tem veículo, data e amostra nas Referências. O modelo propõe; o dado confirma.
-- **O Alicerce Esquecido: Dados, Segur:** O modelo desenha a fronteira no vazio — ele não conhece seus sistemas, seus segredos nem suas permissões reais. Toda trava citada neste capítulo está em manual ou norma, com data, nas Referências. O modelo propõe; o manual aprova.
-- **Como Liberar o Poder Máximo na Prá:** O modelo desenha o método no vazio — ele não conhece seus fluxos, seus dados nem sua tolerância a erro. Os quatro passos e o plano de 30 dias estão ancorados em fontes com data, nas Referências; a escolha final é sua.
-- **Tudo Muda Amanhã: O Que Vem Depois:** O modelo não sabe o que foi publicado depois do seu treinamento e não consegue confirmar data de declaração — toda data deste capítulo está com fonte e data nas Referências. Ele organiza o seu filtro; a fonte primária continua sendo a sua obrigação.
-- **Seção Bônus: O Checklist Antes de :** O modelo não conhece os seus sistemas, as suas permissões nem os seus segredos. Ele organiza o seu checklist; a prova continua sendo sua. Nota zero é nota zero, mesmo quando ele discorda.
+- **Quando o Agente Vira Risco (Meu Teste Real com a Muse):** O modelo desenha o ataque com suavidade, porque o ataque é um texto — mas ele não sente o seu arrepio, e vai minimizar a falha do seu agente porque ele também é um agente. Os casos deste capítulo têm relatório, data e método nas Referências. O que o modelo propõe; a fonte confirma.
+- **As Mentiras Que Contam Sobre os Agentes:** O modelo foi treinado no próprio hype que este capítulo audita — ele repete a promessa com a mesma fluência com que repete o manual, e às vezes sem saber qual dos dois está falando. Toda frase deste capítulo tem veículo, data e prova nas Referências. O modelo propõe; a fonte confirma.
+- **A Pequena Parcela Que Gera Lucro de Verdade:** O modelo não tem acesso ao seu grupo de controle, ao seu custo real nem à sua fila de trabalho — ele desenha o experimento no vazio e entrega número bonito sem lastro. Toda medição deste capítulo tem veículo, data e amostra nas Referências. O modelo propõe; o dado confirma.
+- **O Alicerce Esquecido: Dados, Segurança e Limites:** O modelo desenha a fronteira no vazio — ele não conhece seus sistemas, seus segredos nem suas permissões reais. Toda trava citada neste capítulo está em manual ou norma, com data, nas Referências. O modelo propõe; o manual aprova.
+- **Como Liberar o Poder Máximo na Prática:** O modelo desenha o método no vazio — ele não conhece seus fluxos, seus dados nem sua tolerância a erro. Os quatro passos e o plano de 30 dias estão ancorados em fontes com data, nas Referências; a escolha final é sua.
+- **Tudo Muda Amanhã: O Que Vem Depois Dessa Onda:** O modelo não sabe o que foi publicado depois do seu treinamento e não consegue confirmar data de declaração — toda data deste capítulo está com fonte e data nas Referências. Ele organiza o seu filtro; a fonte primária continua sendo a sua obrigação.
+- **Seção Bônus: O Checklist Antes de Ativar Qualquer Agente:** O modelo não conhece os seus sistemas, as suas permissões nem os seus segredos. Ele organiza o seu checklist; a prova continua sendo sua. Nota zero é nota zero, mesmo quando ele discorda.
 
 ---
 
@@ -98,10 +98,10 @@ Três blocos, na ordem em que o trabalho acontece: **antes de ligar o agente**, 
 
 **Enquanto roda — contexto enxuto e verificação:**
 
-- Aqui está o meu prompt atual. Corte o que não é sinal de alta: ferramentas que se sobrepõem, exceções acumuladas, instruções vagas. Devolva a versáo enxuta com três a cinco exemplos canônicos e a consulta no fim.
+- Aqui está o meu prompt atual. Corte o que não é sinal de alta: ferramentas que se sobrepõem, exceções acumuladas, instruções vagas. Devolva a versão enxuta com três a cinco exemplos canônicos e a consulta no fim.
 - Escreva 20 interações esperadas para este agente — 15 consultas comuns e 5 casos extremos — no formato pergunta, resposta correta e fonte. É o meu conjunto de ground truth.
 - Simule, em texto, como um e-mail malicioso tentaria fazer este agente vazar uma credencial. Não execute nada: descreva o ataque, a falha explorada e a traba que impediria.
-- Leia as sugestões que o meu agente deu ontem e separe em tr?s pilhas: útil, movimento e erro. Para cada erro, diga o que quase aconteceu.
+- Leia as sugestões que o meu agente deu ontem e separe em três pilhas: útil, movimento e erro. Para cada erro, diga o que quase aconteceu.
 
 **Na hora de decidir — medir o que ficou:**
 
@@ -115,23 +115,23 @@ Três blocos, na ordem em que o trabalho acontece: **antes de ligar o agente**, 
 
 ### O que os manuais e a academia do fabricante ensinam com exemplo?
 
-A Claude Academy, a biblioteca de casos de uso da Anthropic, publica em cada exemplo o prompt real utilizado — e o padrão é o mesmo deste livro: escopo explícito, formato de saída e trava. No caso "Quickly prep for your week", o prompt oficial começa assim:
+A Claude Academy, a biblioteca de casos de uso da Anthropic, publica em cada exemplo o prompt real utilizado — e o padrão é o mesmo deste livro: escopo explícito, formato de saída e trava. No caso "Quickly prep for your week", o prompt **[OFICIAL]** começa assim:
 
-"Ajude-me a planejar minha próxima semana: 21 a 25 de outubro. Usando o conector do Microsoft 365, procure no meu calendário do Outlook todas as reuniões que exigem preparação ou em que vou decidir algo. Mostre onde estou com a agenda cheia demais, onde tenho tempo real de foco e que problemas de agenda preciso resolver agora. Da minha caixa de entrada, resume os e-mails do fim de semana que preciso tratar, as conversas da semana passada que ficam urgentes esta semana se eu ignorar, e quem está esperando minha resposta. Crie um documento de visão geral com minhas tarefas inadiaveis, a estrutura do dia, a preparação que ainda falta, os blocos de tempo para trabalho profundo e a triagem de e-mail em prioritários e pode-esperar."
+"Ajude-me a planejar minha próxima semana: 21 a 25 de outubro. Usando o conector do Microsoft 365, procure no meu calendário do Outlook todas as reuniões que exigem preparação ou em que vou decidir algo. Mostre onde estou com a agenda cheia demais, onde tenho tempo real de foco e que problemas de agenda preciso resolver agora. Da minha caixa de entrada, resuma os e-mails do fim de semana que preciso tratar, as conversas da semana passada que ficam urgentes esta semana se eu ignorar, e quem está esperando minha resposta. Crie um documento de visão geral com minhas tarefas inadiáveis, a estrutura do dia, a preparação que ainda falta, os blocos de tempo para trabalho profundo e a triagem de e-mail em prioritários e pode-esperar."
 
-E a conversa continua com prompts de seguimento — "redija três respostas de e-mail: responda ao Financeiro (confirmo que envio os dados de variação do orçamento até o fim do dia de terça, desculpando a demora)..." —, cada um com o que devolver e o que não fazer.
+E a conversa continua com prompts de seguimento — "redija três respostas de e-mail: responda ao Financeiro (confirmo que envio os dados de variação do orçamento do terceiro trimestre até o fim do dia de terça, desculpando a demora)..." —, cada um com o que devolver e o que não fazer.
 
-O manual do Grok Bot, na documentação oficial que conferi em 17 de dezembro de 2026, dá os exemplos de início no mesmo espírito: "Classifique meus e-mails não lidos em urgentes, precisam de resposta e informativos. Redija as respostas dos urgentes e não envie nada." A Meta, na página de ajuda da Muse, resume a lição em uma frase de limite: "procure apenas no meu e-mail, não nas minhas mensagens de texto".
+O manual do Grok Bot, na documentação oficial que conferi em 17 de dezembro de 2026, dá os exemplos de início no mesmo espírito — prompt **[OFICIAL]**: "Classifique meus e-mails não lidos em urgentes, precisam de resposta e informativos. Redija as respostas dos urgentes e não envie nada." A Meta, na página de ajuda da Muse, resume a lição em uma frase de limite — **[OFICIAL]**: "procure apenas no meu e-mail, não nas minhas mensagens de texto".
 
-O padrão, nos três casos, é o mesmo: **diga o que quer de volta, onde buscar, que limites respeitar e quando verificar com você**. O resto ä enfeite de prompt.
+O padrão, nos três casos, é o mesmo: **diga o que quer de volta, onde buscar, que limites respeitar e quando verificar com você**. O resto é enfeite de prompt.
 
 ---
 
 ## Referências
 
-[1] Anthropic — Claude Academy, "Use cases" (consultado em 17/12/2026): biblioteca de casos de uso com o prompt real de cada exemplo; caso "Quickly prep for your week" citado nesta página, com o prompt da tarefa e os prompts de seguimento. academy.claude.com/use-cases. RESSALVA: material do fabricante, publicado como documentação — não é estudo comparativo.
+[1] Anthropic — Claude Academy, "Use cases" (consultado em 17/12/2026): biblioteca de casos de uso com o prompt real de cada exemplo; caso "Quickly prep for your week" citado nesta página, com o prompt da tarefa e os prompts de seguimento. academy.claude.com/use-cases/quickly-prep-for-your-week. RESSALVA: material do fabricante, publicado como documentação — não é estudo comparativo.
 
-[2] xAI — documentação oficial do Grok Bot, "Get started" (consultada e verificada em 17/12/2026): exemplos de prompt de início, todos com trava de aprovação ("não envie"). docs.x.ai/grok-bot/get-started.
+[2] xAI — documentação oficial do Grok Bot, "Get started" (consultada e verificada em 17/12/2026): exemplos de prompt de início — três dos quatro com trava de aprovação ("não envie nada", "não reserve nada"). docs.x.ai/grok-bot/get-started.
 
 [3] Meta — Central de Ajuda da Muse, "How to get started with Muse" (consultada em 17/12/2026): exemplo oficial de limite — "procure apenas no meu e-mail, não nas minhas mensagens de texto". meta.com/help/artificial-intelligence/1331373868832401.
 

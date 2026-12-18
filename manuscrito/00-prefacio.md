@@ -66,7 +66,7 @@ O Capítulo 11 abre a última porta: o ritmo frenético de um cenário que muda 
 
 A Seção Bônus fecha o livro com o que é para ser usado, não para ser admirado: um guia prático de avaliação antes de ativar qualquer agente (checklist de segurança, base de dados, limites e retorno real), um glossário desmistificado e as referências verificadas de cada afirmação.
 
-Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo) e **Referências** (as fontes de cada afirmação, com data e endereço). Os exercícios de cada capítulo — o que pedir à máquina e onde ela para — estão reunidos no **Apêndice IA em Ação**, com modelos de prompt prontos para copiar; o passo a passo operacional virou o **checklist da Seção Bônus**, uma página só, com pontuação e limiar de "não ative". Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
+Você também vai encontrar os quadros que já conhece dos volumes anteriores: **Da Minha Trajetória** (relatos reais da minha carreira, sempre fechados com a conexão ao capítulo) e **Referências** (as fontes de cada afirmação, com data e endereço). Os exercícios de cada capítulo — o que pedir à máquina e onde ela para — estão reunidos no **Apêndice — IA em Ação**, com modelos de prompt prontos para copiar; o passo a passo operacional virou o **checklist da Seção Bônus**, uma página só, com pontuação e limiar de "não ative". Os termos técnicos aparecem sublinhados: passe o mouse ou toque para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas têm etiqueta informativa.
 
 ---
 
@@ -78,7 +78,7 @@ Este livro foi escrito em dezembro de 2026. Todos os fatos, números e citaçõe
 
 ## Um último recado antes de você começar
 
-Eu não escrevi este livro para convencê-lo de que os agentes são o futuro. Eles já são o presente — o presente bagunçado, apressado e mais raso do que os anúncios. Também não escrevi para assustá-lo com o que vem. Escrevi porque acredito, com a teimosia de quem passou vinte anos vendo moda passar e ferramenta boa ficar, que a próxima onda não vai separar quem entende de agente de quem não entende. Vai separar quem age com critério de quem apenas age.
+Eu não escrevi este livro para convencê-lo de que os agentes são o futuro. Eles já são o presente — o presente bagunçado, apressado e mais raso do que os anúncios. Também não escrevi para assustá-lo com o que vem. Escrevi porque acredito, com a teimosia de quem passou mais de dez anos vendo moda passar e ferramenta boa ficar, que a próxima onda não vai separar quem entende de agente de quem não entende. Vai separar quem age com critério de quem apenas age.
 
 O mapa não é o território. E o agente não é você.
 
