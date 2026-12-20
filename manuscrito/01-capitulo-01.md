@@ -109,7 +109,6 @@ Quando o mercado começou a falar de agentes, em 2026, o frio na barriga não fo
 **Conexão com o capítulo:** cada onda da linha do tempo pediu uma disciplina nova — e nenhuma delas dispensou a mesma qualidade: contexto claro, rotina de verificação e dono do resultado.
 
 ---
----
 
 ## Como responderia?
 

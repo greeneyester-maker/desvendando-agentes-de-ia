@@ -97,7 +97,6 @@ Com agentes, a engenharia é a mesma, com uma agravante: o painel errado mostrav
 **Conexão com o capítulo:** permissão não é castigo — é o que separa a ferramenta que trabalha para você do risco que trabalha no seu nome.
 
 ---
----
 
 ## Na prática — a régua dos 24 pontos
 

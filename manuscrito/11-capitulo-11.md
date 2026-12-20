@@ -32,7 +32,7 @@ O AI Futures Project, equipe pequena que atualiza as próprias previsões em pú
 
 ### O que os medidores dizem quando alguém conta em vez de prometer?
 
-A régua mais citada do setor vem da METR, a organização que mede há quanto tempo um agente completa uma tarefa até acertar metade das vezes — o horizonte de tarefa. No relatório de 20 de novembro de 2026, com três suítes de medição, o achado é seco: esse horizonte dobra a cada 3,6 meses, com intervalo de confiança de 2 a 5 meses. Traduzido: o que um agente entrega sozinho hoje em uma semana de trabalho, daqui a um ano será uma tarefa de duas semanas — o dobro do que se pode delegar. No mesmo relatório, porém, um detalhe importa mais que a curva: em tarefas verificáveis os modelos já empatam ou superam os humanos; em julgamento e pesquisa aberta, aparentam ficar atrás. Nenhuma avaliação escrita por agente foi boa o suficiente para a METR incluir no estudo.
+A régua mais citada do setor vem da METR, a organização que mede há quanto tempo um agente completa uma tarefa até acertar metade das vezes — o horizonte de tarefa. No relatório de 20 de novembro de 2026, com três suítes de medição, o achado é seco: esse horizonte dobra a cada 3,6 meses, com intervalo de confiança de 2 a 5 meses. Traduzido: o que um agente entrega sozinho hoje em uma hora de trabalho tende a dobrar em menos de quatro meses — e, se o ritmo se mantiver, passa de uma jornada inteira em um ano. No mesmo relatório, porém, um detalhe importa mais que a curva: em tarefas verificáveis os modelos já empatam ou superam os humanos; em julgamento e pesquisa aberta, aparentam ficar atrás. Nenhuma avaliação escrita por agente foi boa o suficiente para a METR incluir no estudo.
 
 A segunda medida é o preço. A Epoch AI mediu, em setembro de 2026, o custo de um nível fixo de desempenho em cinco benchmarks — os testes padronizados com que se comparam modelos —: queda de 47% por trimestre, treze vezes mais barato por ano, mais rápido que qualquer tecnologia transformadora anterior. Some-se o custo de treino, que a mesma organização acompanha em cinco vezes por ano desde 2020, e a cadência de lançamentos — os rastreadores independentes, com critérios diferentes entre si, apontam um modelo novo a cada duas ou três semanas nos laboratórios de fronteira — os que fabricam os modelos mais capazes do momento —, e tem-se a fotografia do ritmo: em doze meses, a mesma tarefa ficou treze vezes mais barata de delegar, enquanto o fornecedor do mês passado já tinha substituto.
 
@@ -86,7 +86,6 @@ O que não mudou, em nenhuma das três, foi a pergunta que sustenta o trabalho: 
 
 **Conexão com o capítulo:** quando tudo muda toda semana, o que permanece é o que você souber explicar — e é isso que a próxima onda não vai tirar de você.
 
----
 ---
 
 ## Como responderia?

@@ -70,7 +70,7 @@ Em novembro do mesmo ano, uma resolução do MEC para o setor educacional defini
 
 O teste deste capítulo cabe em três perguntas, e nenhuma delas é sobre modelo. A primeira: o que o agente pode ler? A segunda: o que ele pode tocar? A terceira: quem confere o que ele fez — e com que periodicidade? Se você não consegue responder às três em cinco minutos, o alicerce não aguenta o agente — e o problema não é o agente.
 
-O exercício prático tem cinco passos, e o primeiro é o que ninguém faz: inventariar. Liste o que o agente enxerga hoje — aplicativos, pastas, caixa de e-mail, planilhas — e compare com o que a tarefa realmente exige; a diferença entre as duas listas é a sua dívida de privilégio. Depois, desenhe o mapa de permissões no modelo dos manuais: o que é sempre permitido, o que pede aprovação, o que é proibido (a lista do "nunca"). Em seguida, abra o registro de aprovações de uma semana e conte quantas você deu sem ler — se o número passar de um em cinco, o carimbo já está no controle. Por fim, faça o teste seco: duas semanas em modo somente-leitura, com um grupo de controle, antes de qualquer permissão de tocar o mundo. É o mesmo método da pequena parcela do Capítulo 8, aplicado ao alicerce.
+O exercício prático tem quatro passos, e o primeiro é o que ninguém faz: inventariar. Liste o que o agente enxerga hoje — aplicativos, pastas, caixa de e-mail, planilhas — e compare com o que a tarefa realmente exige; a diferença entre as duas listas é a sua dívida de privilégio. Depois, desenhe o mapa de permissões no modelo dos manuais: o que é sempre permitido, o que pede aprovação, o que é proibido (a lista do "nunca"). Em seguida, abra o registro de aprovações de uma semana e conte quantas você deu sem ler — se o número passar de um em cinco, o carimbo já está no controle. Por fim, faça o teste seco: duas semanas em modo somente-leitura, com um grupo de controle, antes de qualquer permissão de tocar o mundo. É o mesmo método da pequena parcela do Capítulo 8, aplicado ao alicerce.
 
 A metáfora final é a do prédio. Ninguém discute a arquitetura de um arranha-céu pelo vitral da entrada — discute pela fundação. O agente é o vitral: visível, sedutor, motivo de reunião. O alicerce é o que segura o peso quando o vento bate, e vento bate todo dia — em forma de dado sujo, permissão frouxa, aprovação no automático. Quem tem o alicerce dorme; quem tem só o vitral torce.
 
@@ -86,7 +86,6 @@ Com agentes, a engenharia é a mesma, com uma agravante: o analista de 2017 pedi
 
 **Conexão com o capítulo:** permissão não é castigo — é a arquitetura que permite à máquina trabalhar sem colocar a empresa em risco.
 
----
 ---
 
 ## Como responderia?

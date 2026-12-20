@@ -1,38 +1,21 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * Respostas das perguntas da secao "Aprenda Mais".
- * Salvas no localStorage do leitor (chaves aprenda_mais_q1..q4) e
- * espelhadas num store em memoria para as caixas se atualizarem juntas
- * (copy/clear), sem prop-drilling.
+ * Store genérico de respostas interativas (QuestionBlock) salvas no localStorage
+ * do leitor, espelhadas em memória para manter os campos sincronizados.
  */
 
-export const AM_KEYS = [
-  "aprenda_mais_q1",
-  "aprenda_mais_q2",
-  "aprenda_mais_q3",
-  "aprenda_mais_q4",
-] as const;
-
-export const AM_QUESTIONS: { key: string; title: string }[] = [
-  { key: "aprenda_mais_q1", title: "Pergunta 1 — Os números batem na sua empresa?" },
-  { key: "aprenda_mais_q2", title: "Pergunta 2 — Você confia no número sem conferir?" },
-  { key: "aprenda_mais_q3", title: "Pergunta 3 — Seu gráfico vai direto ao ponto?" },
-  { key: "aprenda_mais_q4", title: "Pergunta 4 — O que você pode passar para a IA?" },
-];
-
+const STORAGE_PREFIX = "livro4-resp-";
 let values: Record<string, string> = {};
 
-function load(): void {
-  if (typeof window === "undefined") return;
+function readFromStorage(key: string): string {
+  if (typeof window === "undefined") return "";
   try {
-    for (const k of AM_KEYS) values[k] = window.localStorage.getItem(k) ?? "";
+    return window.localStorage.getItem(STORAGE_PREFIX + key) ?? "";
   } catch {
-    /* armazenamento indisponivel: respostas ficam so na sessao */
+    return "";
   }
 }
-
-load();
 
 const listeners = new Set<() => void>();
 
@@ -40,35 +23,40 @@ function emit(): void {
   for (const l of listeners) l();
 }
 
-function persist(): void {
-  try {
-    for (const k of AM_KEYS) window.localStorage.setItem(k, values[k] ?? "");
-  } catch {
-    /* ignorado */
-  }
-}
-
 export function getAnswer(key: string): string {
+  if (!(key in values)) {
+    values[key] = readFromStorage(key);
+  }
   return values[key] ?? "";
 }
 
 export function setAnswer(key: string, value: string): void {
   values[key] = value;
-  persist();
+  try {
+    window.localStorage.setItem(STORAGE_PREFIX + key, value);
+  } catch {
+    /* armazenamento indisponível: resposta fica só na sessão */
+  }
   emit();
 }
 
 export function clearAnswers(): void {
-  for (const k of AM_KEYS) values[k] = "";
-  persist();
+  for (const k of Object.keys(values)) {
+    values[k] = "";
+    try {
+      window.localStorage.removeItem(STORAGE_PREFIX + k);
+    } catch {
+      /* ignorado */
+    }
+  }
   emit();
 }
 
-/** Texto pronto para area de transferencia: as 4 perguntas com as respostas. */
+/** Texto pronto para área de transferência com as respostas preenchidas. */
 export function formatAnswers(): string {
-  return AM_QUESTIONS.map(
-    (q) => `${q.title}\n${getAnswer(q.key).trim() || "(sem resposta)"}`,
-  ).join("\n\n");
+  const entries = Object.entries(values).filter(([, v]) => v.trim().length > 0);
+  if (entries.length === 0) return "(sem respostas preenchidas)";
+  return entries.map(([k, v]) => `${k}\n${v.trim()}`).join("\n\n");
 }
 
 export async function copyAnswers(): Promise<boolean> {
@@ -77,7 +65,6 @@ export async function copyAnswers(): Promise<boolean> {
     await navigator.clipboard.writeText(text);
     return true;
   } catch {
-    // fallback: area temporaria + execCommand (sem permissao / HTTP nao seguro)
     try {
       const ta = document.createElement("textarea");
       ta.value = text;
@@ -104,7 +91,7 @@ export function useAnswer(key: string): string {
         listeners.delete(listener);
       };
     },
-    () => values[key] ?? "",
+    () => getAnswer(key),
     () => "",
   );
 }

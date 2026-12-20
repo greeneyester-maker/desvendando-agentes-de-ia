@@ -6,7 +6,7 @@
 
 ---
 
-Chega um ponto em que a conversa precisa virar procedimento. Este livro já desmontou o hype, já separou os casos medidos dos casos anunciados e já colocado o alicerce no lugar: o dado que o agente lê, o limite do que ele pode tocar e a validação de quem confere. Falta a parte que você vai usar na segunda-feira: qual caso escolher, como montar o contexto, que permissão dar e como medir se valeu a pena. São quatro passos — e cabem numa página.
+Chega um ponto em que a conversa precisa virar procedimento. Este livro já desmontou o hype, já separou os casos medidos dos casos anunciados e já colocou o alicerce no lugar: o dado que o agente lê, o limite do que ele pode tocar e a validação de quem confere. Falta a parte que você vai usar na segunda-feira: qual caso escolher, como montar o contexto, que permissão dar e como medir se valeu a pena. São quatro passos — e cabem numa página.
 
 O método não muda de dono, mas muda de figurino. O analista de dados começa pelo caso que já é rotina sua, porque o terreno é conhecido e o erro tem conserto. O gestor de área começa pelo fluxo que vive travado em aprovação, porque o ganho visível compra a paciência do time. O dono de pequeno negócio começa pelo atendimento ou pelo orçamento, porque é onde falta gente e sobra repetição. As três trilhas são a mesma trilha: um caso, um trabalho, um dono, uma medição — o resto é variação de cenário.
 
@@ -78,6 +78,12 @@ Onde isso tudo chega, em número? A pesquisa da SAP com a Oxford Economics, no r
 
 O plano de 30 dias abaixo é a formulação deste livro, montada sobre métodos públicos que estão nas Referências — incluindo o playbook que começa observando o trabalho antes de configurar a ferramenta e os cinco requisitos da pequena parcela do Capítulo 8, que o portão verifica. A régua de quatro semanas não é norma de ninguém: é o tamanho mínimo para uma pergunta honesta.
 
+- **Semana 1 — Observar e delimitar:** escolha um único caso que atenda aos sinais da OpenAI, defina o dono com nome, escreva a descrição de cargo do agente (propósito, limites, fora de escopo e escalada) e monte o conjunto de ground truth com casos comuns e extremos — ainda sem ligar a ferramenta.
+- **Semana 2 — Ligar em somente-leitura:** conecte apenas o contexto enxuto de alto sinal, configure as três listas de permissão (sempre permitido, pede aprovação, proibido) e rode o agente em modo somente-leitura, medindo em paralelo contra um grupo de controle ou contra o processo atual.
+- **Semana 3 — Auditar o comportamento real:** mantenha o modo somente-leitura, execute o teste de isca do Capítulo 6, registre cada erro e cada rejeição implícita (o que o humano apaga ou refaz) e cheque a taxa de retenção dos rascunhos.
+- **Semana 4 — Medir o retorno de negócio:** compare tempo de ciclo, qualidade, taxa de retenção e custo de uso entre o grupo com agente e o controle; revise se a aprovação humana continuou ativa ou virou carimbo.
+- **Portão de decisão (Dia 30):** só há três saídas honestas — **escalar para escrita controlada** (se a retenção, a segurança e o retorno bateram os critérios definidos na Semana 1), **manter em leitura** (se o ganho existe mas ainda há furos de dado ou permissão para fechar) ou **arquivar o caso** (se o retorno não pagou o esforço de verificação).
+
 ---
 
 ## Da Minha Trajetória
@@ -90,7 +96,6 @@ Com agentes, a engenharia é a mesma, com uma diferença de velocidade: o analis
 
 **Conexão com o capítulo:** escolher bem é a única parte do método que não se conserta depois.
 
----
 ---
 
 ## Como responderia?

@@ -92,13 +92,12 @@ Guardados os três filtros, a onda de 2026 deixa de ser ameaça e passa a ser op
 
 **A DEMO DE QUARENTA SEGUNDOS**
 
-No final de 2025, logo depois da minha saída da Stanley Black & Decker, eu observei de fora a hype dos dashboards em HTML gerados por IA em poucos cliques. Vi uma máquina gerar em quarenta segundos uma análise que me custaria duas horas — e, preciso admitir, uma análise razoável. O susto não foi a qualidade. Foi a rapidez. Mas a demo tinha um problema que a demo não mostrava: por trás dos quarenta segundos, faltava a régua — a definição certificada, o dono do número, a linhagem. A tela vinha pronta; o acordo, não.
+No final de 2025, logo depois da minha saída da Stanley Black & Decker, eu observei de fora o hype dos dashboards em HTML gerados por IA em poucos cliques. Vi uma máquina gerar em quarenta segundos uma análise que me custaria duas horas — e, preciso admitir, uma análise razoável. O susto não foi a qualidade. Foi a rapidez. Mas a demo tinha um problema que a demo não mostrava: por trás dos quarenta segundos, faltava a régua — a definição certificada, o dono do número, a linhagem. A tela vinha pronta; o acordo, não.
 
 A mesma lição, um ano depois, servia para os agentes: a demo é o pico da expectativa inflada, e o processo é a ladeira do esclarecimento. Quem assiste à demo e para aí, compra no pico. Quem pergunta "o que essa demo exige de base?", começa a subir a ladeira. A ferramenta muda; o acordo que a sustenta, não.
 
 **Conexão com o capítulo:** o hype não mente sobre a capacidade — ele mente sobre a dispensabilidade do processo. A demo de quarenta segundos é real; o que ela não inclui é o trabalho de quem confere.
 
----
 ---
 
 ## Como responderia?

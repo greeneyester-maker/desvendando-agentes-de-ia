@@ -89,7 +89,6 @@ A mesma coreografia vale para agentes, com uma agravante: o analista de 2017 err
 **Conexão com o capítulo:** as quatro peças do agente são o mapa do seu escopo. Quem sabe o que o agente lembra, vê, toca e decide, dá acesso do tamanho certo.
 
 ---
----
 
 ## Como responderia?
 

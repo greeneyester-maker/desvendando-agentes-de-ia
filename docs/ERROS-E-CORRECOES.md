@@ -97,6 +97,10 @@
 | E6 | Índice de origem com fonte que não fundamenta item algum (WEF no Bloco 4) e data não localizada (Microsoft Learn) | Cap 12 | Removidos/ajustados | Índice só lista fonte que sustenta item do bloco |
 | E7 | Referências órfãs (na lista, fora do corpo) e citações órfãs (no corpo, fora da lista) — recorrente em Caps 8, 9, 10, 11, 12 | vários | Citadas ou renumeradas | Dupla conferida: corpo→ref e ref→corpo |
 | E8 | Divergência entre capítulos para o mesmo produto (escopos da Muse no Cap 3 vs Cap 9) | Caps 3 e 9 | Harmonizados | Antes de descrever um produto, grep nos capítulos anteriores |
+| E9 | Título `## Refer` truncado quebrou o parser e jogou as referências do Cap 6 como parágrafos soltos | Cap 6 | Corrigido para `## Referências` | Conferir `^## Refer` em todos os capítulos |
+| E10 | Contagens internas erradas: Cap 6 anunciava "três" e listava cinco; Cap 7 anunciava "cinco mitos" e tinha quatro; Cap 9 anunciava "cinco passos" e listava quatro | Caps 6, 7 e 9 | Contagens alinhadas ao número real de itens/seções | Contar itens/seções contra o número anunciado |
+| E11 | "O plano de 30 dias abaixo" citado no texto e na recapitulação sem o bloco do plano no arquivo | Cap 10 | Plano de 4 semanas + portão de decisão do Dia 30 restaurado | Conferir toda referência espacial ("abaixo", "acima") |
+| E12 | Caminhos antigos hardcoded (`Projetos\Livros\...`) em 5 scripts Python do pipeline; `15-ia-em-acao.md` ausente em `gerar_md.py`/`gerar_txt.py` | livro-4/*.py | Caminhos relativos dinâmicos via `__file__` e apêndice incluído nos exports | Nunca hardcodar caminho absoluto de pasta local |
 
 ---
 
@@ -111,6 +115,8 @@
 | F5 | "económico" (pt-PT) em livro pt-BR | Cap 8 | Corrigido | Conferir variante |
 | F6 | Nome de órgão traduzido errado: SEC → "Comissão de Valores Mobiliários" (nome da **CVM**) | Cap 11 | "SEC, a agência americana que regula o mercado de capitais" | Nome próprio de instituição não se traduz por analogia |
 | F7 | "norma" para o que é guia/recomendação (CISA, NIST, ISACA) | Cap 12 | "Padrão de segurança publicado" | Status jurídico se confere na natureza do documento |
+| F8 | Erro aritmético na tradução da dobra a cada 3,6 meses (Cap 11 traduzia como "o dobro em um ano", quando 3,33 dobras passam de 10x) | Cap 11 | Reescrito para "dobra em menos de quatro meses" e "passa de uma jornada inteira em um ano" | Conferir aritmética de toda tradução intuitiva de taxa |
+| F9 | Duplicação de frase (Lockdown Mode no Cap 6; fórmula no Cap 8), status desatualizado ("em revisão" no Cap 8 após aceite no Management Science), "três meses" vs "quatro meses" (Cap 4) e desvios gramaticais/gênero ("a hype", "travo", "consequential", "você acredita", "a autorrelato", "já colocado", "o começa", "plano de 200", "A Fin") | Caps 2, 4, 5, 6, 7, 8, 10 | Todos corrigidos e harmonizados | Pente-fino gramatical e de consistência entre capítulos antes da publicação |
 
 ---
 
@@ -122,6 +128,9 @@
 | G2 | Progressbar sem nome acessível (Lighthouse 0,96) | site-livro-4 | `aria-label="Progresso de leitura"` | Lighthouse antes de publicar |
 | G3 | `robots.txt` ausente/inválido (SEO 0,8) | site-livro-4 | `robots.txt` + `sitemap.xml` criados | Idem |
 | G4 | Deploy falhou na primeira publicação: Pages ainda em "deploy from a branch" quando o workflow rodou | GitHub | Troca para **GitHub Pages → GitHub Actions**; novo push disparou o deploy | Ao publicar repo novo: configurar Pages **antes** do primeiro push |
+| G5 | Payload Pix em `src/lib/pix.ts` ainda apontava para o Livro 1 (`Desvendando o Mundo da Analise de Dados`) | site-livro-4 | Atualizado para `Desvendando os Agentes de IA` com tamanho do campo 26 e CRC16-CCITT (`8E9B`) recalculados | Conferir `pix.ts` e recalcular CRC ao clonar site de volume anterior |
+| G6 | Selo `PERGUNTA-CHAVE` aparecia em títulos `##` terminados em `?` (`Como responderia?`, `O que vamos ver no próximo capítulo?`, etc.) e `Como responderia?` duplicava o H2 acima do card | site-livro-4 / gerar_bookdata.py | Selo restrito a `level >= 3` em `ChapterView.tsx`; H2 duplicado removido em `gerar_bookdata.py` | Só aplicar selo de pergunta-chave a perguntas de parágrafo (`###`) |
+| G7 | Resíduo do Livro 1 em `src/lib/aprendaMaisStore.ts` (4 perguntas hardcoded de análise de dados) | site-livro-4 | Convertido em store genérico com prefixo `livro4-resp-` | Varrer referências a volumes anteriores em todo `src/` |
 
 ---
 
@@ -147,4 +156,4 @@
 
 ---
 
-*Registro iniciado em 17/12/2026, ao fim do volume. História: **55 erros mapeados** (16 de fonte e dado, 10 de data e versão, 7 de citação e atribuição, 3 de cânone, 8 de formato e pipeline, 7 de texto e encoding, 4 de site e deploy). Nenhum repetido após a correção — e é para continuar assim.*
+*Registro iniciado em 17/12/2026, ao fim do volume, e atualizado em 20/12/2026 após auditoria completa de código e manuscrito. História: **64 erros mapeados** (16 de fonte e dado, 10 de data e versão, 7 de citação e atribuição, 3 de cânone, 12 de formato e pipeline, 9 de texto e encoding, 7 de site e deploy). Nenhum repetido após a correção — e é para continuar assim.*
