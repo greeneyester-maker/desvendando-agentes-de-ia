@@ -8,6 +8,7 @@ const BASE = import.meta.env.BASE_URL;
 
 export const FIGURE_SOURCES: Record<string, string> = {
   "fig-01-evolucao-chat-agente.svg": `${BASE}images/figuras/fig-01-evolucao-chat-agente.svg`,
+  "fig-01b-linha-do-tempo-ias.svg": `${BASE}images/figuras/fig-01b-linha-do-tempo-ias.svg`,
   "fig-02-hype-vs-realidade.svg": `${BASE}images/figuras/fig-02-hype-vs-realidade.svg`,
   "fig-03-anatomia-do-agente.svg": `${BASE}images/figuras/fig-03-anatomia-do-agente.svg`,
   "fig-04-corrida-dos-fundadores.svg": `${BASE}images/figuras/fig-04-corrida-dos-fundadores.svg`,
