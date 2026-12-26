@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 7.1 — Os quatro mitos do mercado versus a realidade auditada</title>
+  <desc id="desc">Grade 2x2 desmontando quatro mitos comuns sobre agentes de IA com seu respectivo contraponto técnico e operacional.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .tag { font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+      .myth { font-size: 16.5px; font-weight: 700; fill: #991B1B; }
+      .truth { font-size: 14.5px; font-weight: 500; fill: #0F172A; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 7 · AUDITORIA DO DISCURSO COMERCIAL</text>
+  <text x="56" y="92" class="font-sans main-title">As quatro mentiras mais comuns sobre agentes — e o contraponto</text>
+  <text x="56" y="120" class="font-sans subtitle">Reconhecer cada mito antes de assinar um contrato ou mudar um processo evita frustração e gasto desnecessário.</text>
+
+  <rect x="56" y="152" width="576" height="196" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6"/>
+  <rect x="56" y="152" width="576" height="90" rx="16" fill="#FEF2F2"/>
+  <rect x="56" y="226" width="576" height="16" fill="#FEF2F2"/>
+  <text x="80" y="178" class="font-sans tag" fill="#DC2626">MITO 01</text>
+  <text x="80" y="206" class="font-sans myth">“É só ativar e deixar rodando sozinho para sempre”</text>
+  <text x="80" y="274" class="font-sans tag" fill="#0F766E">REALIDADE AUDITADA</text>
+  <text x="80" y="300" class="font-sans truth">Agentes mudam de comportamento quando dados, telas ou regras mudam.</text>
+  <text x="80" y="322" class="font-sans truth">Precisam de dono, testes periódicos e revisão de exceções.</text>
+
+  <rect x="668" y="152" width="576" height="196" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6"/>
+  <rect x="668" y="152" width="576" height="90" rx="16" fill="#FEF2F2"/>
+  <rect x="668" y="226" width="576" height="16" fill="#FEF2F2"/>
+  <text x="692" y="178" class="font-sans tag" fill="#DC2626">MITO 02</text>
+  <text x="692" y="206" class="font-sans myth">“A IA compensa dados bagunçados e processos confusos”</text>
+  <text x="692" y="274" class="font-sans tag" fill="#0F766E">REALIDADE AUDITADA</text>
+  <text x="692" y="300" class="font-sans truth">Dado sujo não vira inteligência — vira decisão errada executada em escala.</text>
+  <text x="692" y="322" class="font-sans truth">Organizar a base continua sendo o fator número 1 de sucesso.</text>
+
+  <rect x="56" y="372" width="576" height="196" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6"/>
+  <rect x="56" y="372" width="576" height="90" rx="16" fill="#FEF2F2"/>
+  <rect x="56" y="446" width="576" height="16" fill="#FEF2F2"/>
+  <text x="80" y="398" class="font-sans tag" fill="#DC2626">MITO 03</text>
+  <text x="80" y="426" class="font-sans myth">“Qualquer área já pode ligar agentes autônomos no Dia 1”</text>
+  <text x="80" y="494" class="font-sans tag" fill="#0F766E">REALIDADE AUDITADA</text>
+  <text x="80" y="520" class="font-sans truth">O retorno começa em tarefas repetitivas, com regra clara e baixo risco —</text>
+  <text x="80" y="542" class="font-sans truth">nunca em aprovações financeiras ou jurídicas sem filtro humano.</text>
+
+  <rect x="668" y="372" width="576" height="196" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.6"/>
+  <rect x="668" y="372" width="576" height="90" rx="16" fill="#FEF2F2"/>
+  <rect x="668" y="446" width="576" height="16" fill="#FEF2F2"/>
+  <text x="692" y="398" class="font-sans tag" fill="#DC2626">MITO 04</text>
+  <text x="692" y="426" class="font-sans myth">“Quem não adotar tudo agora já ficou obsoleto”</text>
+  <text x="692" y="494" class="font-sans tag" fill="#0F766E">REALIDADE AUDITADA</text>
+  <text x="692" y="520" class="font-sans truth">Pressa sem critério gera projetos abandonados em 60 dias. Quem testa</text>
+  <text x="692" y="542" class="font-sans truth">com método aprende mais rápido e protege a operação.</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="168" height="28" rx="14" fill="#0D9488"/>
+  <text x="158" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">REGRA DO CAPÍTULO 7</text>
+  <text x="260" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Desconfie de qualquer promessa de autonomia que não explique quem responde quando o agente errar.</text>
+</svg>

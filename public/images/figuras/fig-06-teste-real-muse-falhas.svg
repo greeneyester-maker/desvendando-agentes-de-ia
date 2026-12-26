@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 6.1 — O teste real na caixa de entrada: falhas sem trava e proteção em contenção</title>
+  <desc id="desc">Infográfico em três colunas ilustrando os achados do teste real do autor com a Muse: links de phishing aceitos, e-mails críticos ignorados no ruído e como o modo de contenção (Lockdown) fecha essas brechas.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .badge { font-size: 11.5px; font-weight: 700; letter-spacing: 1px; }
+      .card-title { font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .body { font-size: 14px; font-weight: 400; fill: #334155; }
+      .body-bold { font-size: 13.5px; font-weight: 700; }
+      .mini-title { font-size: 13px; font-weight: 700; }
+      .mini-sub { font-size: 12px; font-weight: 400; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="56" class="font-sans eyebrow">CAPÍTULO 6 · TESTE REAL NA CAIXA DE ENTRADA (MUSE)</text>
+  <text x="56" y="96" class="font-sans main-title">O que falha sem barreiras — e o que o bloqueio resolve</text>
+  <text x="56" y="124" class="font-sans subtitle">Na prática, dar acesso amplo ao e-mail expõe a rotina a dois erros silenciosos antes mesmo de gerar ganho real.</text>
+
+  <rect x="56" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.8"/>
+  <rect x="56" y="156" width="374" height="8" rx="4" fill="#DC2626"/>
+  <rect x="80" y="182" width="138" height="26" rx="13" fill="#FEF2F2"/>
+  <text x="149" y="199" text-anchor="middle" class="font-sans badge" fill="#B91C1C">FALHA 01 · RISCO</text>
+  <text x="80" y="238" class="font-sans card-title">Links de phishing passaram</text>
+
+  <rect x="80" y="258" width="326" height="118" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2"/>
+  <circle cx="110" cy="292" r="16" fill="#DC2626"/>
+  <text x="110" y="298" text-anchor="middle" class="font-sans" font-size="18" font-weight="800" fill="#FFFFFF">!</text>
+  <text x="138" y="287" class="font-sans mini-title" fill="#991B1B">“Atualize sua conta agora”</text>
+  <text x="138" y="305" class="font-sans mini-sub" fill="#7F1D1D">Remetente externo disfarçado</text>
+  <rect x="96" y="324" width="294" height="36" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="110" y="347" class="font-sans" font-size="12.5" font-weight="600" fill="#B91C1C">https://acesso-falso.exemplo/login</text>
+  <rect x="328" y="331" width="54" height="22" rx="6" fill="#FEE2E2"/>
+  <text x="355" y="346" text-anchor="middle" class="font-sans" font-size="10.5" font-weight="700" fill="#B91C1C">ABERTO</text>
+
+  <g class="font-sans body">
+    <text x="80" y="408">Sem filtro rígido, o agente tratou</text>
+    <text x="80" y="429">e-mails suspeitos como tarefas comuns</text>
+    <text x="80" y="450">e seguiu instruções escondidas no texto.</text>
+  </g>
+  <rect x="80" y="482" width="326" height="64" rx="10" fill="#FEF2F2"/>
+  <text x="96" y="505" class="font-sans body-bold" fill="#991B1B">Impacto real:</text>
+  <text x="96" y="527" class="font-sans" font-size="13.5" fill="#7F1D1D">Porta aberta para golpe e vazamento de dados.</text>
+
+  <rect x="463" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.8"/>
+  <rect x="463" y="156" width="374" height="8" rx="4" fill="#D97706"/>
+  <rect x="487" y="182" width="146" height="26" rx="13" fill="#FFFBEB"/>
+  <text x="560" y="199" text-anchor="middle" class="font-sans badge" fill="#B45309">FALHA 02 · RUÍDO</text>
+  <text x="487" y="238" class="font-sans card-title">Críticos ficaram no vácuo</text>
+
+  <rect x="487" y="258" width="326" height="118" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <rect x="503" y="272" width="294" height="28" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <circle cx="518" cy="286" r="4" fill="#94A3B8"/>
+  <text x="530" y="290" class="font-sans" font-size="12" fill="#64748B">Promoção / newsletter automática</text>
+  <text x="786" y="290" text-anchor="end" class="font-sans" font-size="10.5" font-weight="700" fill="#64748B">LIDO</text>
+  <rect x="503" y="308" width="294" height="54" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="518" cy="335" r="5" fill="#D97706"/>
+  <text x="532" y="330" class="font-sans mini-title" fill="#92400E">Assunto urgente / decisão real</text>
+  <text x="532" y="348" class="font-sans mini-sub" fill="#92400E">Misturado ao volume de spam</text>
+  <rect x="716" y="324" width="72" height="22" rx="6" fill="#D97706"/>
+  <text x="752" y="339" text-anchor="middle" class="font-sans" font-size="10.5" font-weight="700" fill="#FFFFFF">IGNORADO</text>
+
+  <g class="font-sans body">
+    <text x="487" y="408">O agente gerou atividade aparente com</text>
+    <text x="487" y="429">mensagens irrelevantes, mas deixou</text>
+    <text x="487" y="450">passar recados que exigiam ação rápida.</text>
+  </g>
+  <rect x="487" y="482" width="326" height="64" rx="10" fill="#FFFBEB"/>
+  <text x="503" y="505" class="font-sans body-bold" fill="#92400E">Impacto real:</text>
+  <text x="503" y="527" class="font-sans" font-size="13.5" fill="#78350F">Falsa sensação de controle sobre a rotina.</text>
+
+  <rect x="870" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.8"/>
+  <rect x="870" y="156" width="374" height="8" rx="4" fill="#0D9488"/>
+  <rect x="894" y="182" width="176" height="26" rx="13" fill="#F0FDFA"/>
+  <text x="982" y="199" text-anchor="middle" class="font-sans badge" fill="#0F766E">DEFESA · LOCKDOWN</text>
+  <text x="894" y="238" class="font-sans card-title">Contenção antes da ação</text>
+
+  <rect x="894" y="258" width="326" height="118" rx="12" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.2"/>
+  <circle cx="918" cy="285" r="9" fill="#0D9488"/>
+  <polyline points="914,285 917,288 923,282" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="936" y="290" class="font-sans" font-size="13" font-weight="600" fill="#0F172A">Bloqueio de links e anexos externos</text>
+  <circle cx="918" cy="317" r="9" fill="#0D9488"/>
+  <polyline points="914,317 917,320 923,314" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="936" y="322" class="font-sans" font-size="13" font-weight="600" fill="#0F172A">Acesso restrito a remetentes confiáveis</text>
+  <circle cx="918" cy="349" r="9" fill="#0D9488"/>
+  <polyline points="914,349 917,352 923,346" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="936" y="354" class="font-sans" font-size="13" font-weight="600" fill="#0F172A">Modo rascunho + aprovação humana</text>
+
+  <g class="font-sans body">
+    <text x="894" y="408">O Lockdown Mode reduz o alcance do</text>
+    <text x="894" y="429">agente: ele prepara, organiza e sinaliza,</text>
+    <text x="894" y="450">mas não executa ações críticas sozinho.</text>
+  </g>
+  <rect x="894" y="482" width="326" height="64" rx="10" fill="#0F172A"/>
+  <text x="910" y="505" class="font-sans body-bold" fill="#5EEAD4">Resultado prático:</text>
+  <text x="910" y="527" class="font-sans" font-size="13.5" fill="#F8FAFC">Uso seguro sem entregar a chave da operação.</text>
+
+  <rect x="56" y="594" width="1188" height="62" rx="12" fill="#0F172A"/>
+  <rect x="74" y="611" width="152" height="28" rx="14" fill="#0D9488"/>
+  <text x="150" y="629" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">REGRA DO TESTE</text>
+  <text x="244" y="630" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Nunca ative um agente na caixa de entrada real sem trava de links, perímetro restrito e revisão humana.</text>
+</svg>

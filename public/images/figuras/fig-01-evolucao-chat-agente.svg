@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 1.1 — Do chat ao agente autônomo: os quatro degraus da virada</title>
+  <desc id="desc">Infográfico em quatro etapas mostrando a evolução do Chat reativo, Copiloto assistido, IA com ferramentas até o Agente autônomo de 2026.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .step-num { font-size: 11.5px; font-weight: 700; letter-spacing: 1.2px; }
+      .card-title { font-size: 18px; font-weight: 700; }
+      .card-quote { font-size: 13.5px; font-weight: 600; }
+      .bullet-text { font-size: 13.5px; font-weight: 400; }
+      .axis-label { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .axis-sub { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="56" class="font-sans eyebrow">CAPÍTULO 1 · A LINHA DO TEMPO DA VIRADA</text>
+  <text x="56" y="96" class="font-sans main-title">Do chat que só responde ao agente que age sozinho</text>
+  <text x="56" y="124" class="font-sans subtitle">Cada degrau adiciona capacidade operacional — mas também exige mais critério, dados limpos e travas de segurança.</text>
+
+  <g stroke="#94A3B8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="334" y1="365" x2="362" y2="365"/>
+    <polyline points="355,358 362,365 355,372"/>
+    <line x1="646" y1="365" x2="674" y2="365"/>
+    <polyline points="667,358 674,365 667,372"/>
+    <line x1="958" y1="365" x2="986" y2="365" stroke="#0D9488"/>
+    <polyline points="979,358 986,365 979,372" stroke="#0D9488"/>
+  </g>
+
+  <rect x="56" y="210" width="274" height="350" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="78" y="234" width="46" height="46" rx="12" fill="#F1F5F9"/>
+  <path d="M91 249 h20 a4 4 0 0 1 4 4 v9 a4 4 0 0 1 -4 4 h-11 l-5 5 v-5 h-4 a4 4 0 0 1 -4 -4 v-9 a4 4 0 0 1 4 -4 z" fill="none" stroke="#475569" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="96" cy="257" r="1.5" fill="#475569"/>
+  <circle cx="101" cy="257" r="1.5" fill="#475569"/>
+  <circle cx="106" cy="257" r="1.5" fill="#475569"/>
+
+  <text x="136" y="251" class="font-sans step-num" fill="#64748B">ETAPA 01</text>
+  <text x="136" y="274" class="font-sans card-title" fill="#0F172A">Chat reativo</text>
+  <rect x="78" y="298" width="230" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="92" y="320" class="font-sans card-quote" fill="#334155">“Você pergunta, ele responde”</text>
+
+  <g class="font-sans bullet-text" fill="#475569">
+    <circle cx="86" cy="364" r="3.5" fill="#94A3B8"/>
+    <text x="100" y="369">Só gera texto na conversa</text>
+    <circle cx="86" cy="404" r="3.5" fill="#94A3B8"/>
+    <text x="100" y="409">Não acessa arquivos nem</text>
+    <text x="100" y="427">sistemas da sua rotina</text>
+    <circle cx="86" cy="462" r="3.5" fill="#94A3B8"/>
+    <text x="100" y="467">Para assim que termina</text>
+    <text x="100" y="485">de responder à pergunta</text>
+  </g>
+  <rect x="78" y="514" width="230" height="28" rx="14" fill="#F1F5F9"/>
+  <text x="193" y="532" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#475569">Ação no mundo real: nenhuma</text>
+
+  <rect x="368" y="194" width="274" height="366" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.6"/>
+  <rect x="390" y="218" width="46" height="46" rx="12" fill="#EFF6FF"/>
+  <rect x="401" y="231" width="24" height="20" rx="3" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+  <line x1="411" y1="231" x2="411" y2="251" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="418" cy="241" r="2.2" fill="#2563EB"/>
+
+  <text x="448" y="235" class="font-sans step-num" fill="#2563EB">ETAPA 02</text>
+  <text x="448" y="258" class="font-sans card-title" fill="#0F172A">Copiloto assistido</text>
+  <rect x="390" y="284" width="230" height="34" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="404" y="306" class="font-sans card-quote" fill="#1E40AF">“Trabalha ao seu lado”</text>
+
+  <g class="font-sans bullet-text" fill="#475569">
+    <circle cx="398" cy="352" r="3.5" fill="#3B82F6"/>
+    <text x="412" y="357">Sugere textos, resumos e</text>
+    <text x="412" y="375">fórmulas dentro do app</text>
+    <circle cx="398" cy="410" r="3.5" fill="#3B82F6"/>
+    <text x="412" y="415">Depende do seu comando</text>
+    <text x="412" y="433">em cada passo da tarefa</text>
+    <circle cx="398" cy="468" r="3.5" fill="#3B82F6"/>
+    <text x="412" y="473">Você continua clicando,</text>
+    <text x="412" y="491">revisando e enviando tudo</text>
+  </g>
+  <rect x="390" y="514" width="230" height="28" rx="14" fill="#EFF6FF"/>
+  <text x="505" y="532" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#1D4ED8">Ação no mundo real: sob clique</text>
+
+  <rect x="680" y="178" width="274" height="382" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.6"/>
+  <rect x="702" y="202" width="46" height="46" rx="12" fill="#F0FDFA"/>
+  <circle cx="719" cy="225" r="5" fill="none" stroke="#0D9488" stroke-width="2.2"/>
+  <circle cx="733" cy="217" r="3.5" fill="none" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="733" cy="233" r="3.5" fill="none" stroke="#0D9488" stroke-width="2"/>
+  <line x1="723" y1="222" x2="730" y2="219" stroke="#0D9488" stroke-width="2"/>
+  <line x1="723" y1="228" x2="730" y2="231" stroke="#0D9488" stroke-width="2"/>
+
+  <text x="760" y="219" class="font-sans step-num" fill="#0F766E">ETAPA 03</text>
+  <text x="760" y="242" class="font-sans card-title" fill="#0F172A">IA com ferramentas</text>
+  <rect x="702" y="270" width="230" height="34" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="716" y="292" class="font-sans card-quote" fill="#115E59">“Consulta e aciona recursos”</text>
+
+  <g class="font-sans bullet-text" fill="#475569">
+    <circle cx="710" cy="340" r="3.5" fill="#0D9488"/>
+    <text x="724" y="345">Busca na web, lê planilhas</text>
+    <text x="724" y="363">e executa código sob pedido</text>
+    <circle cx="710" cy="400" r="3.5" fill="#0D9488"/>
+    <text x="724" y="405">Faz chamadas pontuais a</text>
+    <text x="724" y="423">APIs e documentos externos</text>
+    <circle cx="710" cy="460" r="3.5" fill="#0D9488"/>
+    <text x="724" y="465">Ainda precisa de alguém</text>
+    <text x="724" y="483">conduzindo cada rodada</text>
+  </g>
+  <rect x="702" y="514" width="230" height="28" rx="14" fill="#F0FDFA"/>
+  <text x="817" y="532" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#0F766E">Ação no mundo real: pontual</text>
+
+  <rect x="992" y="158" width="256" height="402" rx="16" fill="#0F172A" stroke="#0D9488" stroke-width="2"/>
+  <rect x="1168" y="172" width="64" height="24" rx="12" fill="#0D9488"/>
+  <text x="1200" y="188" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="700" fill="#FFFFFF">2026</text>
+
+  <rect x="1014" y="182" width="46" height="46" rx="12" fill="#134E4A"/>
+  <circle cx="1037" cy="205" r="10.5" fill="none" stroke="#5EEAD4" stroke-width="2.2" stroke-dasharray="46 14"/>
+  <circle cx="1037" cy="205" r="3.8" fill="#5EEAD4"/>
+  <polyline points="1045,195 1049,200 1043,202" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="1072" y="200" class="font-sans step-num" fill="#5EEAD4">ETAPA 04</text>
+  <text x="1072" y="224" class="font-sans card-title" fill="#FFFFFF">Agente de IA</text>
+  <rect x="1014" y="248" width="212" height="34" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="1026" y="270" class="font-sans card-quote" fill="#5EEAD4">“Planeja, age e acompanha”</text>
+
+  <g class="font-sans bullet-text" fill="#E2E8F0">
+    <circle cx="1022" cy="318" r="3.5" fill="#2DD4BF"/>
+    <text x="1035" y="323">Quebra uma meta em etapas</text>
+    <text x="1035" y="341">e guarda memória de contexto</text>
+    <circle cx="1022" cy="380" r="3.5" fill="#2DD4BF"/>
+    <text x="1035" y="385">Age entre e-mail, agenda,</text>
+    <text x="1035" y="403">arquivos e sistemas reais</text>
+    <circle cx="1022" cy="442" r="3.5" fill="#FBBF24"/>
+    <text x="1035" y="447" fill="#FEF3C7">Exige limites de permissão</text>
+    <text x="1035" y="465" fill="#FEF3C7">e validação humana clara</text>
+  </g>
+  <rect x="1014" y="514" width="212" height="28" rx="14" fill="#0D9488"/>
+  <text x="1120" y="532" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">Ação contínua + risco real</text>
+
+  <rect x="56" y="592" width="1192" height="62" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="80" y="618" class="font-sans axis-label">MENOS AUTONOMIA</text>
+  <text x="80" y="638" class="font-sans axis-sub">Só conversa e rascunho</text>
+
+  <line x1="295" y1="628" x2="962" y2="628" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="960,620 976,628 960,636" fill="#0F172A"/>
+  <text x="635" y="614" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#0F766E" letter-spacing="0.8">CRESCE O PODER DE EXECUÇÃO — E A NECESSIDADE DE GOVERNANÇA</text>
+
+  <text x="1224" y="618" text-anchor="end" class="font-sans axis-label">MAIS AUTONOMIA</text>
+  <text x="1224" y="638" text-anchor="end" class="font-sans axis-sub">Decisão e ação em sistemas</text>
+</svg>

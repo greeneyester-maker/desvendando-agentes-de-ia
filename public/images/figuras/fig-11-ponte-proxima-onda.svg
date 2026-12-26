@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 11.1 — A ponte entre agentes isolados e ecossistemas integrados</title>
+  <desc id="desc">Diagrama de transição mostrando o cenário atual de agentes isolados, a ponte construída por protocolos abertos como MCP e governança, e a próxima onda de ecossistemas colaborativos.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .z-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 1.1px; }
+      .z-title { font-size: 20px; font-weight: 800; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 11 · O RITMO FRENÉTICO E O PRÓXIMO CICLO</text>
+  <text x="56" y="92" class="font-sans main-title">A ponte para a próxima onda: de agentes soltos a ecossistemas</text>
+  <text x="56" y="120" class="font-sans subtitle">O salto de maturidade não espera uma AGI mágica — nasce de padrões abertos de conexão e governança clara.</text>
+
+  <g stroke="#0D9488" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="422" y1="364" x2="458" y2="364"/>
+    <polyline points="449,355 458,364 449,373"/>
+    <line x1="842" y1="364" x2="878" y2="364"/>
+    <polyline points="869,355 878,364 869,373"/>
+  </g>
+
+  <rect x="56" y="160" width="362" height="408" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+  <rect x="80" y="184" width="144" height="24" rx="12" fill="#F1F5F9"/>
+  <text x="152" y="200" text-anchor="middle" class="font-sans z-tag" fill="#475569">ESTÁGIO ATUAL</text>
+  <text x="80" y="238" class="font-sans z-title" fill="#0F172A">Agentes isolados</text>
+
+  <rect x="80" y="262" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="96" y="289" class="font-sans" font-size="14" font-weight="700" fill="#334155">Integrações artesanais</text>
+  <text x="96" y="311" class="font-sans" font-size="12.5" fill="#64748B">Cada ferramenta pede um conector próprio.</text>
+
+  <rect x="80" y="344" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="96" y="371" class="font-sans" font-size="14" font-weight="700" fill="#334155">Memória fragmentada</text>
+  <text x="96" y="393" class="font-sans" font-size="12.5" fill="#64748B">Um agente não conversa bem com outro.</text>
+
+  <rect x="80" y="426" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="96" y="453" class="font-sans" font-size="14" font-weight="700" fill="#334155">Debate barulhento sobre AGI</text>
+  <text x="96" y="475" class="font-sans" font-size="12.5" fill="#64748B">Muita especulação e pouca base pronta.</text>
+
+  <rect x="80" y="514" width="314" height="32" rx="16" fill="#F1F5F9"/>
+  <text x="237" y="534" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#475569">Valor local, difícil de escalar</text>
+
+  <rect x="466" y="160" width="368" height="408" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+  <rect x="490" y="184" width="166" height="24" rx="12" fill="#0D9488"/>
+  <text x="573" y="200" text-anchor="middle" class="font-sans z-tag" fill="#FFFFFF">A PONTE TÉCNICA</text>
+  <text x="490" y="238" class="font-sans z-title" fill="#0F172A">Protocolos + Governança</text>
+
+  <rect x="490" y="262" width="320" height="68" rx="10" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="506" y="289" class="font-sans" font-size="14" font-weight="700" fill="#0F766E">Padrões abertos (ex.: MCP)</text>
+  <text x="506" y="311" class="font-sans" font-size="12.5" fill="#334155">Um “USB universal” entre agentes e sistemas.</text>
+
+  <rect x="490" y="344" width="320" height="68" rx="10" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="506" y="371" class="font-sans" font-size="14" font-weight="700" fill="#0F766E">Identidade e auditoria</text>
+  <text x="506" y="393" class="font-sans" font-size="12.5" fill="#334155">Registro claro de quem pediu e o que foi feito.</text>
+
+  <rect x="490" y="426" width="320" height="68" rx="10" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="506" y="453" class="font-sans" font-size="14" font-weight="700" fill="#0F766E">Arquitetura de dados madura</text>
+  <text x="506" y="475" class="font-sans" font-size="12.5" fill="#334155">Fontes oficiais prontas para leitura segura.</text>
+
+  <rect x="490" y="514" width="320" height="32" rx="16" fill="#0D9488"/>
+  <text x="650" y="534" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Tema aprofundado nos Livros 2 e 3 da série</text>
+
+  <rect x="882" y="160" width="362" height="408" rx="16" fill="#0F172A" stroke="#0D9488" stroke-width="2"/>
+  <rect x="906" y="184" width="144" height="24" rx="12" fill="#134E4A"/>
+  <text x="978" y="200" text-anchor="middle" class="font-sans z-tag" fill="#5EEAD4">PRÓXIMA ONDA</text>
+  <text x="906" y="238" class="font-sans z-title" fill="#FFFFFF">Orquestração segura</text>
+
+  <rect x="906" y="262" width="314" height="68" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="922" y="289" class="font-sans" font-size="14" font-weight="700" fill="#5EEAD4">Especialistas cooperando</text>
+  <text x="922" y="311" class="font-sans" font-size="12.5" fill="#E2E8F0">Vários agentes precisos, não um “deus”.</text>
+
+  <rect x="906" y="344" width="314" height="68" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="922" y="371" class="font-sans" font-size="14" font-weight="700" fill="#5EEAD4">Humano no comando</text>
+  <text x="922" y="393" class="font-sans" font-size="12.5" fill="#E2E8F0">Estratégia, ética e exceções com pessoas.</text>
+
+  <rect x="906" y="426" width="314" height="68" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="922" y="453" class="font-sans" font-size="14" font-weight="700" fill="#5EEAD4">Escala com previsibilidade</text>
+  <text x="922" y="475" class="font-sans" font-size="12.5" fill="#E2E8F0">Operação contínua sem depender de improviso.</text>
+
+  <rect x="906" y="514" width="314" height="32" rx="16" fill="#134E4A"/>
+  <text x="1063" y="534" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#5EEAD4">Vantagem competitiva sustentável</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="168" height="28" rx="14" fill="#0D9488"/>
+  <text x="158" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">VISÃO DO CAPÍTULO 11</text>
+  <text x="260" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Quem domina dados, protocolos e limites hoje já está pronto para qualquer salto da próxima onda.</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 10.1 — Plano de 30 dias em quatro semanas até o portão de decisão</title>
+  <desc id="desc">Linha do tempo prática em quatro semanas — Diagnóstico, Alicerce, Piloto assistido e Medição real — conduzindo ao Portão de Decisão no Dia 30 com três caminhos: Escalar, Ajustar ou Parar.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .wk-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 1px; fill: #0F766E; }
+      .wk-title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+      .wk-body { font-size: 13px; font-weight: 400; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 10 · NA PRÁTICA</text>
+  <text x="56" y="92" class="font-sans main-title">O Plano de 30 dias: da escolha do caso ao portão de decisão</text>
+  <text x="56" y="120" class="font-sans subtitle">Quatro semanas curtas e verificáveis para provar valor real antes de investir em escala.</text>
+
+  <line x1="160" y1="184" x2="1080" y2="184" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="160" cy="184" r="14" fill="#0D9488"/>
+  <text x="160" y="189" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF">1</text>
+  <circle cx="394" cy="184" r="14" fill="#0D9488"/>
+  <text x="394" y="189" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF">2</text>
+  <circle cx="628" cy="184" r="14" fill="#0D9488"/>
+  <text x="628" y="189" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF">3</text>
+  <circle cx="862" cy="184" r="14" fill="#0D9488"/>
+  <text x="862" y="189" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF">4</text>
+  <circle cx="1116" cy="184" r="16" fill="#0F172A" stroke="#0D9488" stroke-width="3"/>
+  <text x="1116" y="189" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="800" fill="#5EEAD4">30</text>
+
+  <rect x="56" y="216" width="212" height="346" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="76" y="246" class="font-sans wk-tag">SEMANA 1 · DIAS 1–7</text>
+  <text x="76" y="274" class="font-sans wk-title">Diagnóstico</text>
+  <text x="76" y="306" class="font-sans wk-body">• Escolher 1 tarefa</text>
+  <text x="86" y="324" class="font-sans wk-body">repetitiva e clara</text>
+  <text x="76" y="352" class="font-sans wk-body">• Definir 1 dono</text>
+  <text x="86" y="370" class="font-sans wk-body">responsável</text>
+  <text x="76" y="398" class="font-sans wk-body">• Medir tempo e erros</text>
+  <text x="86" y="416" class="font-sans wk-body">atuais (linha de base)</text>
+  <rect x="76" y="488" width="172" height="52" rx="10" fill="#F0FDFA"/>
+  <text x="88" y="510" class="font-sans" font-size="11.5" font-weight="700" fill="#0F766E">ENTREGA:</text>
+  <text x="88" y="528" class="font-sans" font-size="12" fill="#334155">Escopo + meta em 1 pág.</text>
+
+  <rect x="290" y="216" width="212" height="346" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="310" y="246" class="font-sans wk-tag">SEMANA 2 · DIAS 8–14</text>
+  <text x="310" y="274" class="font-sans wk-title">Alicerce</text>
+  <text x="310" y="306" class="font-sans wk-body">• Limpar e padronizar</text>
+  <text x="320" y="324" class="font-sans wk-body">a fonte de dados</text>
+  <text x="310" y="352" class="font-sans wk-body">• Escrever regras e</text>
+  <text x="320" y="370" class="font-sans wk-body">exceções explícitas</text>
+  <text x="310" y="398" class="font-sans wk-body">• Configurar acessos</text>
+  <text x="320" y="416" class="font-sans wk-body">mínimos e travas</text>
+  <rect x="310" y="488" width="172" height="52" rx="10" fill="#F0FDFA"/>
+  <text x="322" y="510" class="font-sans" font-size="11.5" font-weight="700" fill="#0F766E">ENTREGA:</text>
+  <text x="322" y="528" class="font-sans" font-size="12" fill="#334155">Base pronta + permissões</text>
+
+  <rect x="524" y="216" width="212" height="346" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="544" y="246" class="font-sans wk-tag">SEMANA 3 · DIAS 15–21</text>
+  <text x="544" y="274" class="font-sans wk-title">Piloto assistido</text>
+  <text x="544" y="306" class="font-sans wk-body">• Rodar em modo</text>
+  <text x="554" y="324" class="font-sans wk-body">rascunho/aprovação</text>
+  <text x="544" y="352" class="font-sans wk-body">• Testar casos reais</text>
+  <text x="554" y="370" class="font-sans wk-body">e cenários difíceis</text>
+  <text x="544" y="398" class="font-sans wk-body">• Registrar cada falha</text>
+  <text x="554" y="416" class="font-sans wk-body">em um log simples</text>
+  <rect x="544" y="488" width="172" height="52" rx="10" fill="#F0FDFA"/>
+  <text x="556" y="510" class="font-sans" font-size="11.5" font-weight="700" fill="#0F766E">ENTREGA:</text>
+  <text x="556" y="528" class="font-sans" font-size="12" fill="#334155">Diário de acertos e erros</text>
+
+  <rect x="758" y="216" width="212" height="346" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.8"/>
+  <text x="778" y="246" class="font-sans wk-tag">SEMANA 4 · DIAS 22–29</text>
+  <text x="778" y="274" class="font-sans wk-title">Medição real</text>
+  <text x="778" y="306" class="font-sans wk-body">• Comparar antes vs.</text>
+  <text x="788" y="324" class="font-sans wk-body">depois em horas/erros</text>
+  <text x="778" y="352" class="font-sans wk-body">• Validar custo total</text>
+  <text x="788" y="370" class="font-sans wk-body">(tempo de revisão)</text>
+  <text x="778" y="398" class="font-sans wk-body">• Ouvir quem usa o</text>
+  <text x="788" y="416" class="font-sans wk-body">processo todo dia</text>
+  <rect x="778" y="488" width="172" height="52" rx="10" fill="#CCFBF1"/>
+  <text x="790" y="510" class="font-sans" font-size="11.5" font-weight="700" fill="#0F766E">ENTREGA:</text>
+  <text x="790" y="528" class="font-sans" font-size="12" fill="#0F172A">Placar objetivo de ganho</text>
+
+  <rect x="994" y="216" width="250" height="346" rx="16" fill="#0F172A" stroke="#0D9488" stroke-width="2.2"/>
+  <rect x="1016" y="236" width="142" height="24" rx="12" fill="#0D9488"/>
+  <text x="1087" y="252" text-anchor="middle" class="font-sans" font-size="11.5" font-weight="800" fill="#FFFFFF">PORTÃO · DIA 30</text>
+  <text x="1016" y="288" class="font-sans" font-size="19" font-weight="800" fill="#FFFFFF">Decisão objetiva</text>
+
+  <rect x="1016" y="310" width="206" height="68" rx="10" fill="#134E4A" stroke="#2DD4BF"/>
+  <text x="1032" y="335" class="font-sans" font-size="14" font-weight="800" fill="#5EEAD4">1. ESCALAR</text>
+  <text x="1032" y="357" class="font-sans" font-size="12.5" fill="#F8FAFC">Ganho provado e baixo erro.</text>
+
+  <rect x="1016" y="392" width="206" height="68" rx="10" fill="#451A03" stroke="#F59E0B"/>
+  <text x="1032" y="417" class="font-sans" font-size="14" font-weight="800" fill="#FCD34D">2. AJUSTAR</text>
+  <text x="1032" y="439" class="font-sans" font-size="12.5" fill="#FEF3C7">Corrigir dado ou regra + 15d.</text>
+
+  <rect x="1016" y="474" width="206" height="68" rx="10" fill="#450A0A" stroke="#F87171"/>
+  <text x="1032" y="499" class="font-sans" font-size="14" font-weight="800" fill="#FCA5A5">3. PARAR</text>
+  <text x="1032" y="521" class="font-sans" font-size="12.5" fill="#FEE2E2">Sem retorno ou risco alto.</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="168" height="28" rx="14" fill="#0D9488"/>
+  <text x="158" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">MÉTODO DO LIVRO</text>
+  <text x="260" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Desligar um piloto que não deu retorno no Dia 30 não é fracasso — é disciplina de gestão.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 5.1 — Movimento contínuo e Shadow AI versus produtividade real</title>
+  <desc id="desc">Comparativo visual entre a ilusão de movimento com Shadow AI e ferramentas improvisadas à esquerda, e a produtividade real com base organizada e métrica à direita.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .panel-title { font-size: 19px; font-weight: 800; }
+      .step-t { font-size: 15px; font-weight: 700; }
+      .step-d { font-size: 13.5px; font-weight: 400; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 5 · A ILUSÃO DA GRANDE MASSA</text>
+  <text x="56" y="92" class="font-sans main-title">Movimento constante não é produtividade — e alimenta a Shadow AI</text>
+  <text x="56" y="120" class="font-sans subtitle">Muita gente passa o dia “rodando agentes” em sistemas improvisados sem mover nenhum indicador real.</text>
+
+  <rect x="56" y="152" width="566" height="420" rx="16" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.8"/>
+  <rect x="56" y="152" width="566" height="10" rx="5" fill="#D97706"/>
+  <text x="82" y="196" class="font-sans panel-title" fill="#92400E">Ilusão de movimento (o que a maioria faz)</text>
+
+  <rect x="82" y="218" width="514" height="76" rx="10" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="102" y="247" class="font-sans step-t" fill="#92400E">1. Ferramentas improvisadas sem base de dados</text>
+  <text x="102" y="271" class="font-sans step-d" fill="#78350F">Agente lendo e-mails soltos, agendas bagunçadas e arquivos duplicados.</text>
+
+  <rect x="82" y="308" width="514" height="76" rx="10" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="102" y="337" class="font-sans step-t" fill="#92400E">2. Shadow AI crescendo fora do radar</text>
+  <text x="102" y="361" class="font-sans step-d" fill="#78350F">Pessoas colam dados da empresa em contas pessoais sem política de uso.</text>
+
+  <rect x="82" y="398" width="514" height="76" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="102" y="427" class="font-sans step-t" fill="#991B1B">3. Retrabalho disfarçado de velocidade</text>
+  <text x="102" y="451" class="font-sans step-d" fill="#7F1D1D">Gera dezenas de resumos e rascunhos que ninguém confia para enviar.</text>
+
+  <rect x="82" y="494" width="514" height="54" rx="10" fill="#FEE2E2"/>
+  <text x="339" y="526" text-anchor="middle" class="font-sans" font-size="14" font-weight="700" fill="#991B1B">Resultado: muito volume, zero ganho líquido e risco oculto</text>
+
+  <rect x="678" y="152" width="566" height="420" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="678" y="152" width="566" height="10" rx="5" fill="#0D9488"/>
+  <text x="704" y="196" class="font-sans panel-title" fill="#0F172A">Produtividade real (o que gera resultado)</text>
+
+  <rect x="704" y="218" width="514" height="76" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="247" class="font-sans step-t" fill="#0F172A">1. Um gargalo concreto com dono definido</text>
+  <text x="724" y="271" class="font-sans step-d" fill="#334155">Escolhe uma tarefa repetitiva de alto desgaste, em vez de “automatizar tudo”.</text>
+
+  <rect x="704" y="308" width="514" height="76" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="337" class="font-sans step-t" fill="#0F172A">2. Fonte oficial limpa e ambiente autorizado</text>
+  <text x="724" y="361" class="font-sans step-d" fill="#334155">O agente consulta dados oficiais com permissões claras e rastreáveis.</text>
+
+  <rect x="704" y="398" width="514" height="76" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="427" class="font-sans step-t" fill="#0F172A">3. Entrega medida antes e depois</text>
+  <text x="724" y="451" class="font-sans step-d" fill="#334155">Compara tempo gasto, taxa de erro e qualidade real antes de expandir.</text>
+
+  <rect x="704" y="494" width="514" height="54" rx="10" fill="#0F172A"/>
+  <text x="961" y="526" text-anchor="middle" class="font-sans" font-size="14" font-weight="700" fill="#5EEAD4">Resultado: menos ruído, tempo real devolvido e controle</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="166" height="28" rx="14" fill="#D97706"/>
+  <text x="157" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">ALERTA DO CAPÍTULO 5</text>
+  <text x="258" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Automatizar um fluxo desorganizado não resolve o problema — só acelera a produção de erros.</text>
+</svg>

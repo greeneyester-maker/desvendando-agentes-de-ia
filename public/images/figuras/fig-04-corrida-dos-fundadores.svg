@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 4.1 — A corrida de 2026: quatro apostas distintas em agentes de IA</title>
+  <desc id="desc">Quadro comparativo das quatro frentes de agentes destacadas em 2026 — Claude Duet, dots, Muse e Grok Bot — mostrando proposta central, foco principal e ponto de atenção.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .plat-name { font-size: 21px; font-weight: 800; fill: #0F172A; }
+      .plat-sub { font-size: 12.5px; font-weight: 600; fill: #64748B; }
+      .sec-label { font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #64748B; }
+      .sec-text { font-size: 13.5px; font-weight: 400; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 4 · A VISÃO DOS FUNDADORES</text>
+  <text x="56" y="92" class="font-sans main-title">A corrida de 2026: quatro desenhos diferentes de autonomia</text>
+  <text x="56" y="120" class="font-sans subtitle">Cada frente aposta em um equilíbrio distinto entre velocidade, integração ao computador e controle humano.</text>
+
+  <rect x="56" y="156" width="276" height="412" rx="16" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.6"/>
+  <rect x="56" y="156" width="276" height="10" rx="5" fill="#EA580C"/>
+  <text x="78" y="200" class="font-sans plat-name">Claude Duet</text>
+  <text x="78" y="220" class="font-sans plat-sub">Colaboração profunda e controle</text>
+  <rect x="78" y="242" width="232" height="84" rx="10" fill="#FFF7ED"/>
+  <text x="92" y="264" class="font-sans sec-label" fill="#C2410C">APOSTA CENTRAL</text>
+  <text x="92" y="286" class="font-sans sec-text">Trabalho em dupla com o</text>
+  <text x="92" y="306" class="font-sans sec-text">humano e foco em segurança.</text>
+  <text x="78" y="356" class="font-sans sec-label">ONDE BRILHA</text>
+  <text x="78" y="378" class="font-sans sec-text">• Tarefas analíticas e código</text>
+  <text x="78" y="400" class="font-sans sec-text">• Revisão antes de executar</text>
+  <text x="78" y="422" class="font-sans sec-text">• Raciocínio longo e cautela</text>
+  <rect x="78" y="454" width="232" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="92" y="476" class="font-sans sec-label">PONTO DE ATENÇÃO</text>
+  <text x="92" y="498" class="font-sans sec-text">Exige contexto bem escrito e</text>
+  <text x="92" y="518" class="font-sans sec-text">permissões calibradas.</text>
+
+  <rect x="360" y="156" width="276" height="412" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.6"/>
+  <rect x="360" y="156" width="276" height="10" rx="5" fill="#0D9488"/>
+  <text x="382" y="200" class="font-sans plat-name">dots</text>
+  <text x="382" y="220" class="font-sans plat-sub">Fluxos conectados e rotina ágil</text>
+  <rect x="382" y="242" width="232" height="84" rx="10" fill="#F0FDFA"/>
+  <text x="396" y="264" class="font-sans sec-label" fill="#0F766E">APOSTA CENTRAL</text>
+  <text x="396" y="286" class="font-sans sec-text">Ligar pontos entre apps e</text>
+  <text x="396" y="306" class="font-sans sec-text">automatizar etapas do dia.</text>
+  <text x="382" y="356" class="font-sans sec-label">ONDE BRILHA</text>
+  <text x="382" y="378" class="font-sans sec-text">• Rotinas leves e recorrentes</text>
+  <text x="382" y="400" class="font-sans sec-text">• Conexão rápida entre tarefas</text>
+  <text x="382" y="422" class="font-sans sec-text">• Interface simples de adotar</text>
+  <rect x="382" y="454" width="232" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="396" y="476" class="font-sans sec-label">PONTO DE ATENÇÃO</text>
+  <text x="396" y="498" class="font-sans sec-text">Facilidade de ligar pode gerar</text>
+  <text x="396" y="518" class="font-sans sec-text">uso solto sem governança.</text>
+
+  <rect x="664" y="156" width="276" height="412" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.6"/>
+  <rect x="664" y="156" width="276" height="10" rx="5" fill="#2563EB"/>
+  <text x="686" y="200" class="font-sans plat-name">Muse</text>
+  <text x="686" y="220" class="font-sans plat-sub">Assistente proativo no cotidiano</text>
+  <rect x="686" y="242" width="232" height="84" rx="10" fill="#EFF6FF"/>
+  <text x="700" y="264" class="font-sans sec-label" fill="#1D4ED8">APOSTA CENTRAL</text>
+  <text x="700" y="286" class="font-sans sec-text">Agir sobre e-mail, agenda e</text>
+  <text x="700" y="306" class="font-sans sec-text">contexto pessoal em tempo real.</text>
+  <text x="686" y="356" class="font-sans sec-label">ONDE BRILHA</text>
+  <text x="686" y="378" class="font-sans sec-text">• Triagem e organização diária</text>
+  <text x="686" y="400" class="font-sans sec-text">• Acompanhamento proativo</text>
+  <text x="686" y="422" class="font-sans sec-text">• Modo de contenção (Lockdown)</text>
+  <rect x="686" y="454" width="232" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="700" y="476" class="font-sans sec-label">PONTO DE ATENÇÃO</text>
+  <text x="700" y="498" class="font-sans sec-text">Sem travas rígidas, falha com</text>
+  <text x="700" y="518" class="font-sans sec-text">phishing e ruído de caixa postal.</text>
+
+  <rect x="968" y="156" width="276" height="412" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="968" y="156" width="276" height="10" rx="5" fill="#0F172A"/>
+  <text x="990" y="200" class="font-sans plat-name">Grok Bot</text>
+  <text x="990" y="220" class="font-sans plat-sub">Velocidade e escala em tempo real</text>
+  <rect x="990" y="242" width="232" height="84" rx="10" fill="#F1F5F9"/>
+  <text x="1004" y="264" class="font-sans sec-label" fill="#0F172A">APOSTA CENTRAL</text>
+  <text x="1004" y="286" class="font-sans sec-text">Autonomia agressiva ligada a</text>
+  <text x="1004" y="306" class="font-sans sec-text">sinais rápidos e web ao vivo.</text>
+  <text x="990" y="356" class="font-sans sec-label">ONDE BRILHA</text>
+  <text x="990" y="378" class="font-sans sec-text">• Monitoramento em tempo real</text>
+  <text x="990" y="400" class="font-sans sec-text">• Resposta veloz a eventos</text>
+  <text x="990" y="422" class="font-sans sec-text">• Execução direta sem rodeios</text>
+  <rect x="990" y="454" width="232" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1004" y="476" class="font-sans sec-label">PONTO DE ATENÇÃO</text>
+  <text x="1004" y="498" class="font-sans sec-text">Maior risco de agir rápido demais</text>
+  <text x="1004" y="518" class="font-sans sec-text">em ambientes corporativos.</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="176" height="28" rx="14" fill="#0D9488"/>
+  <text x="162" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">CRITÉRIO DO CAPÍTULO 4</text>
+  <text x="268" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Não escolha pelo nome da moda — escolha pela arquitetura que respeita seus dados e seu nível de risco.</text>
+</svg>

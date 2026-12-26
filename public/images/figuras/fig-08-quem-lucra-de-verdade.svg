@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 8.1 — Os quatro pilares da pequena parcela que gera lucro real</title>
+  <desc id="desc">Diagrama de quatro pilares sustentando o retorno mensurável: Processo mapeado, Dado estruturado, Integração real e Métrica antes e depois.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .p-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; fill: #0F766E; }
+      .p-title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .p-body { font-size: 13.5px; font-weight: 400; fill: #475569; }
+      .p-foot { font-size: 12.5px; font-weight: 700; fill: #0F766E; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 8 · QUEM GERA LUCRO DE VERDADE</text>
+  <text x="56" y="92" class="font-sans main-title">Os quatro pilares que separam retorno real de experimento solto</text>
+  <text x="56" y="120" class="font-sans subtitle">Os times que colhem ganho financeiro combinam estas quatro disciplinas antes de escalar qualquer agente.</text>
+
+  <rect x="56" y="154" width="1188" height="82" rx="16" fill="#0F172A" stroke="#0D9488" stroke-width="2"/>
+  <text x="650" y="188" text-anchor="middle" class="font-sans" font-size="13" font-weight="700" fill="#5EEAD4" letter-spacing="1.6">RESULTADO DE QUEM APLICA O MÉTODO</text>
+  <text x="650" y="218" text-anchor="middle" class="font-sans" font-size="22" font-weight="800" fill="#FFFFFF">Horas liberadas · Retrabalho cortado · Decisão mais rápida com margem real</text>
+
+  <g stroke="#0D9488" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="194" y1="264" x2="194" y2="240"/>
+    <polyline points="187,247 194,240 201,247"/>
+    <line x1="498" y1="264" x2="498" y2="240"/>
+    <polyline points="491,247 498,240 505,247"/>
+    <line x1="802" y1="264" x2="802" y2="240"/>
+    <polyline points="795,247 802,240 809,247"/>
+    <line x1="1106" y1="264" x2="1106" y2="240"/>
+    <polyline points="1099,247 1106,240 1113,247"/>
+  </g>
+
+  <rect x="56" y="268" width="276" height="300" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="78" y="290" width="96" height="24" rx="12" fill="#F0FDFA"/>
+  <text x="126" y="306" text-anchor="middle" class="font-sans p-num">PILAR 01</text>
+  <text x="78" y="344" class="font-sans p-title">Processo mapeado</text>
+  <text x="78" y="376" class="font-sans p-body">Define exatamente onde</text>
+  <text x="78" y="396" class="font-sans p-body">está o gargalo, quem é o</text>
+  <text x="78" y="416" class="font-sans p-body">dono e qual critério diz</text>
+  <text x="78" y="436" class="font-sans p-body">se a entrega está certa.</text>
+  <rect x="78" y="486" width="232" height="58" rx="10" fill="#F0FDFA"/>
+  <text x="92" y="510" class="font-sans p-foot">Pergunta-chave:</text>
+  <text x="92" y="530" class="font-sans" font-size="12.5" fill="#334155">Qual etapa trava o time hoje?</text>
+
+  <rect x="360" y="268" width="276" height="300" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="382" y="290" width="96" height="24" rx="12" fill="#F0FDFA"/>
+  <text x="430" y="306" text-anchor="middle" class="font-sans p-num">PILAR 02</text>
+  <text x="382" y="344" class="font-sans p-title">Dado estruturado</text>
+  <text x="382" y="376" class="font-sans p-body">Conecta o agente a bases</text>
+  <text x="382" y="396" class="font-sans p-body">oficiais, limpas e com</text>
+  <text x="382" y="416" class="font-sans p-body">nomenclatura padronizada,</text>
+  <text x="382" y="436" class="font-sans p-body">sem planilhas duplicadas.</text>
+  <rect x="382" y="486" width="232" height="58" rx="10" fill="#F0FDFA"/>
+  <text x="396" y="510" class="font-sans p-foot">Pergunta-chave:</text>
+  <text x="396" y="530" class="font-sans" font-size="12.5" fill="#334155">O dado é confiável na origem?</text>
+
+  <rect x="664" y="268" width="276" height="300" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="686" y="290" width="96" height="24" rx="12" fill="#F0FDFA"/>
+  <text x="734" y="306" text-anchor="middle" class="font-sans p-num">PILAR 03</text>
+  <text x="686" y="344" class="font-sans p-title">Integração real</text>
+  <text x="686" y="376" class="font-sans p-body">Coloca o agente dentro do</text>
+  <text x="686" y="396" class="font-sans p-body">fluxo onde o time trabalha,</text>
+  <text x="686" y="416" class="font-sans p-body">evitando copiar e colar</text>
+  <text x="686" y="436" class="font-sans p-body">manual entre dez abas.</text>
+  <rect x="686" y="486" width="232" height="58" rx="10" fill="#F0FDFA"/>
+  <text x="700" y="510" class="font-sans p-foot">Pergunta-chave:</text>
+  <text x="700" y="530" class="font-sans" font-size="12.5" fill="#334155">Ele opera no fluxo oficial?</text>
+
+  <rect x="968" y="268" width="276" height="300" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="990" y="290" width="96" height="24" rx="12" fill="#F0FDFA"/>
+  <text x="1038" y="306" text-anchor="middle" class="font-sans p-num">PILAR 04</text>
+  <text x="990" y="344" class="font-sans p-title">Métrica antes/depois</text>
+  <text x="990" y="376" class="font-sans p-body">Registra a linha de base</text>
+  <text x="990" y="396" class="font-sans p-body">antes do piloto e audita</text>
+  <text x="990" y="416" class="font-sans p-body">tempo, erro e custo real</text>
+  <text x="990" y="436" class="font-sans p-body">após a implantação.</text>
+  <rect x="990" y="486" width="232" height="58" rx="10" fill="#F0FDFA"/>
+  <text x="1004" y="510" class="font-sans p-foot">Pergunta-chave:</text>
+  <text x="1004" y="530" class="font-sans" font-size="12.5" fill="#334155">O ganho aparece no número?</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="168" height="28" rx="14" fill="#0D9488"/>
+  <text x="158" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">LIÇÃO DO CAPÍTULO 8</text>
+  <text x="260" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Lucro com agentes não vem da assinatura mais cara — vem de conectar processo, dado limpo e medição.</text>
+</svg>

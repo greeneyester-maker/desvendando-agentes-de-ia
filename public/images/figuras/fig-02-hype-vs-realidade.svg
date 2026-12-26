@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 2.1 — O que o hype promete versus o que a operação real exige</title>
+  <desc id="desc">Comparativo em duas colunas contrastando quatro promessas exageradas do mercado de agentes de IA com as quatro exigências reais da operação no dia a dia.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .col-head { font-size: 18px; font-weight: 700; }
+      .item-title { font-size: 15.5px; font-weight: 700; }
+      .item-sub { font-size: 13.5px; font-weight: 400; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 2 · A OBSESSÃO GLOBAL</text>
+  <text x="56" y="92" class="font-sans main-title">O que o hype promete versus o que a operação real exige</text>
+  <text x="56" y="120" class="font-sans subtitle">Separar demonstração de palco de rotina corporativa evita investir tempo e dinheiro em promessas vazias.</text>
+
+  <rect x="56" y="150" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.8"/>
+  <rect x="56" y="150" width="560" height="52" rx="16" fill="#FEF2F2"/>
+  <rect x="56" y="186" width="560" height="16" fill="#FEF2F2"/>
+  <circle cx="84" cy="176" r="10" fill="#DC2626"/>
+  <text x="84" y="181" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF">!</text>
+  <text x="106" y="182" class="font-sans col-head" fill="#991B1B">DISCURSO DO HYPE (PALCO)</text>
+
+  <rect x="78" y="218" width="516" height="74" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="96" y="246" class="font-sans item-title" fill="#991B1B">1. “Substitui equipes inteiras da noite para o dia”</text>
+  <text x="96" y="270" class="font-sans item-sub" fill="#7F1D1D">Vende autonomia total como se o contexto do negócio não importasse.</text>
+
+  <rect x="78" y="304" width="516" height="74" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="96" y="332" class="font-sans item-title" fill="#991B1B">2. “Funciona sem precisar arrumar seus dados”</text>
+  <text x="96" y="356" class="font-sans item-sub" fill="#7F1D1D">Ignora planilhas quebradas, regras tácitas e fontes conflitantes.</text>
+
+  <rect x="78" y="390" width="516" height="74" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="96" y="418" class="font-sans item-title" fill="#991B1B">3. “É só plugar, apertar um botão e esquecer”</text>
+  <text x="96" y="442" class="font-sans item-sub" fill="#7F1D1D">Esconde o custo de manutenção, revisão e controle de permissões.</text>
+
+  <rect x="78" y="476" width="516" height="74" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="96" y="504" class="font-sans item-title" fill="#991B1B">4. “Todo processo fica 10× mais rápido imediatamente”</text>
+  <text x="96" y="528" class="font-sans item-sub" fill="#7F1D1D">Confunde velocidade de geração com ganho real no resultado final.</text>
+
+  <circle cx="650" cy="362" r="24" fill="#0F172A"/>
+  <text x="650" y="368" text-anchor="middle" class="font-sans" font-size="14" font-weight="800" fill="#5EEAD4">VS</text>
+
+  <rect x="684" y="150" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="684" y="150" width="560" height="52" rx="16" fill="#0F172A"/>
+  <rect x="684" y="186" width="560" height="16" fill="#0F172A"/>
+  <circle cx="712" cy="176" r="10" fill="#0D9488"/>
+  <polyline points="707,176 711,180 718,172" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="734" y="182" class="font-sans col-head" fill="#FFFFFF">EXIGÊNCIA DA OPERAÇÃO REAL</text>
+
+  <rect x="706" y="218" width="516" height="74" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="246" class="font-sans item-title" fill="#0F172A">1. Acelera etapas específicas com supervisão humana</text>
+  <text x="724" y="270" class="font-sans item-sub" fill="#334155">Gera valor real quando assume tarefas repetitivas bem delimitadas.</text>
+
+  <rect x="706" y="304" width="516" height="74" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="332" class="font-sans item-title" fill="#0F172A">2. Depende de base estruturada e regras explícitas</text>
+  <text x="724" y="356" class="font-sans item-sub" fill="#334155">Sem dado confiável, o agente só automatiza e amplia inconsistências.</text>
+
+  <rect x="706" y="390" width="516" height="74" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="418" class="font-sans item-title" fill="#0F172A">3. Exige dono, fronteiras de acesso e rotina de revisão</text>
+  <text x="724" y="442" class="font-sans item-sub" fill="#334155">Precisa de monitoramento periódico como qualquer sistema crítico.</text>
+
+  <rect x="706" y="476" width="516" height="74" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="724" y="504" class="font-sans item-title" fill="#0F172A">4. Só gera retorno onde há métrica antes e depois</text>
+  <text x="724" y="528" class="font-sans item-sub" fill="#334155">Ganho de verdade se mede em horas liberadas, erro evitado ou receita.</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="166" height="28" rx="14" fill="#0D9488"/>
+  <text x="157" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">FILTRO DO CAPÍTULO 2</text>
+  <text x="258" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Demonstração de palco impressiona em 2 minutos; operação madura precisa rodar 200 dias sem quebrar.</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura B.1 — Semáforo prático de decisão: não ative, ajuste ou siga em frente</title>
+  <desc id="desc">Checklist visual em formato de semáforo com três colunas: Não ative (vermelho), Ajuste antes (âmbar) e Pode ativar em piloto controlado (verde).</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .col-title { font-size: 21px; font-weight: 800; }
+      .col-sub { font-size: 13px; font-weight: 600; }
+      .chk { font-size: 14px; font-weight: 500; fill: #1E293B; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">SEÇÃO BÔNUS · CHECKLIST PRÁTICO “NÃO ATIVE”</text>
+  <text x="56" y="92" class="font-sans main-title">Semáforo de prontidão: quando segurar a chave e quando avançar</text>
+  <text x="56" y="120" class="font-sans subtitle">Use estes 12 critérios objetivos antes de conectar qualquer agente a e-mails, planilhas ou sistemas reais.</text>
+
+  <rect x="56" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2"/>
+  <rect x="56" y="156" width="374" height="84" rx="16" fill="#FEF2F2"/>
+  <rect x="56" y="220" width="374" height="20" fill="#FEF2F2"/>
+  <circle cx="96" cy="198" r="20" fill="#DC2626"/>
+  <line x1="88" y1="190" x2="104" y2="206" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="104" y1="190" x2="88" y2="206" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="130" y="194" class="font-sans col-title" fill="#991B1B">NÃO ATIVE</text>
+  <text x="130" y="214" class="font-sans col-sub" fill="#B91C1C">Sinal vermelho · segure agora</text>
+
+  <g class="font-sans chk">
+    <circle cx="84" cy="276" r="5" fill="#DC2626"/>
+    <text x="100" y="281">Não existe um dono responsável</text>
+    <text x="100" y="300" font-size="12.5" fill="#64748B">Ninguém audita se o agente errar.</text>
+    <circle cx="84" cy="342" r="5" fill="#DC2626"/>
+    <text x="100" y="347">Dados confusos ou sem fonte oficial</text>
+    <text x="100" y="366" font-size="12.5" fill="#64748B">Várias versões da mesma planilha.</text>
+    <circle cx="84" cy="408" r="5" fill="#DC2626"/>
+    <text x="100" y="413">Acesso total a e-mail ou financeiro</text>
+    <text x="100" y="432" font-size="12.5" fill="#64748B">Pode disparar ação irreversível.</text>
+    <circle cx="84" cy="474" r="5" fill="#DC2626"/>
+    <text x="100" y="479">Sem botão rápido de pausa/reversão</text>
+    <text x="100" y="498" font-size="12.5" fill="#64748B">Impossível desfazer falhas em lote.</text>
+  </g>
+  <rect x="78" y="520" width="330" height="32" rx="16" fill="#FEE2E2"/>
+  <text x="243" y="540" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#991B1B">1 item aqui já basta para NÃO ligar</text>
+
+  <rect x="463" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#FCD34D" stroke-width="2"/>
+  <rect x="463" y="156" width="374" height="84" rx="16" fill="#FFFBEB"/>
+  <rect x="463" y="220" width="374" height="20" fill="#FFFBEB"/>
+  <circle cx="503" cy="198" r="20" fill="#D97706"/>
+  <text x="503" y="206" text-anchor="middle" class="font-sans" font-size="22" font-weight="800" fill="#FFFFFF">!</text>
+  <text x="537" y="194" class="font-sans col-title" fill="#92400E">AJUSTE ANTES</text>
+  <text x="537" y="214" class="font-sans col-sub" fill="#B45309">Sinal amarelo · corrija a base</text>
+
+  <g class="font-sans chk">
+    <circle cx="491" cy="276" r="5" fill="#D97706"/>
+    <text x="507" y="281">Processo só parcialmente escrito</text>
+    <text x="507" y="300" font-size="12.5" fill="#64748B">Exceções ainda vivem na cabeça do time.</text>
+    <circle cx="491" cy="342" r="5" fill="#D97706"/>
+    <text x="507" y="347">Falta modo rascunho configurado</text>
+    <text x="507" y="366" font-size="12.5" fill="#64748B">Agente ainda pode agir sem revisão.</text>
+    <circle cx="491" cy="408" r="5" fill="#D97706"/>
+    <text x="507" y="413">Métrica de sucesso ainda vaga</text>
+    <text x="507" y="432" font-size="12.5" fill="#64748B">Sem linha de base para comparar ganho.</text>
+    <circle cx="491" cy="474" r="5" fill="#D97706"/>
+    <text x="507" y="479">Testado apenas em exemplos fáceis</text>
+    <text x="507" y="498" font-size="12.5" fill="#64748B">Ainda não enfrentou ruído nem phishing.</text>
+  </g>
+  <rect x="485" y="520" width="330" height="32" rx="16" fill="#FEF3C7"/>
+  <text x="650" y="540" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#92400E">Corrija estes pontos antes do piloto</text>
+
+  <rect x="870" y="156" width="374" height="414" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="2"/>
+  <rect x="870" y="156" width="374" height="84" rx="16" fill="#F0FDFA"/>
+  <rect x="870" y="220" width="374" height="20" fill="#F0FDFA"/>
+  <circle cx="910" cy="198" r="20" fill="#0D9488"/>
+  <polyline points="901,198 908,205 920,191" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="944" y="194" class="font-sans col-title" fill="#0F172A">PODE ATIVAR</text>
+  <text x="944" y="214" class="font-sans col-sub" fill="#0F766E">Sinal verde · piloto controlado</text>
+
+  <g class="font-sans chk">
+    <circle cx="898" cy="276" r="5" fill="#0D9488"/>
+    <text x="914" y="281">Escopo pequeno, claro e mensurável</text>
+    <text x="914" y="300" font-size="12.5" fill="#64748B">1 tarefa concreta e 1 dono definido.</text>
+    <circle cx="898" cy="342" r="5" fill="#0D9488"/>
+    <text x="914" y="347">Fonte oficial limpa e estruturada</text>
+    <text x="914" y="366" font-size="12.5" fill="#64748B">Dados confiáveis e permissões mínimas.</text>
+    <circle cx="898" cy="408" r="5" fill="#0D9488"/>
+    <text x="914" y="413">Aprovação humana em ações críticas</text>
+    <text x="914" y="432" font-size="12.5" fill="#64748B">Modo rascunho + trava de links ativos.</text>
+    <circle cx="898" cy="474" r="5" fill="#0D9488"/>
+    <text x="914" y="479">Portão de decisão marcado no Dia 30</text>
+    <text x="914" y="498" font-size="12.5" fill="#64748B">Critério pronto para escalar ou parar.</text>
+  </g>
+  <rect x="892" y="520" width="330" height="32" rx="16" fill="#0D9488"/>
+  <text x="1057" y="540" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Pronto para rodar com segurança</text>
+
+  <rect x="56" y="596" width="1188" height="60" rx="12" fill="#0F172A"/>
+  <rect x="74" y="612" width="168" height="28" rx="14" fill="#0D9488"/>
+  <text x="158" y="630" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">REGRA DE OURO</text>
+  <text x="260" y="631" class="font-sans" font-size="15" font-weight="500" fill="#F8FAFC">Na dúvida, segure a chave: um agente desligado não prejudica a operação; um mal configurado, sim.</text>
+</svg>

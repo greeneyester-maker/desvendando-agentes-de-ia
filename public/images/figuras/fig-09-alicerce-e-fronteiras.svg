@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 690" width="1300" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 9.1 — O alicerce de dados e a escada segura de permissões</title>
+  <desc id="desc">Escada progressiva em quatro níveis de permissão sobre um alicerce de dados estruturados: Somente leitura, Modo rascunho, Aprovação humana e Execução delimitada.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #0F766E; }
+      .main-title { font-size: 30px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
+      .lvl-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 1px; }
+      .lvl-title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .lvl-body { font-size: 13.5px; font-weight: 400; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="1300" height="690" fill="#F8FAFC" rx="16"/>
+  <rect x="1" y="1" width="1298" height="688" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="15"/>
+
+  <text x="56" y="54" class="font-sans eyebrow">CAPÍTULO 9 · O ALICERCE ESQUECIDO</text>
+  <text x="56" y="92" class="font-sans main-title">Autonomia segura sobe em degraus — sempre sobre dados limpos</text>
+  <text x="56" y="120" class="font-sans subtitle">Em vez de entregar acesso total no primeiro dia, libere permissões conforme o agente prova confiabilidade.</text>
+
+  <g stroke="#0D9488" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="336" y1="418" x2="360" y2="418"/>
+    <polyline points="353,411 360,418 353,425"/>
+    <line x1="640" y1="364" x2="664" y2="364"/>
+    <polyline points="657,357 664,364 657,371"/>
+    <line x1="944" y1="310" x2="968" y2="310"/>
+    <polyline points="961,303 968,310 961,317"/>
+  </g>
+
+  <rect x="56" y="316" width="276" height="236" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="78" y="338" width="96" height="24" rx="12" fill="#F1F5F9"/>
+  <text x="126" y="354" text-anchor="middle" class="font-sans lvl-tag" fill="#475569">NÍVEL 01</text>
+  <text x="78" y="390" class="font-sans lvl-title">Somente leitura</text>
+  <text x="78" y="420" class="font-sans lvl-body">Consulta arquivos, resume</text>
+  <text x="78" y="440" class="font-sans lvl-body">relatórios e aponta desvios</text>
+  <text x="78" y="460" class="font-sans lvl-body">sem alterar nenhum dado.</text>
+  <rect x="78" y="502" width="232" height="30" rx="15" fill="#F1F5F9"/>
+  <text x="194" y="521" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#334155">Risco: baixíssimo</text>
+
+  <rect x="360" y="264" width="276" height="288" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.6"/>
+  <rect x="382" y="286" width="96" height="24" rx="12" fill="#EFF6FF"/>
+  <text x="430" y="302" text-anchor="middle" class="font-sans lvl-tag" fill="#1D4ED8">NÍVEL 02</text>
+  <text x="382" y="338" class="font-sans lvl-title">Modo rascunho</text>
+  <text x="382" y="368" class="font-sans lvl-body">Prepara e-mails, alertas,</text>
+  <text x="382" y="388" class="font-sans lvl-body">lançamentos e propostas,</text>
+  <text x="382" y="408" class="font-sans lvl-body">mas não envia nem salva</text>
+  <text x="382" y="428" class="font-sans lvl-body">nada em produção sozinho.</text>
+  <rect x="382" y="502" width="232" height="30" rx="15" fill="#EFF6FF"/>
+  <text x="498" y="521" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#1D4ED8">Risco: baixo · fácil auditar</text>
+
+  <rect x="664" y="212" width="276" height="340" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="686" y="234" width="128" height="24" rx="12" fill="#F0FDFA"/>
+  <text x="750" y="250" text-anchor="middle" class="font-sans lvl-tag" fill="#0F766E">NÍVEL 03 · PADRÃO</text>
+  <text x="686" y="286" class="font-sans lvl-title">Aprovação humana</text>
+  <text x="686" y="316" class="font-sans lvl-body">Executa a preparação inteira</text>
+  <text x="686" y="336" class="font-sans lvl-body">e pausa no ponto crítico,</text>
+  <text x="686" y="356" class="font-sans lvl-body">exigindo o “sim” explícito</text>
+  <text x="686" y="376" class="font-sans lvl-body">de um responsável antes</text>
+  <text x="686" y="396" class="font-sans lvl-body">de disparar a ação real.</text>
+  <rect x="686" y="502" width="232" height="30" rx="15" fill="#CCFBF1"/>
+  <text x="802" y="521" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#0F766E">Ideal para a maioria das rotinas</text>
+
+  <rect x="968" y="160" width="276" height="392" rx="16" fill="#0F172A" stroke="#0D9488" stroke-width="2"/>
+  <rect x="990" y="182" width="144" height="24" rx="12" fill="#134E4A"/>
+  <text x="1062" y="198" text-anchor="middle" class="font-sans lvl-tag" fill="#5EEAD4">NÍVEL 04 · MADURO</text>
+  <text x="990" y="234" class="font-sans" font-size="19" font-weight="700" fill="#FFFFFF">Execução delimitada</text>
+  <text x="990" y="266" class="font-sans" font-size="13.5" fill="#E2E8F0">Age sozinho apenas em</text>
+  <text x="990" y="286" class="font-sans" font-size="13.5" fill="#E2E8F0">fluxos já validados, com</text>
+  <text x="990" y="306" class="font-sans" font-size="13.5" fill="#E2E8F0">teto de valor/alcance,</text>
+  <text x="990" y="326" class="font-sans" font-size="13.5" fill="#E2E8F0">registro completo (log) e</text>
+  <text x="990" y="346" class="font-sans" font-size="13.5" fill="#E2E8F0">botão imediato de reversão.</text>
+  <rect x="990" y="392" width="232" height="74" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="1006" y="416" class="font-sans" font-size="12" font-weight="700" fill="#FBBF24">REGRA DE OURO</text>
+  <text x="1006" y="438" class="font-sans" font-size="12.5" fill="#F8FAFC">Só sobe para cá após provar</text>
+  <text x="1006" y="456" class="font-sans" font-size="12.5" fill="#F8FAFC">estabilidade no Nível 3.</text>
+  <rect x="990" y="502" width="232" height="30" rx="15" fill="#0D9488"/>
+  <text x="1106" y="521" text-anchor="middle" class="font-sans" font-size="12" font-weight="700" fill="#FFFFFF">Autonomia com perímetro</text>
+
+  <rect x="56" y="576" width="1188" height="80" rx="14" fill="#0F172A" stroke="#0D9488" stroke-width="2"/>
+  <text x="650" y="608" text-anchor="middle" class="font-sans" font-size="13" font-weight="800" fill="#5EEAD4" letter-spacing="1.6">ALICERCE OBRIGATÓRIO DE TODOS OS NÍVEIS</text>
+  <text x="650" y="636" text-anchor="middle" class="font-sans" font-size="17" font-weight="700" fill="#FFFFFF">Base de dados estruturada · Fontes oficiais únicas · Regras de negócio claras · Dono responsável</text>
+</svg>
