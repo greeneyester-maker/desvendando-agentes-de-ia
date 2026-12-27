@@ -15,7 +15,7 @@ import { QuestionBlock } from "./QuestionBlock";
 import { FIGURE_SOURCES } from "@/data/figures";
 import { PixModal } from "./PixModal";
 import { ShareButton } from "./ShareButton";
-import { ChapterAudioPlayer } from "./ChapterAudioPlayer";
+import { CHAPTER_AUDIO, ChapterAudioPlayer } from "./ChapterAudioPlayer";
 import { cn } from "@/lib/utils";
 import { isChapterLocked } from "@/lib/pix";
 import { useFocusMode } from "@/lib/focusMode";
@@ -86,7 +86,9 @@ export function ChapterView({
       <div className="mt-3 flex justify-end">
         <ShareButton chapterId={chapter.id} chapterLabel={chapter.label} chapterTitle={chapter.title} />
       </div>
-      <ChapterAudioPlayer chapterId={chapter.id} chapterLabel={chapter.label} />
+      {CHAPTER_AUDIO[chapter.id] && (
+        <ChapterAudioPlayer key={chapter.id} chapterId={chapter.id} />
+      )}
       <div
         className="mt-8 space-y-6"
         style={{ fontSize: "var(--reading-size)", lineHeight: "var(--reading-leading)" }}

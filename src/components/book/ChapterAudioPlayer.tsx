@@ -1,265 +1,297 @@
-import { Download, Headphones, Mic, Pause, Play, RotateCcw, RotateCw } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
-import { CHAPTER_AUDIO, type AudioTrack } from "@/data/audio";
-import { claimAudioFocus, releaseAudioFocus } from "@/lib/audioBus";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Headphones, Mic, Pause, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
+import {
+  SPEEDS,
+  clearActiveAudio,
+  fmt,
+  pauseActiveAudio,
+  setActiveAudio,
+} from "@/lib/audioBus";
+
+type Faixa = "resumo" | "podcast";
+
+export interface ChapterAudioEntry {
+  /** Síntese rápida do capítulo (< 2 min). */
+  resumo: string;
+  /** Conversa com exemplos e metáforas extras; ausente enquanto o arquivo não existe. */
+  podcast?: string;
+}
+
+/**
+ * Player de áudio do capítulo (resumo + podcast), replicando o modelo do Livro 03
+ * com a paleta Índigo & Cristal do Livro 04 e sem botão de download.
+ * Arquivos em public/audio; caminhos via import.meta.env.BASE_URL (GitHub Pages).
+ */
+
+const BASE = import.meta.env.BASE_URL;
+
+/** Habilita a faixa Podcast nos capítulos que já possuem arquivo mapeado. */
+const PODCAST_HABILITADO = true;
+
+export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
+  prefacio: {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap00_prefacio.m4a`,
+  },
+  "capitulo-1": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap01.m4a`,
+  },
+  "capitulo-2": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap02.m4a`,
+  },
+  "capitulo-3": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap03.m4a`,
+  },
+  "capitulo-4": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap04.m4a`,
+  },
+  "capitulo-5": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap05.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap05.m4a`,
+  },
+  "capitulo-6": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap06.m4a`,
+  },
+  "capitulo-7": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap07.m4a`,
+  },
+  "capitulo-8": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap08.m4a`,
+  },
+  "capitulo-9": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap09.m4a`,
+  },
+  "capitulo-10": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap10.m4a`,
+  },
+  "capitulo-11": {
+    resumo: `${BASE}audio/resumo_desvendando_AI_cap11.m4a`,
+  },
+};
+
+/** Legenda de apoio exibida abaixo do seletor de faixas. */
+const SUBTITULO: Record<Faixa, string> = {
+  resumo: "Síntese rápida do capítulo (< 2 min)",
+  podcast: "Conversa com exemplos e metáforas extras",
+};
+
+const PILL_BASE =
+  "flex min-h-9 items-center justify-center gap-1.5 rounded-md px-2 text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
 
 interface ChapterAudioPlayerProps {
   chapterId: string;
-  chapterLabel: string;
 }
 
-type AudioMode = "resumo" | "podcast";
-const SPEEDS = [1, 1.25, 1.5, 2] as const;
-
-function formatTime(sec: number): string {
-  if (!Number.isFinite(sec) || sec < 0) return "0:00";
-  const m = Math.floor(sec / 60);
-  const s = Math.floor(sec % 60);
-  return `${m}:${String(s).padStart(2, "0")}`;
-}
-
-export function ChapterAudioPlayer({ chapterId, chapterLabel }: ChapterAudioPlayerProps) {
+export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
   const entry = CHAPTER_AUDIO[chapterId];
-  const hasResumo = Boolean(entry?.resumo);
-  const hasPodcast = Boolean(entry?.podcast);
-  const hasBoth = hasResumo && hasPodcast;
-
-  const [mode, setMode] = useState<AudioMode>(hasResumo ? "resumo" : "podcast");
-  const [playing, setPlaying] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(0);
-  const [speedIdx, setSpeedIdx] = useState(0);
-  const [loadError, setLoadError] = useState(false);
-
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const ownerRef = useRef(Symbol("chapter-audio"));
+  const primeira = useRef(true);
+  const [faixa, setFaixa] = useState<Faixa>("resumo");
+  const [playing, setPlaying] = useState(false);
+  const [current, setCurrent] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [speed, setSpeed] = useState<number>(1);
+  // Falha por faixa: o podcast indisponível não derruba o resumo.
+  const [falhaEm, setFalhaEm] = useState<Faixa | null>(null);
+  const faixaRef = useRef<Faixa>("resumo");
+  faixaRef.current = faixa;
 
-  // Reseta o modo ao trocar de capítulo
-  useEffect(() => {
-    const nextEntry = CHAPTER_AUDIO[chapterId];
-    setMode(nextEntry?.resumo ? "resumo" : "podcast");
-  }, [chapterId]);
+  const isPodcast = faixa === "podcast";
+  const src = isPodcast ? entry?.podcast : entry?.resumo;
 
-  const activeTrack: AudioTrack | undefined =
-    mode === "podcast" ? entry?.podcast ?? entry?.resumo : entry?.resumo ?? entry?.podcast;
-
-  // Reseta o estado ao trocar de faixa ou capítulo
+  // Pausa ao desmontar (troca de capítulo / saída da página) e libera o registro.
   useEffect(() => {
     const el = audioRef.current;
-    if (el) {
-      el.pause();
-      el.currentTime = 0;
-      el.playbackRate = SPEEDS[speedIdx];
-    }
-    setPlaying(false);
-    setCurrentTime(0);
-    setDuration(0);
-    setLoadError(false);
-    releaseAudioFocus(ownerRef.current);
-  }, [activeTrack?.src]);
-
-  useEffect(() => {
-    return () => releaseAudioFocus(ownerRef.current);
+    return () => {
+      if (el) el.pause();
+      clearActiveAudio(el);
+    };
   }, []);
 
-  if (!entry || !activeTrack) return null;
-
-  const speed = SPEEDS[speedIdx];
-
-  const togglePlay = async () => {
-    const el = audioRef.current;
-    if (!el) return;
-    if (playing) {
-      el.pause();
-      setPlaying(false);
-      releaseAudioFocus(ownerRef.current);
+  // Troca de faixa: pausa o áudio atual, zera tempo/duração e carrega a nova fonte.
+  useEffect(() => {
+    if (primeira.current) {
+      primeira.current = false;
       return;
     }
-    setLoadError(false);
-    claimAudioFocus(ownerRef.current, () => {
+    const el = audioRef.current;
+    setPlaying(false);
+    setCurrent(0);
+    setDuration(0);
+    setFalhaEm(null);
+    if (!el) return;
+    el.pause();
+    try {
+      el.currentTime = 0;
+    } catch {
+      /* alguns navegadores não aceitam currentTime antes dos metadados */
+    }
+    el.load();
+  }, [faixa]);
+
+  const fail = useCallback(() => {
+    const el = audioRef.current;
+    if (el) el.pause();
+    setPlaying(false);
+    const queFalhou = faixaRef.current;
+    setFalhaEm(queFalhou);
+    if (queFalhou === "podcast" && entry?.resumo) {
+      setFaixa("resumo");
+    } else if (queFalhou === "resumo" && PODCAST_HABILITADO && entry?.podcast) {
+      setFaixa("podcast");
+    }
+  }, [entry?.resumo, entry?.podcast]);
+
+  const toggle = useCallback(() => {
+    const el = audioRef.current;
+    if (!el) return;
+    if (el.paused) {
+      pauseActiveAudio();
+      setActiveAudio(el);
+      el.playbackRate = speed;
+      el.play()
+        .then(() => setPlaying(true))
+        .catch(() => fail());
+    } else {
       el.pause();
       setPlaying(false);
-    });
-    el.playbackRate = speed;
-    try {
-      await el.play();
-      setPlaying(true);
-    } catch {
-      setPlaying(false);
-      setLoadError(true);
-      releaseAudioFocus(ownerRef.current);
     }
-  };
+  }, [fail, speed]);
 
-  const skip = (delta: number) => {
+  const cycleSpeed = useCallback(() => {
     const el = audioRef.current;
-    if (!el) return;
-    const max = Number.isFinite(el.duration) ? el.duration : duration;
-    const next = Math.max(0, Math.min(max || 0, el.currentTime + delta));
-    el.currentTime = next;
-    setCurrentTime(next);
-  };
+    const next = SPEEDS[(SPEEDS.indexOf(speed as (typeof SPEEDS)[number]) + 1) % SPEEDS.length];
+    setSpeed(next);
+    if (el) el.playbackRate = next;
+  }, [speed]);
 
-  const seek = (value: number) => {
-    const el = audioRef.current;
-    if (!el) return;
-    el.currentTime = value;
-    setCurrentTime(value);
-  };
+  const seek = useCallback(
+    (e: React.MouseEvent<HTMLDivElement>) => {
+      const el = audioRef.current;
+      if (!el || !duration) return;
+      const rect = e.currentTarget.getBoundingClientRect();
+      const pct = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+      el.currentTime = pct * duration;
+      setCurrent(el.currentTime);
+    },
+    [duration],
+  );
 
-  const cycleSpeed = () => {
-    const nextIdx = (speedIdx + 1) % SPEEDS.length;
-    setSpeedIdx(nextIdx);
-    if (audioRef.current) {
-      audioRef.current.playbackRate = SPEEDS[nextIdx];
-    }
-  };
+  const podcastIndisponivel = !PODCAST_HABILITADO || !entry?.podcast || falhaEm === "podcast";
+  const resumoIndisponivel = !entry?.resumo || falhaEm === "resumo";
+
+  if (!entry || (resumoIndisponivel && podcastIndisponivel)) {
+    return (
+      <div className="mt-6 flex items-center gap-2.5 rounded-lg border border-dashed border-border bg-muted/30 px-4 py-3 text-sm text-muted-foreground">
+        <Headphones className="h-4 w-4 shrink-0" />
+        <span>{isPodcast ? "Podcast em breve" : "Áudio resumo em breve"}</span>
+      </div>
+    );
+  }
+
+  const pct = duration > 0 ? Math.min(100, (current / duration) * 100) : 0;
+  const labelFaixa = isPodcast ? "podcast" : "áudio resumo";
 
   return (
-    <section
-      aria-label={`Áudio de ${chapterLabel}`}
-      className="mt-5 rounded-xl border border-border bg-card/80 p-4 shadow-xs"
-    >
-      <audio
-        ref={audioRef}
-        src={activeTrack.src}
-        preload="metadata"
-        onLoadedMetadata={(e) => setDuration(e.currentTarget.duration || 0)}
-        onTimeUpdate={(e) => setCurrentTime(e.currentTarget.currentTime)}
-        onEnded={() => {
-          setPlaying(false);
-          releaseAudioFocus(ownerRef.current);
-        }}
-        onError={() => {
-          setPlaying(false);
-          setLoadError(true);
-          releaseAudioFocus(ownerRef.current);
-        }}
-      />
-
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
-          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-            {mode === "podcast" ? <Mic className="h-4 w-4" /> : <Headphones className="h-4 w-4" />}
-          </span>
-          <div>
-            <p className="text-sm font-bold leading-tight text-foreground">
-              {activeTrack.label}
-              <span className="ml-1.5 font-normal text-muted-foreground">· {chapterLabel}</span>
-            </p>
-            <p className="text-xs text-muted-foreground">{activeTrack.description}</p>
-          </div>
-        </div>
-
-        {hasBoth && (
-          <div className="inline-flex rounded-lg border border-border bg-muted/50 p-0.5 text-xs">
-            <button
-              type="button"
-              onClick={() => setMode("resumo")}
-              className={cn(
-                "flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors",
-                mode === "resumo"
-                  ? "bg-background text-foreground shadow-xs"
-                  : "text-muted-foreground hover:text-foreground",
-              )}
-            >
-              <Headphones className="h-3.5 w-3.5" />
-              Resumo
-            </button>
-            <button
-              type="button"
-              onClick={() => setMode("podcast")}
-              className={cn(
-                "flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors",
-                mode === "podcast"
-                  ? "bg-background text-foreground shadow-xs"
-                  : "text-muted-foreground hover:text-foreground",
-              )}
-            >
-              <Mic className="h-3.5 w-3.5" />
-              Podcast
-            </button>
-          </div>
-        )}
+    <section className="mt-6 rounded-lg border border-border bg-card/60 px-4 py-3">
+      <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="Formato do áudio">
+        <button
+          type="button"
+          onClick={() => setFaixa("resumo")}
+          aria-pressed={!isPodcast}
+          disabled={resumoIndisponivel}
+          title={resumoIndisponivel ? "Áudio resumo em breve" : "Ouvir o resumo do capítulo"}
+          className={cn(
+            PILL_BASE,
+            resumoIndisponivel &&
+              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+            !resumoIndisponivel &&
+              (isPodcast
+                ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                : "bg-primary text-primary-foreground"),
+          )}
+        >
+          <Headphones className="h-3.5 w-3.5" />
+          Resumo
+        </button>
+        <button
+          type="button"
+          onClick={() => setFaixa("podcast")}
+          aria-pressed={isPodcast}
+          disabled={podcastIndisponivel}
+          title={
+            podcastIndisponivel ? "Podcast deste capítulo em breve" : "Ouvir o podcast do capítulo"
+          }
+          className={cn(
+            PILL_BASE,
+            podcastIndisponivel &&
+              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+            !podcastIndisponivel &&
+              (isPodcast
+                ? "bg-primary text-primary-foreground"
+                : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"),
+          )}
+        >
+          <Mic className="h-3.5 w-3.5" />
+          Podcast
+        </button>
       </div>
-
-      <div className="mt-3.5 flex items-center gap-2.5">
+      <p className="mt-2 text-[11px] leading-snug text-muted-foreground">{SUBTITULO[faixa]}</p>
+      <div className="mt-3 flex items-center gap-3">
         <button
           type="button"
-          onClick={togglePlay}
-          aria-label={playing ? "Pausar áudio" : "Ouvir áudio"}
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-opacity hover:opacity-90"
+          onClick={toggle}
+          aria-label={playing ? `Pausar ${labelFaixa}` : `Ouvir ${labelFaixa}`}
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors duration-150 hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          {playing ? <Pause className="h-4 w-4" /> : <Play className="ml-0.5 h-4 w-4" />}
+          {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4 translate-x-px" />}
         </button>
-
-        <button
-          type="button"
-          onClick={() => skip(-15)}
-          aria-label="Voltar 15 segundos"
-          title="Voltar 15s"
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-        >
-          <RotateCcw className="h-3.5 w-3.5" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => skip(15)}
-          aria-label="Avançar 15 segundos"
-          title="Avançar 15s"
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-        >
-          <RotateCw className="h-3.5 w-3.5" />
-        </button>
-
-        <div className="flex min-w-0 flex-1 items-center gap-2">
-          <span className="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-muted-foreground">
-            {formatTime(currentTime)}
-          </span>
-          <input
-            type="range"
-            min={0}
-            max={duration || 100}
-            step={0.5}
-            value={Math.min(currentTime, duration || 100)}
-            onChange={(e) => seek(Number(e.target.value))}
+        <div className="min-w-0 flex-1">
+          <div
+            role="presentation"
+            onClick={seek}
+            className="group h-1.5 w-full cursor-pointer rounded-full bg-secondary"
             aria-label="Progresso do áudio"
-            className="h-1.5 w-full cursor-pointer accent-primary"
-          />
-          <span className="w-10 shrink-0 font-mono text-[11px] tabular-nums text-muted-foreground">
-            {formatTime(duration)}
-          </span>
+          >
+            <div
+              className="relative h-full rounded-full bg-primary transition-[width] duration-75"
+              style={{ width: `${pct}%` }}
+            >
+              <span
+                className="absolute right-0 top-1/2 h-2.5 w-2.5 -translate-y-1/2 translate-x-1/2 rounded-full opacity-0 transition-opacity group-hover:opacity-100"
+                style={{ backgroundColor: "var(--cat-ia)" }}
+              />
+            </div>
+          </div>
+          <div className="mt-1 flex items-center justify-between text-[11px] tabular-nums text-muted-foreground">
+            <span>{fmt(current)}</span>
+            <span>{fmt(duration)}</span>
+          </div>
         </div>
-
         <button
           type="button"
           onClick={cycleSpeed}
-          aria-label={`Velocidade ${speed}x`}
-          title="Alterar velocidade"
-          className="h-8 shrink-0 rounded-md border border-border px-2 font-mono text-xs font-semibold text-foreground transition-colors hover:bg-muted"
+          className="inline-flex h-7 min-w-11 items-center justify-center rounded-md border border-border px-2 text-[11px] font-bold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+          aria-label={`Velocidade de reprodução: ${speed}x. Clique para alternar`}
+          title="Velocidade de reprodução"
         >
           {speed}x
         </button>
-
-        <a
-          href={activeTrack.src}
-          download={activeTrack.file}
-          aria-label="Baixar áudio"
-          title="Baixar áudio (.m4a)"
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-        >
-          <Download className="h-3.5 w-3.5" />
-        </a>
       </div>
-
-      {loadError && (
-        <p className="mt-2 text-xs text-destructive">
-          Não foi possível carregar o arquivo de áudio neste ambiente. No site publicado no GitHub
-          Pages, o player funciona normalmente.
-        </p>
-      )}
+      <audio
+        ref={audioRef}
+        src={src}
+        preload="metadata"
+        onError={fail}
+        onLoadedMetadata={(e) => {
+          setDuration(e.currentTarget.duration || 0);
+          setFalhaEm(null);
+        }}
+        onTimeUpdate={(e) => setCurrent(e.currentTarget.currentTime)}
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+        onEnded={() => setPlaying(false)}
+      />
     </section>
   );
 }
