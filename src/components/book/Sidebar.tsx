@@ -33,6 +33,7 @@ interface SidebarProps {
 
 /** Letra exibida na bolinha de cada seção no modo recolhido. */
 function dotLabel(ch: Chapter): string {
+  if (ch.label === "Seção Bônus" || ch.id.includes("bonus")) return "B";
   if (ch.kind === "capitulo") {
     if (ch.number !== null) return String(ch.number);
     return ch.label.charAt(0).toUpperCase() || "A";
@@ -222,6 +223,8 @@ export function Sidebar({
                   >
                     {isRead ? (
                       <Check className="h-3 w-3" strokeWidth={3} />
+                    ) : ch.label === "Seção Bônus" || ch.id.includes("bonus") ? (
+                      "B"
                     ) : ch.kind === "capitulo" ? (
                       ch.number ?? (ch.label.charAt(0).toUpperCase() || "A")
                     ) : (

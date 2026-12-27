@@ -32,18 +32,23 @@ const PODCAST_HABILITADO = true;
 export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
   prefacio: {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap00_prefacio.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap00_prefacio.m4a`,
   },
   "capitulo-1": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap01.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap01.m4a`,
   },
   "capitulo-2": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap02.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap02.m4a`,
   },
   "capitulo-3": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap03.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap03.m4a`,
   },
   "capitulo-4": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap04.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap04.m4a`,
   },
   "capitulo-5": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap05.m4a`,
@@ -51,21 +56,27 @@ export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
   },
   "capitulo-6": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap06.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap06.m4a`,
   },
   "capitulo-7": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap07.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap07.m4a`,
   },
   "capitulo-8": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap08.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap08.m4a`,
   },
   "capitulo-9": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap09.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap09.m4a`,
   },
   "capitulo-10": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap10.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap10.m4a`,
   },
   "capitulo-11": {
     resumo: `${BASE}audio/resumo_desvendando_AI_cap11.m4a`,
+    podcast: `${BASE}audio/podcast_desvendando_AI_cap11.m4a`,
   },
 };
 
