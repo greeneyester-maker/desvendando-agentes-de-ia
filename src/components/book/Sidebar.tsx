@@ -33,16 +33,18 @@ interface SidebarProps {
 
 /** Letra exibida na bolinha de cada seção no modo recolhido. */
 function dotLabel(ch: Chapter): string {
-  if (ch.kind === "capitulo") return String(ch.number ?? "?");
+  if (ch.kind === "capitulo") {
+    if (ch.number !== null) return String(ch.number);
+    return ch.label.charAt(0).toUpperCase() || "A";
+  }
   if (ch.kind === "prefacio") return "P";
   if (ch.kind === "glossario") return "G";
   return "A";
 }
 
 function chapterTooltip(ch: Chapter): string {
-  return `${ch.label} — ${ch.title}${
-    ch.kind === "capitulo" ? ` · ${ch.readingMinutes} min` : ""
-  }`;
+  const heading = ch.title.startsWith(ch.label) ? ch.title : `${ch.label} — ${ch.title}`;
+  return `${heading}${ch.kind === "capitulo" ? ` · ${ch.readingMinutes} min` : ""}`;
 }
 
 export function Sidebar({
@@ -221,7 +223,7 @@ export function Sidebar({
                     {isRead ? (
                       <Check className="h-3 w-3" strokeWidth={3} />
                     ) : ch.kind === "capitulo" ? (
-                      ch.number
+                      ch.number ?? (ch.label.charAt(0).toUpperCase() || "A")
                     ) : (
                       <ChapterIcon kind={ch.kind} />
                     )}
