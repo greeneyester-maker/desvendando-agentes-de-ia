@@ -133,5 +133,3 @@ O Capítulo 4 sobe da oficina para a sala de reuniões: a visão dos fundadores 
 [13] Meta. "Muse — your personal AI agent" (vigente em 16/12/2026). "Muse Secure VM... protegido por camadas de defesa"; "se a tarefa precisa de uma ferramenta que não existe, o seu agente a constrói para você"; trilha de auditoria. ai.meta.com/muse.
 
 [14] Anthropic. "One memory across chat, Claude Duet, and Claude Cowork" (Help Center, vigente em 16/12/2026). O Duet "também guarda algumas notas de trabalho que não aparecem nas suas configurações". support.claude.com/en/articles/11817273.
-
-> Nota do revisor: 15 referências antes, 14 depois. Fusão: as antigas [10] ("Bringing dots to more people in ChatGPT") e [11] ("Introducing dots") foram fundidas numa única entrada, porque sustentam o mesmo fato — o tamanho do ecossistema de aplicativos dos dots (4.000 no lançamento, mais de 10.000 em dezembro) — e a numeração foi refeita. Corte: "limite diário" no parêntese dos dots [3], número que não aparece no corpo do Capítulo 3.

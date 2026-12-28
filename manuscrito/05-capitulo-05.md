@@ -78,7 +78,7 @@ O agente proativo entra nesse rio como uma cachoeira adicional. Cada aviso que e
 
 Antes de a Stanley Black & Decker consolidar a arquitetura única de BI, eu convivia com o barulho. Cada área tinha o seu dashboard excelente, o seu relatório local, o seu número — e a minha semana desaparecia na conciliação entre eles. Era puro movimento: eu chegava exausto na sexta-feira, com planilhas abertas, conversas cruzadas e a sensação de que o dia tinha rendido muito. Rendido nada. A discussão da reunião era sempre a mesma: qual número era o verdadeiro. O trabalho de verdade — decidir o que fazer — não saía do lugar.
 
-Quando centralizamos as regras em uma fonte única, o barulho caiu e a decisão apareceu. A lição que carrego para os agentes é a mesma, com uma agravante: um estagiário da minha equipe em 2017 errava devagar e mostrava a cara. O agente de 2026 erra na velocidade da sua conexão, com a sua assinatura e sem pedir licença. Barulho rápido não é resultado — é só barulho mais rápido.
+Quando centralizamos as regras em uma fonte única, o barulho caiu e a decisão apareceu. A lição que carrego para os agentes é a mesma, com uma agravante: antes, o retrabalho ficava preso numa planilha local; agora, um agente sem regra espalha ruído pela operação inteira em segundos. Barulho rápido não é resultado — é só barulho mais rápido.
 
 **Conexão com o capítulo:** movimento não é produtividade, e agente não conserta processo — apenas acelera o que existe, inclusive o barulho.
 
@@ -143,5 +143,3 @@ O Capítulo 6 é o relato que este capítulo inteiro preparou: o meu teste real 
 [21] Klarna. Comunicado "AI assistant handles two-thirds of customer service chats in its first month" (27/02/2024). "Doing the equivalent work of 700 full-time agents." klarna.com/international/press/.
 
 [22] CNBC (21/09/2026) e Bloomberg (21/09/2026), via Sensor Tower — a Muse estreou como o aplicativo gratuito mais baixado da App Store nos EUA, dez dias depois do lançamento de 08/09/2026. RESSALVA: dados de rastreador de mercado.
-
-> Nota do revisor: 22 referências antes e depois — nenhuma fusão ou remoção. Cortes de números que não aparecem no corpo: 55%→33%/71% do AI Index [2]; 66% de confiança e 56% de erros da KPMG [3]; 12% de decisão, 11% de interação com computadores e 10% de pensamento criativo da telemetria OpenAI [9]; 30–50% dos desenvolvedores que deixaram de submeter tarefas sem IA na atualização da METR [11]; ticket médio 7,4% do Boticário [14]; 52% com agentes em produção do Google Cloud [17]; 22% sem política da Nexos [19]. Acrescentei apenas dois rótulos de ressalva que o corpo já afirma ("pesquisa do fornecedor sobre a própria ferramenta" em [1]; "dados de rastreador de mercado" em [22]).

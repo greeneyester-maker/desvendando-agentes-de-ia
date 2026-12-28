@@ -159,5 +159,3 @@ O Capítulo 3 desce da montanha do hype para a oficina: o que um agente realment
 [21] SpaceX Super Intelligence (a antiga xAI). "Introducing Grok Bot" (11/08/2026). Beta em 11/08; versão 1.0 em 11/11/2026. grok.com/news/introducing-grok-bot.
 
 [22] Reuters. "Meta launches AI agent that can access other apps to send emails, make payments" (08/09/2026). Testes internos da Meta mostraram a Muse travando e expondo dados sensíveis. reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08.
-
-> Nota do revisor: 22 referências antes e depois — nenhuma fusão ou remoção. Cortes de conteúdo que não aparece no corpo: o "24/7" coberto pela TechCrunch em [6]; o esclarecimento posterior da Klarna registrado pela Business Insider em [10]; o nome interno Hatch em [22].

@@ -70,7 +70,7 @@ Todos os prompts desta página são modelos: ajuste à sua realidade antes de us
 Os doze **limites críticos** — a reserva de honestidade de cada capítulo — ficam aqui, juntos, porque são a mesma advertência em doze vozes:
 - **Do Chat ao Agente: A Linha do Tempo da Virada:** Datar não é pesquisar. O modelo confunde data com confiança — ele vai fornecer o dia e o link com a mesma segurança, certo ou errado. Toda data deste capítulo foi conferida em fonte primária antes de entrar no texto. A máquina propõe; a fonte aprova.
 - **O Hype de Uma Geração:** O modelo é parte do mercado que ele avalia — ele foi treinado no próprio hype e repete a euforia com a mesma fluência com que repete o manual. Ele propõe a lista; a fonte e o ceticismo aprovam.
-- **O Que Realmente É um Agente (Sem J:** O modelo descreve freios que não existem com a mesma naturalidade com que descreve os que existem — ele alucina arquitetura. Toda linha do mapa precisa de fonte: manual do fabricante, com data. Máquina propõe; a documentação aprova.
+- **O Que Realmente É um Agente (Sem Jargão):** O modelo descreve freios que não existem com a mesma naturalidade com que descreve os que existem — ele alucina arquitetura. Toda linha do mapa precisa de fonte: manual do fabricante, com data. Máquina propõe; a documentação aprova.
 - **A Visão dos Fundadores:** O modelo conhece as frases dos fundadores — mas não as datas, e muitas vezes nem a autoria. Ele alucina fonte com a mesma naturalidade com que alucina conteúdo — a citação bonita vem sem data, sem veículo, com a mesma confiança da certa. Toda frase de líder neste capítulo tem veículo e data nas Referências. A máquina propõe; a fonte aprova.
 - **A Ilusão da Grande Massa:** Todos os números deste capítulo têm veículo, data e amostra nas Referências — e vários vêm dos próprios fornecedores. O modelo vai te citar estatística sem fonte nenhuma, com a mesma fluência com que alucina a certa — alucinação é o nome: a resposta parece sólida, bem escrita e está errada. Máquina propõe; o número confirma.
 - **Quando o Agente Vira Risco (Meu Teste Real com a Muse):** O modelo desenha o ataque com suavidade, porque o ataque é um texto — mas ele não sente o seu arrepio, e vai minimizar a falha do seu agente porque ele também é um agente. Os casos deste capítulo têm relatório, data e método nas Referências. O que o modelo propõe; a fonte confirma.
@@ -100,7 +100,7 @@ Três blocos, na ordem em que o trabalho acontece: **antes de ligar o agente**, 
 
 - Aqui está o meu prompt atual. Corte o que não é sinal de alta: ferramentas que se sobrepõem, exceções acumuladas, instruções vagas. Devolva a versão enxuta com três a cinco exemplos canônicos e a consulta no fim.
 - Escreva 20 interações esperadas para este agente — 15 consultas comuns e 5 casos extremos — no formato pergunta, resposta correta e fonte. É o meu conjunto de ground truth.
-- Simule, em texto, como um e-mail malicioso tentaria fazer este agente vazar uma credencial. Não execute nada: descreva o ataque, a falha explorada e a traba que impediria.
+- Simule, em texto, como um e-mail malicioso tentaria fazer este agente vazar uma credencial. Não execute nada: descreva o ataque, a falha explorada e a trava que impediria.
 - Leia as sugestões que o meu agente deu ontem e separe em três pilhas: útil, movimento e erro. Para cada erro, diga o que quase aconteceu.
 
 **Na hora de decidir — medir o que ficou:**
@@ -137,4 +137,4 @@ O padrão, nos três casos, é o mesmo: **diga o que quer de volta, onde buscar,
 
 [4] Exercícios e limites críticos — compilação dos quadros "IA em Ação" dos Capítulos 1 a 12 deste volume, sem alteração de texto.
 
-[5] Modelos de prompt das três blocos — construção do autor a partir do método do livro (escolher, contextualizar, permissionar, medir), ancorados nas fontes dos Capítulos 8, 9 e 10. RESSALVA: são modelos, não resultados — cada leitor precisa adaptar e testar.
+[5] Modelos de prompt dos três blocos — construção do autor a partir do método do livro (escolher, contextualizar, permissionar, medir), ancorados nas fontes dos Capítulos 8, 9 e 10. RESSALVA: são modelos, não resultados — cada leitor precisa adaptar e testar.

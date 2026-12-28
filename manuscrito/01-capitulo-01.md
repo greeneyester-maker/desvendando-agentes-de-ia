@@ -157,5 +157,3 @@ O Capítulo 2 acelera a história: como os agentes saíram de quatro lançamento
 [15] McKinsey. "The State of AI 2025" (campo junho–julho/2025; publicada em novembro/2025; 1.993 participantes de 105 países). 62% das organizações ao menos experimentando agentes de IA; cerca de 23% conseguiram escalá-los. mckinsey.com.
 
 [16] Gartner. "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027" (25/06/2025). Mais de 40% dos projetos de IA agêntica cancelados até o fim de 2027; 33% dos softwares empresariais com IA agêntica até 2028 (menos de 1% em 2024); 15% das decisões diárias de trabalho autônomas até 2028. gartner.com/en/newsroom.
-
-> Nota do revisor: 16 referências antes e depois — nenhuma fusão ou remoção. Único corte: o parêntese "Nome interno Hatch e sistema Sentinel: Reuters, 08/09/2026" da referência [12], porque o nome interno e o Sentinel não aparecem no corpo do Capítulo 1 (aparecem nos capítulos 3, 4 e 9).
